@@ -22,7 +22,7 @@ Then just open the generated solution and build within the MSVC IDE.
 
 ### Further Notes
 
-When built with mingw-w64, MCTRL.DLL is linked against MSVCRT.DLL in order to not add extra dependencies. MSVC does not support this as C runtime library of the given MSVC version is used. Therefore with MSVC, mCtrl uses static C runtime library.
+When built with mingw-w64, `MCTRL.DLL` is linked against `MSVCRT.DLL` in order to not add extra dependencies. MSVC does not support this as C runtime library of the given MSVC version is used. Therefore with MSVC, mCtrl uses static C runtime library.
 
 ## Build Correctness
 
