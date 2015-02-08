@@ -4,3 +4,5 @@ More info and release packages can be found on sourceforge:
 
  - Project home: http://mctrl.sf.net 
  - Download area: http://sf.net/projects/mctrl/files/mctrl
+
+This wiki serves mainly as a place where some development information are shared. If you are just **using** mCtrl, refer rather to mCtrl documentation then here. If you want to **participate**, you may find some useful information here.
