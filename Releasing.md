@@ -71,4 +71,5 @@ After a short review everything is OK, the release tag should be committed into 
     $ git push --tags
 ```
 
-Finally we need manually upload the packages to sf.net.
+Finally we need manually upload the packages to sf.net and http://mctrl.sourceforge.net/ should be actualized (news, high level change log, new documentation.)
+
