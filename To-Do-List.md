@@ -1,14 +1,10 @@
-**Disclaimer:** This lists planned enhancements. Note that plans may change.
+**Disclaimer:** Planned enhancements are listed here. Note that plans may change.
 
 ## Chart control
 
 * [ ] Support for string tags of values (both axis)
-* [ ] Custom-draw support. (Probably only `CDRF_PREPAINT` and `CDRF_POSTPAINT`, no per-item draw stages as otherwise it would be incredibly complex)
+* [ ] Custom-draw support. (Probably only `CDRF_PREPAINT` and `CDRF_POSTPAINT`, no per-item draw stages as otherwise it would become incredibly complex)
 * [ ] Support for tooltip contents customization.
-
-## Edit control
-
-* [ ] Brand new control. (Need finer-grained task list.)
 
 ## Expand control
 
@@ -44,3 +40,9 @@
 * [ ] Incremental search support
 * [ ] Item checkboxes
 * [ ] Item/subitem editing
+
+## Ideas for new controls
+
+* Advanced edit control: Good enough as a core for a text editor, with syntax coloring, with SublimeText-like navigation pane, multi-cursor support, etc.
+* Advanced static text for non-trivial texts with support for some text formatting (bold, italic, colors, multiple fonts), paragraph justification support, link support.
+* Embeddable/floatable panel.
