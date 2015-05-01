@@ -8,8 +8,7 @@
 
 ## Edit control
 
-* Brand new control.
-* (Need finer-grained task list).
+* [ ] Brand new control. (Need finer-grained task list.)
 
 ## Expand control
 
