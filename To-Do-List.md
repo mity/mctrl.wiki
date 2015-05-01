@@ -14,6 +14,7 @@
 ## Grid control
 
 * [x] Custom-draw support
+* [x] Support for standard notifications (`NM_CLICK`, `NM_DBLCLK`, `NM_RCLICK`, `NM_RDBLCLK`, `WM_CONTEXTMENU`)
 * [ ] Hit-testing support
 * [ ] Support for resizing columns and rows with mouse dragging
 * [ ] Single-cell, region, column or row selection
