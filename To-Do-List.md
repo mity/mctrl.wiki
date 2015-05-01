@@ -14,7 +14,7 @@
 * [ ] Support for resizing columns and rows with mouse dragging
 * [ ] Hit-testing support
 * [ ] Cell editing
-* [ ] Custom-draw support
+* [x] Custom-draw support
 
 ## HTML control
 
