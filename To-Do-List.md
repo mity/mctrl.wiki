@@ -15,7 +15,7 @@
 
 * [x] Custom-draw support
 * [x] Support for standard notifications (`NM_CLICK`, `NM_DBLCLK`, `NM_RCLICK`, `NM_RDBLCLK`, `WM_CONTEXTMENU`)
-* [ ] Hit-testing support
+* [x] Hit-testing support
 * [ ] Support for resizing columns and rows with mouse dragging
 * [ ] Single-cell, region, column or row selection
 * [ ] Keyboard events handling (scrolling, change of selection)
@@ -36,7 +36,7 @@
   * [ ] `LVM_GETITEMTEXT`
   * [ ] `LVM_GETORIGIN`
   * [ ] `LVM_GETTOOLTIPS`
-  * [ ] `LVM_HITTEST`
+  * [x] `LVM_HITTEST`
   * [ ] `LVM_INSERTCOLUMN` (ditto for row)
   * [ ] `LVM_ISITEMVISIBLE`
   * [ ] `LVM_SCROLL`
