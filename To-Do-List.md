@@ -21,6 +21,7 @@
 * [ ] Keyboard events handling (scrolling, change of selection)
 * [ ] Support for copy&paste operations
 * [ ] Cell editing
+* [ ] Support for tooltips
 * Add moral equivalents of many list-view messages:
   * [ ] `LVM_CREATEDRAGIMAGE`
   * [ ] `LVM_DELETECOLUMN` (ditto for row)
