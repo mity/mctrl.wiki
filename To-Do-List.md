@@ -21,6 +21,30 @@
 * [ ] Keyboard events handling (scrolling, change of selection)
 * [ ] Support for copy&paste operations
 * [ ] Cell editing
+* Add moral equivalents of many list-view messages:
+  * [ ] `LVM_CREATEDRAGIMAGE`
+  * [ ] `LVM_DELETECOLUMN` (ditto for row)
+  * [ ] `LVM_CANCELEDITLABEL`
+  * [ ] `LVM_EDITLABEL`
+  * [ ] `LVM_ENSUREVISIBLE`
+  * [ ] `LVM_FINDITEM`
+  * [ ] `LVM_GETEDITCONTROL`
+  * [ ] `LVM_GETHOTITEM`
+  * [ ] `LVM_GETITEMRECT`
+  * [ ] `LVM_GETITEMSTATE`
+  * [ ] `LVM_GETITEMTEXT`
+  * [ ] `LVM_GETORIGIN`
+  * [ ] `LVM_GETTOOLTIPS`
+  * [ ] `LVM_HITTEST`
+  * [ ] `LVM_INSERTCOLUMN` (ditto for row)
+  * [ ] `LVM_ISITEMVISIBLE`
+  * [ ] `LVM_SCROLL`
+  * [ ] `LVM_SETCOLUMNWIDTH` (ditto for row)
+  * [ ] `LVM_SETHOTITEM`
+  * [ ] `LVM_SETITEMSTATE`
+  * [ ] `LVM_SETITEMTEXT`
+  * [ ] `LVM_SETTOOLTIPS`
+  * [ ] `LVM_SORTITEMS` (in column/row?)
 
 ## HTML control
 
