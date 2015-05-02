@@ -31,7 +31,7 @@
   * [ ] `LVM_FINDITEM`
   * [ ] `LVM_GETEDITCONTROL`
   * [ ] `LVM_GETHOTITEM`
-  * [ ] `LVM_GETITEMRECT`
+  * [x] `LVM_GETITEMRECT`
   * [ ] `LVM_GETITEMSTATE`
   * [ ] `LVM_GETITEMTEXT`
   * [ ] `LVM_GETORIGIN`
