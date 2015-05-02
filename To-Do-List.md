@@ -22,7 +22,7 @@
 * [ ] Support for copy&paste operations
 * [ ] Cell editing
 * [ ] Support for tooltips
-* Add moral equivalents of many list-view messages:
+* Add/consider moral equivalents of many list-view messages:
   * [ ] `LVM_CREATEDRAGIMAGE`
   * [ ] `LVM_DELETECOLUMN` (ditto for row)
   * [ ] `LVM_CANCELEDITLABEL`
