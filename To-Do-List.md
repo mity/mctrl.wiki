@@ -40,7 +40,6 @@
   * [ ] `LVM_INSERTCOLUMN` (ditto for row)
   * [ ] `LVM_ISITEMVISIBLE`
   * [ ] `LVM_SCROLL`
-  * [ ] `LVM_SETCOLUMNWIDTH` (ditto for row)
   * [ ] `LVM_SETHOTITEM`
   * [ ] `LVM_SETITEMSTATE`
   * [ ] `LVM_SETITEMTEXT`
