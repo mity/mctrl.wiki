@@ -16,19 +16,16 @@
 * [x] Custom-draw support
 * [x] Support for standard notifications (`NM_CLICK`, `NM_DBLCLK`, `NM_RCLICK`, `NM_RDBLCLK`, `WM_CONTEXTMENU`)
 * [x] Hit-testing support
-* [ ] Support for resizing columns and rows with mouse dragging
+* [x] Support for resizing columns and rows with mouse dragging
 * [ ] Single-cell, region, column or row selection
 * [ ] Keyboard events handling (scrolling, change of selection)
-* [ ] Support for copy&paste operations
 * [ ] Cell editing
 * [ ] Support for tooltips
 * Add/consider moral equivalents of many list-view messages:
-  * [ ] `LVM_CREATEDRAGIMAGE`
   * [ ] `LVM_DELETECOLUMN` (ditto for row)
   * [ ] `LVM_CANCELEDITLABEL`
   * [ ] `LVM_EDITLABEL`
   * [ ] `LVM_ENSUREVISIBLE`
-  * [ ] `LVM_FINDITEM`
   * [ ] `LVM_GETEDITCONTROL`
   * [ ] `LVM_GETHOTITEM`
   * [x] `LVM_GETITEMRECT`
@@ -44,7 +41,6 @@
   * [ ] `LVM_SETITEMSTATE`
   * [ ] `LVM_SETITEMTEXT`
   * [ ] `LVM_SETTOOLTIPS`
-  * [ ] `LVM_SORTITEMS` (in column/row?)
 
 ## HTML control
 
