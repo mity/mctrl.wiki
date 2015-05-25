@@ -8,8 +8,8 @@
 
 ## Expand control
 
-* [ ] Animation timeout should not be hard-coded. (It might be derived from double-click period, see http://blogs.msdn.com/b/oldnewthing/archive/2008/04/23/8417521.aspx)
-* [ ] Animation frame-rate should not be hard-coded. (It should be automatically-tuned depending on HW and how long it takes to do a single frame of the animation)
+* [x] Animation timeout should not be hard-coded. (It might be derived from double-click period, see http://blogs.msdn.com/b/oldnewthing/archive/2008/04/23/8417521.aspx)
+* [x] Animation should deal with when it takes a long time to do a single frame of the animation. (New `src/anim.c` module does this.)
 
 ## Grid control
 
