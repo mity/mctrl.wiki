@@ -18,7 +18,7 @@
 * [x] Hit-testing support
 * [x] Support for resizing columns and rows with mouse dragging
 * [ ] Single-cell, region, column or row selection
-* [ ] Keyboard events handling (scrolling, change of selection)
+* [x] Keyboard events handling
 * [ ] Cell editing
 * [ ] Support for tooltips
 * Add/consider moral equivalents of many list-view messages:
