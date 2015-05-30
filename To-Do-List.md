@@ -19,14 +19,17 @@
 * [x] Support for resizing columns and rows with mouse dragging
 * [ ] Single-cell, region, column or row selection
 * [x] Keyboard events handling
-* [ ] Cell editing
+* [ ] Cell editing:
+  * [ ] Style `MC_GS_EDITLABELS`
+  * [ ] Message `MC_GM_CANCELEDITLABEL`
+  * [ ] Message `MC_GM_EDITLABEL`
+  * [ ] Message `MC_GM_GETEDITCONTROL`
+  * [ ] Notification `MC_GN_BEGINLABELEDIT`
+  * [ ] Notification `MC_GN_ENDLABELEDIT`
 * [ ] Support for tooltips
 * Add/consider moral equivalents of many list-view messages:
   * [ ] `LVM_DELETECOLUMN` (ditto for row)
-  * [ ] `LVM_CANCELEDITLABEL`
-  * [ ] `LVM_EDITLABEL`
   * [x] `LVM_ENSUREVISIBLE`
-  * [ ] `LVM_GETEDITCONTROL`
   * [ ] `LVM_GETHOTITEM`
   * [x] `LVM_GETITEMRECT`
   * [ ] `LVM_GETITEMSTATE`
