@@ -25,7 +25,7 @@
   * [ ] `LVM_DELETECOLUMN` (ditto for row)
   * [ ] `LVM_CANCELEDITLABEL`
   * [ ] `LVM_EDITLABEL`
-  * [ ] `LVM_ENSUREVISIBLE`
+  * [x] `LVM_ENSUREVISIBLE`
   * [ ] `LVM_GETEDITCONTROL`
   * [ ] `LVM_GETHOTITEM`
   * [x] `LVM_GETITEMRECT`
