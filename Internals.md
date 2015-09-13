@@ -1,4 +1,4 @@
-Disclaimer: Do not expect this document to be complete documentation of mCtrl internals. The definite documentation of mCtrl internals is... the source code itself. This document rather offers some general rules and hints where to start studying its source code, and explains few patterns (or best practices) used in mCtrl implementation.
+**Disclaimer:** Do not expect this document to be complete documentation of mCtrl internals. The definite documentation of mCtrl internals is the source code itself. This document rather offers some general rules and hints where to start studying its source code, and explains few patterns (or best practices) used in mCtrl implementation.
 
 ## Public Interface
 
@@ -11,11 +11,11 @@ Any changes in the exported interface (`include/mCtrl.h`, `include/mctrl/*.h`) h
 
 ## Threads
 
-Application can use multiple threads and mCtrl implementation has to deal with it. Of course we assume the application does it in the right way (i.e. control messages are only sent from the thread which created the given control).
+Application can use multiple threads and `MCTRL.DLL` implementation has to deal with it. Of course we assume the application does it in the right way (i.e. control messages are only sent from the thread which created the given control).
 
 Therefore, if some Win32API functionality needs per-thread initialization (e.g. COM in single-threaded aperture or `BufferedPaintInit()` in `UXTHEME.DLL`), it is typically done during creation/destruction of the control and not when the control class is registered or unregistered. Controls can be created in different (and numerous) threads then the class registration.
 
-mCtrl should not start new threads on its own, with exceptions where a standard DLL does it internally for its own purpose. (E.g. `MSHTML.DLL` used for the HTML control does so.)
+`MCTRL.DLL` should not start new threads on its own, with exceptions where a standard DLL does it internally for its own purpose. (E.g. `MSHTML.DLL` used for the HTML control does so.)
 
 
 ## Strings
@@ -28,12 +28,12 @@ This in particular means that any types (e.g. structures) containing strings, an
 
 ### Internal Strings
 
-Internally, mCtrl stores all strings as Unicode. But mainly for historical reasons, the strings are typed as `TCHAR*` from `<tchar.h>`. Ancient versions of mCtrl supported ANSI as well as Unicode build of the library which stored the strings as ANSI. ANSI build of mCtrl is no longer supported but for consistency reason, `TCHAR` type is still preferred for strings stored internally.
+Internally, `MCTRL.DLL` stores all strings as Unicode. But mainly for historical reasons, the strings are typed as `TCHAR*` from `<tchar.h>`. Ancient versions of mCtrl supported ANSI as well as Unicode build of the library which stored the strings as ANSI. ANSI build of mCtrl is no longer supported but for consistency reason, `TCHAR` type is still preferred for strings stored internally.
 
 
 ## Use of COM
 
-Some parts of mCtrl use COM. mCtrl is a plain C project (no C++) so it sometimes means more typing (casting, method calling though the ugly macros `ISomeClass_SomeMethod(self, ...)` instead of `self->SomeMethod(...)`). In general we use COM only when needed and not as a default option.
+Some parts of `MCTRL.DLL` use COM. mCtrl is a plain C project (no C++) so it sometimes means more typing (casting, method calling though the ugly macros `ISomeClass_SomeMethod(self, ...)` instead of `self->SomeMethod(...)`). In general we use COM only when needed and not as a default option.
 
 Initializing COM in a DLL can be tricky. COM provides several modes (or "apertures" how MSDN calls it). And we should not prevent any application linking with us to use aperture it wishes. 
 
@@ -43,7 +43,7 @@ Therefore we support two modes:
 
 2. Applications which play with COM. We expect the application initializes COM as it likes. But the initialization has to happen before call to `MCTRL.DLL`. I.e. the application is responsible to guarantee that any thread calling into `MCTRL.DLL` is free to safely use COM throughout lifetime of the application.
 
-Any new code has to support both cases. All other situations are explicitly not unsupported.
+Any new code has to support both cases. All other situations are explicitly not supported.
 
 See `src/xcom.h` which provides functions to deal with COM initialization.
 
@@ -81,4 +81,4 @@ The module `src/viewlist.h` implements simple support for management of views sh
 **A:** Github pull requests.
 
 **Q: What are the criteria for pull request acceptation into upstream?**   
-**A:** Emphasis is on two points: The control/feature must be of general usability (control usable only for your specific application is not a subject for inclusion in upstream). And if the patch involves public API, it has to be really good in terms of ease-of-use, consistency, compatibility and orthogonality because any public API implies burden for future maintenance. But don't fear I don't bite. If I see potential in the new feature I am usually quite helpful ;-)
+**A:** Emphasis is on two points: New control/feature must be of general usability (control usable only for your specific application is not a subject for inclusion in upstream). And if the patch involves public API, it has to be really good in terms of ease of use, consistency, compatibility and orthogonality because any public API implies burden for future maintenance. Implementation may change quite easily but the interface has to be more stable due the compatibility requirements. But don't fear, I don't bite. If I see potential in the new feature I am usually quite helpful ;-)
