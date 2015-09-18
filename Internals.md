@@ -9,6 +9,27 @@ Any changes in the exported interface (`include/mCtrl.h`, `include/mctrl/*.h`) h
 * Beware of conflict. Use `mc`, `MC` prefix for all symbols intended to be used by apps and `MCTRL` or `mctrl` for internal ones (which are not part of public contract but need to reside in public header.)
 
 
+## Initialization
+
+There are two initialization phases. The 1st one is when system loader calls `DllMain()`. As Windows calls this function with loader lock held, there are severe limitations what can be done there. See the following articles:
+
+* [Some reasons not to do anything scary in your DllMain](http://blogs.msdn.com/b/oldnewthing/archive/2004/01/27/63401.aspx)
+* [Another reason not to do anything scary in your DllMain: Inadvertent deadlock](http://blogs.msdn.com/b/oldnewthing/archive/2004/01/28/63880.aspx)
+* [Does creating a thread from DllMain deadlock or doesn't it?](http://blogs.msdn.com/b/oldnewthing/archive/2007/09/04/4731478.aspx)
+
+Most importantly, `malloc()`, `free()`, `LoadLibrary()`, `LoadLibraryEx()`, `FreeLibrary()`, anything from `COMCTL32.DLL` or `USER32.DLL` must not be called from DllMain(). Most functions (except those listed) from `KERNEL32.DLL` should be ok to call.
+
+Therefore we initialize only very few mCtrl internal modules from the `DllMain()`. (Functions called at this stages typically have a name `modulename_init()` for initialization, and `modulename_fini()` for uninitialization.)
+
+As most `MCTRL.DLL` goodies are not yet initialized, those functions are allowed to use only few global variables: `mc_instance` and `mc_instance_kernel32`.
+
+All other initialization is deferred to the time when application calls some public initialization function. The implementation in `module.c` makes sure that the public function initializes the given module as well as all modules the given module depends on.
+
+The public initialiaztion functions have names like `mcModuleName_Initialize()` and `mcModuleName_Uninitialize()`. `mcModuleName_Initialize()` implementation always iterates over all internal modules the given public module depends on, and initializes them (or increases their reference count if they already are initialized) in the right order. Similarly, `mcModuleName_Uninitialize()` walks over the same module list in reversed order, decrements the reference counts, and if the count reaches zero for any module, it performs its uninitialization. Both function use a critical section to synchronize their work.
+
+All modules which are initializable directly or indirectly through this machinery from the public API follow the naming convention `modulename_init_module()` and `modulename_fini_module()` for the functions to be called from `module.c`.
+
+
 ## Threads
 
 Application can use multiple threads and `MCTRL.DLL` implementation has to deal with it. Of course we assume the application does it in the right way (i.e. control messages are only sent from the thread which created the given control).
