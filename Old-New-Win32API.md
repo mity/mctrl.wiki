@@ -1,4 +1,4 @@
-(As of now, this is heavily incomplete. The [Old New Thing archive](http://blogs.msdn.com/b/oldnewthing/p/archives.aspx) has been scanned till Sep 2011.)
+(As of now, this is heavily incomplete. The [Old New Thing archive](http://blogs.msdn.com/b/oldnewthing/p/archives.aspx) has been scanned till Dec 2012.)
 
 This page is list of bookmarks to those posts of Raymond Chen's blog [The Old New Thing](http://blogs.msdn.com/b/oldnewthing) which are about Win32API. The reason why I manage this page is that it often provides information which is missing on MSDN, or which is described too cryptically on MSDN and that the blog is not easily searchable.
 
@@ -26,6 +26,7 @@ Note the links here are categorized by their topic instead of a chronological or
 * [Thread affinity of user interface objects, part 3: Menus, icons, cursors, and accelerator tables](http://blogs.msdn.com/b/oldnewthing/archive/2005/10/12/480064.aspx)
 * [Thread affinity of user interface objects, part 4: GDI objects and other notes on affinity](http://blogs.msdn.com/b/oldnewthing/archive/2005/10/13/480569.aspx)
 * [Thread affinity of user interface objects, part 5: Object clean-up](http://blogs.msdn.com/b/oldnewthing/archive/2005/10/14/481043.aspx)
+* [Thread affinity of user interface objects: Addendum](http://blogs.msdn.com/b/oldnewthing/archive/2012/11/09/10367057.aspx)
 
 ### Fibers
 * [What happens to the fibers which ran on a thread when the thread exits?](http://blogs.msdn.com/b/oldnewthing/archive/2010/02/25/9969014.aspx)
@@ -50,11 +51,12 @@ Note the links here are categorized by their topic instead of a chronological or
 * [What is DLL import hinting?](http://blogs.msdn.com/b/oldnewthing/archive/2010/03/17/9980011.aspx)
 * [What is DLL import binding?](http://blogs.msdn.com/b/oldnewthing/archive/2010/03/18/9980802.aspx)
 
-### DllMain()
+### `DllMain()`
 * [Some reasons not to do anything scary in your `DllMain`](http://blogs.msdn.com/b/oldnewthing/archive/2004/01/27/63401.aspx)
 * [The thread that gets the `DLL_PROCESS_DETACH` notification is not necessarily the one that got the `DLL_PROCESS_ATTACH notification`](http://blogs.msdn.com/b/oldnewthing/archive/2009/06/26/9804500.aspx)
 * [Another reason not to do anything scary in your `DllMain`: Inadvertent deadlock](http://blogs.msdn.com/b/oldnewthing/archive/2004/01/28/63880.aspx)
 * [How you might be loading a DLL during `DLL_PROCESS_DETACH` without even realizing it](http://blogs.msdn.com/b/oldnewthing/archive/2010/01/15/9948740.aspx)
+* [When `DLL_PROCESS_DETACH` tells you that the process is exiting, your best bet is just to return without doing anything](http://blogs.msdn.com/b/oldnewthing/archive/2012/01/05/10253268.aspx)
 
 ## Resources
 
@@ -63,6 +65,7 @@ Note the links here are categorized by their topic instead of a chronological or
 
 ### Bitmap & Icon Resources
 * [The format of bitmap resources](http://blogs.msdn.com/b/oldnewthing/archive/2009/12/11/9935462.aspx)
+* [The format of icon resources](http://blogs.msdn.com/b/oldnewthing/archive/2012/07/20/10331787.aspx)
 * [The evolution of the ICO file format, part 1: Monochrome beginnings](http://blogs.msdn.com/b/oldnewthing/archive/2010/10/18/10077133.aspx)
 * [The evolution of the ICO file format, part 2: Now in color!](http://blogs.msdn.com/b/oldnewthing/archive/2010/10/19/10077610.aspx)
 * [The evolution of the ICO file format, part 3: Alpha-blended images](http://blogs.msdn.com/b/oldnewthing/archive/2010/10/21/10078690.aspx)
@@ -72,6 +75,7 @@ Note the links here are categorized by their topic instead of a chronological or
 * [The evolution of dialog templates - 32-bit Classic Templates](http://blogs.msdn.com/b/oldnewthing/archive/2004/06/21/161375.aspx)
 * [The evolution of dialog templates - 32-bit Extended Templates](http://blogs.msdn.com/b/oldnewthing/archive/2004/06/23/163596.aspx)
 * [The evolution of dialog templates - Summary](http://blogs.msdn.com/b/oldnewthing/archive/2004/06/24/164737.aspx)
+* [The resource compiler will helpfully add window styles for you, but if you're building a dialog template yourself, you don't get that help](http://blogs.msdn.com/b/oldnewthing/archive/2012/11/22/10370767.aspx)
 
 ### Menu Templates & Accelerator Resources
 * [The evolution of menu templates: Introduction](http://blogs.msdn.com/b/oldnewthing/archive/2008/07/08/8705314.aspx)
@@ -102,6 +106,9 @@ Note the links here are categorized by their topic instead of a chronological or
 
 ### Taskbar
 * [How do I prevent users from pinning my program to the taskbar?](http://blogs.msdn.com/b/oldnewthing/archive/2011/06/01/10170113.aspx)
+* [Instead of creating something and then trying to hide it, simply don't create it in the first place](http://blogs.msdn.com/b/oldnewthing/archive/2012/02/22/10270776.aspx) (tray icon)
+* [What if my application is really two applications bundled into a single file, and I want them collected into two groups on the taskbar in Windows 7?](http://blogs.msdn.com/b/oldnewthing/archive/2012/08/17/10340743.aspx)
+* [How do I customize how my application windows are grouped in the Taskbar?](http://blogs.msdn.com/b/oldnewthing/archive/2012/08/20/10341464.aspx)
 
 ## HWND (General Point of View)
 
@@ -119,6 +126,9 @@ Note the links here are categorized by their topic instead of a chronological or
 * [Why does my control send its notifications to the wrong window after I reparent it?](http://blogs.msdn.com/b/oldnewthing/archive/2010/03/16/9979112.aspx)
 * [How do I indicate that I want my window to follow right-to-left layout rules?](http://blogs.msdn.com/b/oldnewthing/archive/2010/06/11/10023274.aspx)
 * [`WindowFromPoint`, `ChildWindowFromPoint`, `RealChildWindowFromPoint`, when will it all end?](http://blogs.msdn.com/b/oldnewthing/archive/2010/12/30/10110077.aspx)
+* [Why isn't my transparent static control transparent?](http://blogs.msdn.com/b/oldnewthing/archive/2011/10/28/10230811.aspx) (`WS_EX_TRANSPARENT`)
+* [Like the cake, `WS_EX_TRANSPARENT` is a lie, or at least not the entire truth](http://blogs.msdn.com/b/oldnewthing/archive/2012/12/17/10378525.aspx)
+* [`GetParent`, just as confusing as EnumClaw, but it's an actual function!](http://blogs.msdn.com/b/oldnewthing/archive/2011/12/07/10244820.aspx) (`GetAncestor()`, `GetWindow()`)
 
 ### Window Classes
 * [What is the `HINSTANCE` passed to `CreateWindow` and `RegisterClass` used for?](http://blogs.msdn.com/b/oldnewthing/archive/2005/04/18/409205.aspx)
@@ -127,6 +137,7 @@ Note the links here are categorized by their topic instead of a chronological or
 * [What does `CS_SAVEBITS` do?](http://blogs.msdn.com/b/oldnewthing/archive/2006/04/28/586018.aspx)
 * [What does the `CS_OWNDC` class style do?](http://blogs.msdn.com/b/oldnewthing/archive/2006/06/01/612970.aspx)
 * [What does the `CS_CLASSDC` class style do?](http://blogs.msdn.com/b/oldnewthing/archive/2006/06/02/614235.aspx)
+* [Why does `PrintWindow` hate `CS_PARENTDC`? Because EVERYBODY hates `CS_PARENTDC`!](http://blogs.msdn.com/b/oldnewthing/archive/2012/06/04/10314472.aspx)
 * [Safer subclassing](http://blogs.msdn.com/b/oldnewthing/archive/2003/11/11/55653.aspx)
 * [Private classes, superclassing, and global subclassing](http://blogs.msdn.com/b/oldnewthing/archive/2010/02/15/9963386.aspx)
 * [What makes `RealGetWindowClass` so much more real than `GetClassName`?](http://blogs.msdn.com/b/oldnewthing/archive/2010/12/31/10110524.aspx)
@@ -143,6 +154,7 @@ Note the links here are categorized by their topic instead of a chronological or
 ### DWM
 * [Why doesn't my program receive the `WM_DWMSENDICONICTHUMBNAIL` message when I ask for an iconic representation?](http://blogs.msdn.com/b/oldnewthing/archive/2010/02/05/9958537.aspx)
 * [The `MARGINS` parameter to the `DwmExtendFrameIntoClientArea` function controls how far the frame extends into the client area](http://blogs.msdn.com/b/oldnewthing/archive/2011/01/13/10115057.aspx)
+* [How do I suppress the default animation that occurs when I hide or show a window?](http://blogs.msdn.com/b/oldnewthing/archive/2012/10/03/10355307.aspx)
 
 ### Dialogs
 * [Why can't I create my dialog box? Rookie mistake #1](http://blogs.msdn.com/b/oldnewthing/archive/2007/02/06/1612199.aspx)
@@ -158,7 +170,6 @@ Note the links here are categorized by their topic instead of a chronological or
 * [Other tricks with WM_GETDLGCODE](http://blogs.msdn.com/b/oldnewthing/archive/2003/11/26/55872.aspx)
 * [`GetDialogBaseUnits` is a crock](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/17/74811.aspx)
 * [Why are dialog boxes initially created hidden?](http://blogs.msdn.com/b/oldnewthing/archive/2004/03/11/87941.aspx)
-* [What is the `DS_CONTROL` style for?](http://blogs.msdn.com/b/oldnewthing/archive/2004/07/30/201988.aspx)
 * [What's the deal with the `DS_SHELLFONT` flag?](http://blogs.msdn.com/b/oldnewthing/archive/2005/02/04/366987.aspx)
 * [Why does `DS_SHELLFONT = DS_FIXEDSYS | DS_SETFONT`?](http://blogs.msdn.com/b/oldnewthing/archive/2005/02/07/368423.aspx)
 * [How to set focus in a dialog box](http://blogs.msdn.com/b/oldnewthing/archive/2004/08/02/205624.aspx)
@@ -169,6 +180,13 @@ Note the links here are categorized by their topic instead of a chronological or
 * [What does `TranslateAccelerator` do?](http://blogs.msdn.com/b/oldnewthing/archive/2008/05/23/8535427.aspx)
 * [Why are accelerators for hidden controls still active?](http://blogs.msdn.com/b/oldnewthing/archive/2008/06/02/8568490.aspx)
 * [Why doesn't the TAB key work on controls I've marked as `WS_TABSTOP`?](http://blogs.msdn.com/b/oldnewthing/archive/2010/09/30/10069580.aspx)
+* [You can't use the `WM_USER` message in a dialog box](http://blogs.msdn.com/b/oldnewthing/archive/2012/10/24/10362204.aspx)
+
+### Nested/Embedded Dialogs
+* [What is the `DS_CONTROL` style for?](http://blogs.msdn.com/b/oldnewthing/archive/2004/07/30/201988.aspx)
+* [It's not a good idea to give multiple controls on a dialog box the same ID](http://blogs.msdn.com/b/oldnewthing/archive/2012/06/19/10321772.aspx)
+* [When embedding a dialog inside another, make sure you don't accidentally create duplicate control IDs](http://blogs.msdn.com/b/oldnewthing/archive/2012/06/20/10321982.aspx)
+* [When the default pushbutton is invoked, the invoke goes to the top-level dialog](http://blogs.msdn.com/b/oldnewthing/archive/2012/06/21/10322387.aspx)
 
 ### Common Dialogs
 * [Why doesn't my `MessageBox` wrap at the right location?](http://blogs.msdn.com/b/oldnewthing/archive/2011/06/24/10178386.aspx)
@@ -212,6 +230,7 @@ Note the links here are categorized by their topic instead of a chronological or
 * [What other effects does `DS_SHELLFONT` have on property sheet pages?](http://blogs.msdn.com/b/oldnewthing/archive/2005/02/08/369090.aspx)
 * [`PSM_ISDIALOGMESSAGE` is to modeless property sheets as `IsDialogMessage` is to modeless dialog boxes](http://blogs.msdn.com/b/oldnewthing/archive/2010/03/09/9975189.aspx)
 * [You can extend the `PROPSHEETPAGE` structure with your own bonus data](http://blogs.msdn.com/b/oldnewthing/archive/2011/03/18/10142859.aspx)
+* [The `PSN_SETACTIVE` notification is sent each time your wizard page is activated](http://blogs.msdn.com/b/oldnewthing/archive/2011/10/21/10228382.aspx)
 
 ## Controls
 * [Just because you're a control doesn't mean that you're necessarily inside a dialog box](http://blogs.msdn.com/b/oldnewthing/archive/2007/08/20/4470527.aspx)
@@ -302,6 +321,7 @@ Note the links here are categorized by their topic instead of a chronological or
 * [Why is there no `WM_MOUSEENTER` message?](http://blogs.msdn.com/b/oldnewthing/archive/2003/10/13/55279.aspx)
 * [Why do I get spurious `WM_MOUSEMOVE` messages?](http://blogs.msdn.com/b/oldnewthing/archive/2003/10/01/55108.aspx)
 * [Sure, I can get spurious `WM_MOUSEMOVE` messages, but why do they keep streaming in?](http://blogs.msdn.com/b/oldnewthing/archive/2009/06/17/9763416.aspx)
+* [How do I get mouse messages faster than `WM_MOUSEMOVE`?](http://blogs.msdn.com/b/oldnewthing/archive/2012/03/14/10282406.aspx)
 * [Why do I have to return this goofy value for `WM_DEVICECHANGE`?](http://blogs.msdn.com/b/oldnewthing/archive/2003/12/05/55936.aspx)
 * [`WM_KILLFOCUS` is the wrong time to do field validation](http://blogs.msdn.com/b/oldnewthing/archive/2004/04/19/115912.aspx)
 * [Pitfalls in handling the `WM_CONTEXTMENU` message](http://blogs.msdn.com/b/oldnewthing/archive/2004/09/21/232369.aspx)
@@ -322,9 +342,11 @@ Note the links here are categorized by their topic instead of a chronological or
 * [Who is responsible for destroying the font passed in the WM_SETFONT message?](http://blogs.msdn.com/b/oldnewthing/archive/2008/09/12/8945692.aspx)
 * [How slow do you have to slow-double-click for it to be a rename?](http://blogs.msdn.com/b/oldnewthing/archive/2008/11/10/9056610.aspx)
 * [Why doesn't the `MoveWindow` function generate the `WM_GETMINMAXINFO` message?](http://blogs.msdn.com/b/oldnewthing/archive/2009/03/09/9466834.aspx)
+* [`WM_NCHITTEST` is for hit-testing, and hit-testing can happen for reasons other than the mouse being over your window](http://blogs.msdn.com/b/oldnewthing/archive/2011/02/18/10131176.aspx)
+* [Paint messages will come in as fast as you let them](http://blogs.msdn.com/b/oldnewthing/archive/2011/12/19/10249000.aspx) (`WM_PAINT`)
 * [What is the implementation of `WM_PRINTCLIENT`?](http://blogs.msdn.com/b/oldnewthing/archive/2009/03/30/9517659.aspx)
 * [There's a default implementation for `WM_SETREDRAW`, but you might be able to do better](http://blogs.msdn.com/b/oldnewthing/archive/2011/01/24/10119211.aspx)
-* [`WM_NCHITTEST` is for hit-testing, and hit-testing can happen for reasons other than the mouse being over your window](http://blogs.msdn.com/b/oldnewthing/archive/2011/02/18/10131176.aspx)
+
 
 ## GDI
 
@@ -368,6 +390,7 @@ Note the links here are categorized by their topic instead of a chronological or
 ### `UXTHEME.DLL`
 * [`BeginBufferedPaint`: It's not just for buffered painting any more](http://blogs.msdn.com/b/oldnewthing/archive/2011/05/20/10166505.aspx)
 * [How do `IsThemeActive`, `IsAppThemed`, and `IsCompositionActive` differ?](http://blogs.msdn.com/b/oldnewthing/archive/2011/05/26/10168421.aspx)
+* [How do I get the tabbed dialog effect on my own custom tabbed dialog?](http://blogs.msdn.com/b/oldnewthing/archive/2012/11/05/10365656.aspx)
 
 ### Multiple Monitors
 * [For better performance, set all your monitors to the same color format](http://blogs.msdn.com/b/oldnewthing/archive/2010/02/08/9959494.aspx)
@@ -375,12 +398,20 @@ Note the links here are categorized by their topic instead of a chronological or
 * [Why does the primary monitor have (0,0) as its upper left coordinate?](http://blogs.msdn.com/b/oldnewthing/archive/2010/08/20/10052248.aspx)
 * [How do I get the color depth of the screen?](http://blogs.msdn.com/b/oldnewthing/archive/2010/10/13/10075056.aspx)
 
+## Accessibility
+
+* [Accessibility is not just for people with disabilities](http://blogs.msdn.com/b/oldnewthing/archive/2006/08/16/702526.aspx)
+* [How to retrieve text under the cursor (mouse pointer)](http://blogs.msdn.com/b/oldnewthing/archive/2004/04/23/118893.aspx)
+* [How do I set an accessible name on an unlabeled control?](http://blogs.msdn.com/b/oldnewthing/archive/2011/10/13/10224265.aspx)
+* [How can I get notified when some other window is destroyed?](http://blogs.msdn.com/b/oldnewthing/archive/2011/10/26/10230020.aspx)
+
 ## COM
 
 * [The layout of a COM object](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/05/68017.aspx)
 * [The macros for declaring and implementing COM interfaces](http://blogs.msdn.com/b/oldnewthing/archive/2004/10/05/238050.aspx)
 * [User interface code + multi-threaded apartment = death](http://blogs.msdn.com/b/oldnewthing/archive/2008/04/24/8420242.aspx)
 * [Why does COM require output pointers to be initialized even on failure?](http://blogs.msdn.com/b/oldnewthing/archive/2009/12/31/9942465.aspx)
+* [What does the `COINIT_SPEED_OVER_MEMORY` flag to `CoInitializeEx` do?](http://blogs.msdn.com/b/oldnewthing/archive/2012/11/08/10366704.aspx)
 * [Adjustor thunks](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/06/68695.aspx)
 * [The ways people mess up `IUnknown::QueryInterface`](http://blogs.msdn.com/b/oldnewthing/archive/2004/03/26/96777.aspx)
 * [The ways people mess up `IUnknown::QueryInterface`, episode 2](http://blogs.msdn.com/b/oldnewthing/archive/2009/09/25/9899238.aspx)
@@ -402,6 +433,8 @@ Note the links here are categorized by their topic instead of a chronological or
 
 ### Clipboard
 * [What happens when applications try to copy text by sending `Ctrl+C`](http://blogs.msdn.com/b/oldnewthing/archive/2011/06/23/10178000.aspx)
+* [How do I make it so that users can copy static text on a dialog box to the clipboard easily?](http://blogs.msdn.com/b/oldnewthing/archive/2012/03/01/10275051.aspx)
+* [What is the proper handling of `WM_RENDERFORMAT` and `WM_RENDERALLFORMATS`?](http://blogs.msdn.com/b/oldnewthing/archive/2012/12/24/10380437.aspx)
 
 ### Drag and Drop
 * [What a drag: Dragging text](http://blogs.msdn.com/b/oldnewthing/archive/2008/03/11/8080077.aspx)
@@ -417,7 +450,7 @@ Note the links here are categorized by their topic instead of a chronological or
 * [How do I accept files to be opened via `IDropTarget` instead of on the command line?](http://blogs.msdn.com/b/oldnewthing/archive/2010/05/03/10006065.aspx)
 * [How do I accept files to be opened via `IDropTarget` instead of on the command line? - bonus content](http://blogs.msdn.com/b/oldnewthing/archive/2010/05/28/10016692.aspx)
 
-### IMoniker
+### `IMoniker`
 * [Pidls and monikers do roughly the same thing, just backwards](http://blogs.msdn.com/b/oldnewthing/archive/2006/07/12/663365.aspx)
 
 ### Context Menu (`IContextMenu`)
@@ -434,6 +467,8 @@ Note the links here are categorized by their topic instead of a chronological or
 * [How to host an `IContextMenu`, part 10 - Composite extensions - groundwork](http://blogs.msdn.com/b/oldnewthing/archive/2004/10/06/238630.aspx)
 * [How to host an `IContextMenu`, part 11 - Composite extensions - composition](http://blogs.msdn.com/b/oldnewthing/archive/2004/10/07/239197.aspx)
 * [Simplifying context menu extensions with `IExecuteCommand`](http://blogs.msdn.com/b/oldnewthing/archive/2010/03/12/9977246.aspx)
+* [Do not access the disk in your `IContextMenu` handler, no really, don't do it](http://blogs.msdn.com/b/oldnewthing/archive/2011/10/03/10218997.aspx)
+* [Sure, we do that: Context menu edition](http://blogs.msdn.com/b/oldnewthing/archive/2012/05/16/10305605.aspx)
 
 ### IMultiLanguage
 * [Converting between `LCID`s and RFC 1766 language codes](http://blogs.msdn.com/b/oldnewthing/archive/2006/01/05/509642.aspx)
@@ -452,6 +487,7 @@ Note the links here are categorized by their topic instead of a chronological or
 * [Querying information from an Explorer window](http://blogs.msdn.com/b/oldnewthing/archive/2004/07/20/188696.aspx)
 * [Simple things you can do with the `ShellExecuteEx` function](http://blogs.msdn.com/b/oldnewthing/archive/2004/11/26/270710.aspx)
 * [What were `ShellExecute` hooks designed for?](http://blogs.msdn.com/b/oldnewthing/archive/2008/09/10/8938051.aspx)
+* [Why does `ShellExecute` return `SE_ERR_ACCESSDENIED` for nearly everything?](http://blogs.msdn.com/b/oldnewthing/archive/2012/10/18/10360604.aspx)
 * [What is the difference between `CSIDL_DESKTOP` and `CSIDL_DESKTOPDIRECTORY`?](http://blogs.msdn.com/b/oldnewthing/archive/2009/07/30/9852685.aspx)
 * [`SHCIDS_CANONICALONLY` is the moral equivalent in the shell namespace of the Unicode ordinal comparison](http://blogs.msdn.com/b/oldnewthing/archive/2009/08/07/9859707.aspx)
 * [Don't forget to double-null-terminate those strings you pass to SHFileOperation](http://blogs.msdn.com/b/oldnewthing/archive/2010/02/18/9965469.aspx)
@@ -467,6 +503,10 @@ Note the links here are categorized by their topic instead of a chronological or
 * [How can I get information about the items in the Recycle Bin?](http://blogs.msdn.com/b/oldnewthing/archive/2011/08/30/10202076.aspx)
 * [Modernizing our simple program that retrieves information about the items in the Recycle Bin](http://blogs.msdn.com/b/oldnewthing/archive/2011/08/31/10203215.aspx)
 * [Invoking commands on items in the Recycle Bin](http://blogs.msdn.com/b/oldnewthing/archive/2011/09/01/10204404.aspx)
+* [How do I perform shell file operations while avoiding shell copy hooks?](http://blogs.msdn.com/b/oldnewthing/archive/2012/03/30/10289176.aspx)
+* [Command line tool to manage Windows 7 Libraries, with source code](http://blogs.msdn.com/b/oldnewthing/archive/2012/08/28/10343980.aspx) (`IShellLibrary)
+* [`IShellFolder::BindToObject` is a high-traffic method; don't do any heavy lifting](http://blogs.msdn.com/b/oldnewthing/archive/2012/09/14/10349265.aspx)
+* [How do I invoke a verb on an `IShellItemArray`?](http://blogs.msdn.com/b/oldnewthing/archive/2012/09/20/10351107.aspx)
 
 ## Input/Output
 * [Developing the method for taking advantage of the fact that the `OVERLAPPED` associated with asynchronous I/O is passed by address](http://blogs.msdn.com/b/oldnewthing/archive/2010/12/20/10107027.aspx)
@@ -479,11 +519,14 @@ Note the links here are categorized by their topic instead of a chronological or
 * [Looking at the problem at the wrong level: Closing a process's `stdin`](http://blogs.msdn.com/b/oldnewthing/archive/2011/07/06/10183368.aspx)
 * [`ReadDirectoryChangesW` reads directory changes, but what if the directory doesn't change?](http://blogs.msdn.com/b/oldnewthing/archive/2011/08/12/10195186.aspx)
 * [Why does my asynchronous I/O complete synchronously?](http://blogs.msdn.com/b/oldnewthing/archive/2011/09/23/10215586.aspx)
+* [How do `FILE_FLAG_SEQUENTIAL_SCAN` and `FILE_FLAG_RANDOM_ACCESS` affect how the operating system treats my file?](http://blogs.msdn.com/b/oldnewthing/archive/2012/01/20/10258690.aspx)
+* [You can use an `OVERLAPPED` structure with synchronous I/O, too](http://blogs.msdn.com/b/oldnewthing/archive/2012/04/05/10290954.aspx)
 
 ### Files and Directories
 * [How can I tell that a directory is really a recycle bin?](http://blogs.msdn.com/b/oldnewthing/archive/2008/09/18/8956382.aspx)
 * [How can I tell that a directory is weird and should be excluded from the user interface?](http://blogs.msdn.com/b/oldnewthing/archive/2008/09/19/8957958.aspx)
 * [How do I get information about the target of a symbolic link?](http://blogs.msdn.com/b/oldnewthing/archive/2010/02/12/9962359.aspx)
+* [How do I access a file without updating its last-access time?](http://blogs.msdn.com/b/oldnewthing/archive/2011/10/10/10222560.aspx)
 
 ## Security (Permissions, Attributes & Identifiers)
 
