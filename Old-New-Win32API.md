@@ -1,10 +1,10 @@
-(As of now, this is heavily incomplete. The [Old New Thing archive](http://blogs.msdn.com/b/oldnewthing/p/archives.aspx) has been scanned till September 2015.)
-
 This page is list of bookmarks to those posts of Raymond Chen's blog [The Old New Thing](http://blogs.msdn.com/b/oldnewthing) which are about Win32API. The reason why I manage this page is that it often provides information which is missing on MSDN, or which is described too cryptically on MSDN and that the blog is not easily searchable.
 
 Another benefit of his blog is that his posts have very stable and permanent URLs (unlike MSDN which is infamous for being constantly in a motion and breaking old links).
 
 Note the links here are categorized by their topic instead of a chronological order. In some cases, the articles is present multiple times if it really falls into several categories.
+
+(As of now, this is heavily incomplete. The [Old New Thing archive](http://blogs.msdn.com/b/oldnewthing/p/archives.aspx) has been scanned till September 2015.)
 
 ## Processes & Threads
 
