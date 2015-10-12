@@ -19,7 +19,7 @@ Note the links here are categorized by their topic instead of a chronological or
 * [In pursuit of the message queue](http://blogs.msdn.com/b/oldnewthing/archive/2006/02/21/536055.aspx)
 * [Enumerating threads in a process](http://blogs.msdn.com/b/oldnewthing/archive/2006/02/23/537856.aspx)
 * [Win32 user interface work is inherently single-threaded](http://blogs.msdn.com/b/oldnewthing/archive/2007/10/18/5501378.aspx)
-* [What's the difference between the `wParam` of the `WM_NOTIFY` message and the `idFrom` in the `NMHDR` structure.
+* [What's the difference between the `wParam` of the `WM_NOTIFY` message and the `idFrom` in the `NMHDR` structure.](http://blogs.msdn.com/b/oldnewthing/archive/2013/12/04/10473637.aspx)
 
 
 ### Thread Affinity of Objects
