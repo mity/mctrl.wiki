@@ -19,8 +19,6 @@ Note the links here are categorized by their topic instead of a chronological or
 * [In pursuit of the message queue](http://blogs.msdn.com/b/oldnewthing/archive/2006/02/21/536055.aspx)
 * [Enumerating threads in a process](http://blogs.msdn.com/b/oldnewthing/archive/2006/02/23/537856.aspx)
 * [Win32 user interface work is inherently single-threaded](http://blogs.msdn.com/b/oldnewthing/archive/2007/10/18/5501378.aspx)
-* [What's the difference between the `wParam` of the `WM_NOTIFY` message and the `idFrom` in the `NMHDR` structure.](http://blogs.msdn.com/b/oldnewthing/archive/2013/12/04/10473637.aspx)
-
 
 ### Thread Affinity of Objects
 * [Thread affinity of user interface objects, part 1: Window handles](http://blogs.msdn.com/b/oldnewthing/archive/2005/10/10/479124.aspx)
@@ -384,6 +382,7 @@ Note the links here are categorized by their topic instead of a chronological or
 * [How does `PostQuitMessage` know which thread to post the quit message to?](http://blogs.msdn.com/b/oldnewthing/archive/2009/01/12/9306611.aspx)
 * [Restating the obvious about the `WM_COMMAND` message](http://blogs.msdn.com/b/oldnewthing/archive/2006/03/02/542115.aspx)
 * [Restating the obvious about the `WM_NOTIFY` message](http://blogs.msdn.com/b/oldnewthing/archive/2009/08/21/9877791.aspx)
+* [What's the difference between the `wParam` of the `WM_NOTIFY` message and the `idFrom` in the `NMHDR` structure.](http://blogs.msdn.com/b/oldnewthing/archive/2013/12/04/10473637.aspx)
 * [Use `WM_WINDOWPOSCHANGED` to react to window state changes](http://blogs.msdn.com/b/oldnewthing/archive/2008/01/15/7113860.aspx)
 * [Use `WM_WINDOWPOSCHANGING` to intercept window state changes](http://blogs.msdn.com/b/oldnewthing/archive/2008/01/16/7123299.aspx)
 * [Windows doesn't close windows when a user logs off; that's your call](http://blogs.msdn.com/b/oldnewthing/archive/2008/04/21/8413175.aspx) (`WM_ENDSESSION`)
