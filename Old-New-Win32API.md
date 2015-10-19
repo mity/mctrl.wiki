@@ -677,3 +677,4 @@ Note the links here are categorized by their topic instead of a chronological or
 * [Creating a shared memory block that can grow in size](http://blogs.msdn.com/b/oldnewthing/archive/2015/01/30/10589818.aspx)
 * [How can I tell if Windows Update is waiting for the system to reboot?](http://blogs.msdn.com/b/oldnewthing/archive/2015/09/21/10642727.aspx)
 * [How do I call `SetTimer` with a timer ID that is guaranteed not to conflict with any other timer ID?](http://blogs.msdn.com/b/oldnewthing/archive/2015/09/24/10643494.aspx)
+* [What does it mean when a display change is temporary?](http://blogs.msdn.com/b/oldnewthing/archive/2008/01/04/6973747.aspx)
