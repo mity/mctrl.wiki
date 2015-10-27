@@ -195,7 +195,7 @@ Note the links here are categorized by their topic instead of a chronological or
 * [Using the TAB key to navigate in non-dialogs, redux](http://blogs.msdn.com/b/oldnewthing/archive/2013/10/09/10455284.aspx)
 * [Preventing edit control text from being autoselected in a dialog box](http://blogs.msdn.com/b/oldnewthing/archive/2003/11/14/55678.aspx)
 * [Those who do not understand the dialog manager are doomed to reimplement it, badly](http://blogs.msdn.com/b/oldnewthing/archive/2007/06/27/3555596.aspx)
-* [Other tricks with WM_GETDLGCODE](http://blogs.msdn.com/b/oldnewthing/archive/2003/11/26/55872.aspx)
+* [Other tricks with `WM_GETDLGCODE`](http://blogs.msdn.com/b/oldnewthing/archive/2003/11/26/55872.aspx)
 * [`GetDialogBaseUnits` is a crock](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/17/74811.aspx)
 * [Why are dialog boxes initially created hidden?](http://blogs.msdn.com/b/oldnewthing/archive/2004/03/11/87941.aspx)
 * [What's the deal with the `DS_SHELLFONT` flag?](http://blogs.msdn.com/b/oldnewthing/archive/2005/02/04/366987.aspx)
