@@ -631,7 +631,7 @@ Note the links here are categorized by their topic instead of a chronological or
 * [How do I access a file without updating its last-access time?](http://blogs.msdn.com/b/oldnewthing/archive/2011/10/10/10222560.aspx)
 * [How do I show the contents of a directory while respecting the user's preferences for hidden and super-hidden files as well as the user's language preferences?](http://blogs.msdn.com/b/oldnewthing/archive/2014/03/17/10508309.aspx)
 * [You can use a file as a synchronization object, too](http://blogs.msdn.com/b/oldnewthing/archive/2014/09/05/10555220.aspx)
-* [The MoveSecurityAttributes policy affects only how Explorer recalculates ACLs when a file is moved; everybody else is on their own](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/14/10647632.aspx)
+* [The `MoveSecurityAttributes` policy affects only how Explorer recalculates ACLs when a file is moved; everybody else is on their own](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/14/10647632.aspx)
 
 ## Security (Permissions, Attributes & Identifiers)
 
@@ -690,4 +690,4 @@ Note the links here are categorized by their topic instead of a chronological or
 * [How do I call `SetTimer` with a timer ID that is guaranteed not to conflict with any other timer ID?](http://blogs.msdn.com/b/oldnewthing/archive/2015/09/24/10643494.aspx)
 * [What does it mean when a display change is temporary?](http://blogs.msdn.com/b/oldnewthing/archive/2008/01/04/6973747.aspx)
 * [How do I obtain the comment for a share?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/05/10645685.aspx)
-* [Calling ShutdownBlockReasonCreate from my service doesn't stop the user from shutting down](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/02/10645221.aspx)
+* [Calling `ShutdownBlockReasonCreate` from my service doesn't stop the user from shutting down](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/02/10645221.aspx)
