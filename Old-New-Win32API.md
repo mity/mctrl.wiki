@@ -4,7 +4,7 @@ Another benefit of his blog is that his posts have very stable and permanent URL
 
 Note the links here are categorized by their topic instead of a chronological order. In some cases, the articles is present multiple times if it really falls into several categories.
 
-(As of now, this is heavily incomplete. The [Old New Thing archive](http://blogs.msdn.com/b/oldnewthing/p/archives.aspx) has been scanned till September 2015.)
+(As of now, this is heavily incomplete. The [Old New Thing archive](http://blogs.msdn.com/b/oldnewthing/p/archives.aspx) has been scanned till the end of October 2015.)
 
 ## Processes & Threads
 
@@ -469,6 +469,7 @@ Note the links here are categorized by their topic instead of a chronological or
 
 * [The layout of a COM object](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/05/68017.aspx)
 * [The macros for declaring and implementing COM interfaces](http://blogs.msdn.com/b/oldnewthing/archive/2004/10/05/238050.aspx)
+* [What's the difference between `UuidFromString`, `IIDFromString`, `CLSIDFromString`, `GUIDFromString`...](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/15/10647906.aspx)
 * [An introduction to COM connection points](http://blogs.msdn.com/b/oldnewthing/archive/2013/06/11/10424940.aspx)
 * [Dispatch interfaces as connection point interfaces](http://blogs.msdn.com/b/oldnewthing/archive/2013/06/12/10425215.aspx)
 * [What happens to my COM server-side object when clients die unexpectedly?](http://blogs.msdn.com/b/oldnewthing/archive/2014/04/09/10515424.aspx)
@@ -499,6 +500,12 @@ Note the links here are categorized by their topic instead of a chronological or
 * [How do I obtain the computer manufacturer's name via C++?](http://blogs.msdn.com/b/oldnewthing/archive/2014/01/06/10487119.aspx)
 * [The stream pointer position in `IDataObject::GetData` and `IDataObject::GetDataHere` is significant](http://blogs.msdn.com/b/oldnewthing/archive/2014/09/18/10558763.aspx)
 * [Why is there a `BSTR` cache anyway?](http://blogs.msdn.com/b/oldnewthing/archive/2015/01/07/10584656.aspx)
+
+### Marshaling
+* [What is COM marshaling and how do I use it?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/20/10648886.aspx)
+* [What are the rules for `CoMarshalInterThreadInterfaceInStream` and `CoGetInterfaceAndReleaseStream`?](blogs.msdn.com/b/oldnewthing/archive/2015/10/21/10649190.aspx)
+* [What are the rules for `CoMarshalInterface` and `CoUnmarshalInterface`?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/22/10649480.aspx)
+* [`CoGetInterfaceAndReleaseStream` does not mix with smart pointers](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/23/10649707.aspx)
 
 ### Clipboard
 * [What happens when applications try to copy text by sending `Ctrl+C`](http://blogs.msdn.com/b/oldnewthing/archive/2011/06/23/10178000.aspx)
@@ -595,6 +602,9 @@ Note the links here are categorized by their topic instead of a chronological or
 * [Customizing item enumeration with `IShellItem`, the old-fashioned way](http://blogs.msdn.com/b/oldnewthing/archive/2015/02/02/10590344.aspx)
 * [How do I create an `IShellItemArray` from a bunch of file paths?](http://blogs.msdn.com/b/oldnewthing/archive/2014/03/14/10507794.aspx)
 * [How do I invoke a verb on an `IShellItemArray`?](http://blogs.msdn.com/b/oldnewthing/archive/2012/09/20/10351107.aspx)
+* [How does a shell namespace extension provide icons for virtual items that track the standard icons set by the user's file associations?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/09/10646703.aspx)
+* [How do I get the user-customed name of My Computer or Recycle Bin?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/12/10647157.aspx)
+* [How do I get the user-customized name of a mapped network drive?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/19/10648612.aspx)
 
 ## Input/Output
 * [Developing the method for taking advantage of the fact that the `OVERLAPPED` associated with asynchronous I/O is passed by address](http://blogs.msdn.com/b/oldnewthing/archive/2010/12/20/10107027.aspx)
@@ -621,6 +631,7 @@ Note the links here are categorized by their topic instead of a chronological or
 * [How do I access a file without updating its last-access time?](http://blogs.msdn.com/b/oldnewthing/archive/2011/10/10/10222560.aspx)
 * [How do I show the contents of a directory while respecting the user's preferences for hidden and super-hidden files as well as the user's language preferences?](http://blogs.msdn.com/b/oldnewthing/archive/2014/03/17/10508309.aspx)
 * [You can use a file as a synchronization object, too](http://blogs.msdn.com/b/oldnewthing/archive/2014/09/05/10555220.aspx)
+* [The MoveSecurityAttributes policy affects only how Explorer recalculates ACLs when a file is moved; everybody else is on their own](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/14/10647632.aspx)
 
 ## Security (Permissions, Attributes & Identifiers)
 
@@ -678,3 +689,5 @@ Note the links here are categorized by their topic instead of a chronological or
 * [How can I tell if Windows Update is waiting for the system to reboot?](http://blogs.msdn.com/b/oldnewthing/archive/2015/09/21/10642727.aspx)
 * [How do I call `SetTimer` with a timer ID that is guaranteed not to conflict with any other timer ID?](http://blogs.msdn.com/b/oldnewthing/archive/2015/09/24/10643494.aspx)
 * [What does it mean when a display change is temporary?](http://blogs.msdn.com/b/oldnewthing/archive/2008/01/04/6973747.aspx)
+* [How do I obtain the comment for a share?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/05/10645685.aspx)
+* [Calling ShutdownBlockReasonCreate from my service doesn't stop the user from shutting down](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/02/10645221.aspx)
