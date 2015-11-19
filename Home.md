@@ -1,6 +1,6 @@
 mCtrl is C library providing set of additional user interface controls for Windows, intended to be complementary to standard Win32API controls from USER32.DLL and COMCTL32.DLL.
 
-More info and release packages can be found on sourceforge:
+More info and release packages can be found on mctrl.org:
 
  - Project home: http://mctrl.org
  - Download area: http://mctrl.org/download.php
