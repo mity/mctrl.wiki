@@ -2,7 +2,7 @@ mCtrl is C library providing set of additional user interface controls for Windo
 
 More info and release packages can be found on sourceforge:
 
- - Project home: http://mctrl.sf.net 
- - Download area: http://sf.net/projects/mctrl/files/mctrl
+ - Project home: http://mctrl.org
+ - Download area: http://mctrl.org/download.php
 
 This wiki serves mainly as a place where some development information are shared. If you are just **using** mCtrl, refer rather to mCtrl documentation then here. If you want to **participate**, you may find some useful information here.
