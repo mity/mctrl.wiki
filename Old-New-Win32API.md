@@ -4,7 +4,7 @@ Another benefit of his blog is that his posts have very stable and permanent URL
 
 Note the links here are categorized by their topic instead of a chronological order. In some cases, the articles is present multiple times if it really falls into several categories.
 
-(As of now, this is heavily incomplete. The [Old New Thing archive](http://blogs.msdn.com/b/oldnewthing/p/archives.aspx) has been scanned till the end of October 2015.)
+(As of now, this is heavily incomplete. The [Old New Thing archive](http://blogs.msdn.com/b/oldnewthing/p/archives.aspx) has been scanned till the end of December 2015.)
 
 ## Processes & Threads
 
@@ -401,6 +401,9 @@ Note the links here are categorized by their topic instead of a chronological or
 * [If my `WM_TIMER` handler takes longer than the timer period, will my queue fill up with `WM_TIMER` messages?](http://blogs.msdn.com/b/oldnewthing/archive/2014/12/04/10577881.aspx)
 * [Killing a window timer prevents the `WM_TIMER` message from being generated for that timer, but it doesn't retroactively remove ones that were already generated](http://blogs.msdn.com/b/oldnewthing/archive/2014/12/05/10578385.aspx)
 
+### Hooking
+* [How can I get notified when the cursor changes?](https://blogs.msdn.microsoft.com/oldnewthing/20151116-00/?p=92091)
+
 ## GDI
 
 * [Can you create an information context for the display?](http://blogs.msdn.com/b/oldnewthing/archive/2009/09/14/9894751.aspx)
@@ -605,6 +608,9 @@ Note the links here are categorized by their topic instead of a chronological or
 * [How does a shell namespace extension provide icons for virtual items that track the standard icons set by the user's file associations?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/09/10646703.aspx)
 * [How do I get the user-customed name of My Computer or Recycle Bin?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/12/10647157.aspx)
 * [How do I get the user-customized name of a mapped network drive?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/19/10648612.aspx)
+* [Enumerating all the programs that can open a particular file extension](https://blogs.msdn.microsoft.com/oldnewthing/20151130-00/?p=92191)
+* [Enumerating all the programs that can launch a particular protocol](https://blogs.msdn.microsoft.com/oldnewthing/20151207-00/?p=92341)
+* [How do I register a command on the desktop background context menu? (And how do I remove one I don’t like?)](https://blogs.msdn.microsoft.com/oldnewthing/20151208-00/?p=92342)
 
 ## Input/Output
 * [Developing the method for taking advantage of the fact that the `OVERLAPPED` associated with asynchronous I/O is passed by address](http://blogs.msdn.com/b/oldnewthing/archive/2010/12/20/10107027.aspx)
@@ -632,6 +638,7 @@ Note the links here are categorized by their topic instead of a chronological or
 * [How do I show the contents of a directory while respecting the user's preferences for hidden and super-hidden files as well as the user's language preferences?](http://blogs.msdn.com/b/oldnewthing/archive/2014/03/17/10508309.aspx)
 * [You can use a file as a synchronization object, too](http://blogs.msdn.com/b/oldnewthing/archive/2014/09/05/10555220.aspx)
 * [The `MoveSecurityAttributes` policy affects only how Explorer recalculates ACLs when a file is moved; everybody else is on their own](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/14/10647632.aspx)
+* [How can I append to a file and know where it got written, even if the file is being updated by multiple processes?](https://blogs.msdn.microsoft.com/oldnewthing/20151127-00/?p=92211)
 
 ## Security (Permissions, Attributes & Identifiers)
 
