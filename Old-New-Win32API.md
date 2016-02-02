@@ -4,7 +4,7 @@ Another benefit of his blog is that his posts have very stable and permanent URL
 
 Note the links here are categorized by their topic instead of a chronological order. In some cases, the articles is present multiple times if it really falls into several categories.
 
-(As of now, this is heavily incomplete. The [Old New Thing archive](http://blogs.msdn.com/b/oldnewthing/p/archives.aspx) has been scanned till the end of December 2015.)
+(The Old New Thing archive has been scanned till the end of December 2015.)
 
 ## Processes & Threads
 
