@@ -2,7 +2,7 @@ This page is list of bookmarks to those posts of Raymond Chen's blog [The Old Ne
 
 Another benefit of his blog is that his posts have very stable and permanent URLs (unlike MSDN which is infamous for being constantly in a motion and breaking old links).
 
-Note the links here are categorized by their topic instead of a chronological order. In some cases, the articles is present multiple times if it really falls into several categories.
+Note the links here are categorized by their topic instead of a chronological order. In some cases, the articles is present multiple times if it really fits into several categories.
 
 (The Old New Thing archive has been scanned till the end of December 2015.)
 
