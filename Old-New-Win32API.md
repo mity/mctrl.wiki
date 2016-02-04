@@ -4,7 +4,7 @@ Another benefit of his blog is that his posts have very stable and permanent URL
 
 Note the links here are categorized by their topic instead of a chronological order. In some cases, the articles is present multiple times if it really fits into several categories.
 
-(The Old New Thing archive has been scanned till the end of December 2015.)
+(The Old New Thing archive has been scanned till the end of January 2016.)
 
 ## Processes & Threads
 
