@@ -1,10 +1,10 @@
-This page is list of bookmarks to those posts of Raymond Chen's blog [The Old New Thing](https://blogs.msdn.microsoft.com/oldnewthing/) which are about Win32API. The reason why I manage this page is that it often provides information which is missing on MSDN, or which is described too cryptically on MSDN and that the blog is not easily searchable.
-
-Another benefit of his blog is that his posts have very stable and permanent URLs (unlike MSDN which is infamous for being constantly in a motion and breaking old links).
+This page provides mainly continually updated list of bookmarks to those posts of Raymond Chen's blog [The Old New Thing](https://blogs.msdn.microsoft.com/oldnewthing/) which are about Win32API. The reason why I manage this page is that it often provides information which is missing on MSDN, or which is described too cryptically on MSDN and that the blog is not easily searchable. Another benefit of his blog is that his posts have very stable and permanent URLs (unlike MSDN which is infamous for being constantly in a motion and breaking old links).
 
 Note the links here are categorized by their topic instead of a chronological order. In some cases, the articles is present multiple times if it really fits into several categories.
 
 (The Old New Thing archive has been scanned till the end of January 2016.)
+
+In some (rather rare cases), links to other sources are provided.
 
 ## Processes & Threads
 
@@ -631,6 +631,7 @@ Note the links here are categorized by their topic instead of a chronological or
 * [`CancelIoEx` can cancel I/O on console input, which is kind of nice](http://blogs.msdn.com/b/oldnewthing/archive/2015/03/23/10601947.aspx)
 
 ### Files and Directories
+* [The Definitive Guide on Win32 to NT Path Conversion](http://googleprojectzero.blogspot.cz/2016/02/the-definitive-guide-on-win32-to-nt.html)
 * [How can I tell that a directory is really a recycle bin?](http://blogs.msdn.com/b/oldnewthing/archive/2008/09/18/8956382.aspx)
 * [How can I tell that a directory is weird and should be excluded from the user interface?](http://blogs.msdn.com/b/oldnewthing/archive/2008/09/19/8957958.aspx)
 * [How do I get information about the target of a symbolic link?](http://blogs.msdn.com/b/oldnewthing/archive/2010/02/12/9962359.aspx)
