@@ -409,7 +409,8 @@ In some (rather rare cases), links to other sources are provided.
 
 * [Can you create an information context for the display?](http://blogs.msdn.com/b/oldnewthing/archive/2009/09/14/9894751.aspx)
 * [What does the `CS_OWNDC` class style do?](http://blogs.msdn.com/b/oldnewthing/archive/2006/06/01/612970.aspx)
-* [What does the `CS_CLASSDC` class style do?](http://blogs.msdn.com/b/oldnewthing/archive/2006/06* [How do you detect "Large Fonts"?](http://blogs.msdn.com/b/oldnewthing/archive/2004/07/14/182971.aspx) (DPI)
+* [What does the `CS_CLASSDC` class style do?](http://blogs.msdn.com/b/oldnewthing/archive/2006/06/02/614235.aspx)
+* [How do you detect "Large Fonts"?](http://blogs.msdn.com/b/oldnewthing/archive/2004/07/14/182971.aspx) (DPI)
 * [The effect of `SetCursor` lasts only until the next `SetCursor`](http://blogs.msdn.com/b/oldnewthing/archive/2005/05/25/421707.aspx)
 * [Drawing a monochrome bitmap with transparency](http://blogs.msdn.com/b/oldnewthing/archive/2005/08/03/447131.aspx)
 * [Let GDI do your RLE compression for you](http://blogs.msdn.com/b/oldnewthing/archive/2009/04/08/9537051.aspx)
