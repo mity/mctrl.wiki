@@ -298,7 +298,7 @@ In some (rather rare cases), links to other sources are provided.
 * [How do I print the contents of a rich text control?](http://blogs.msdn.com/b/oldnewthing/archive/2007/01/12/1455972.aspx)
 
 ### Scrollbars
-* Part 1 not found :(
+* [The scratch program](http://blogs.msdn.com/b/oldnewthing/archive/2003/07/23/54576.aspx)
 * [Scrollbars, part 2](http://blogs.msdn.com/b/oldnewthing/archive/2003/07/25/54582.aspx)
 * [Scrollbars, part 3: Optimizing the paint cycle](http://blogs.msdn.com/b/oldnewthing/archive/2003/07/29/54591.aspx)
 * [Scrollbars, part 4: Adding a proportional scrollbar](http://blogs.msdn.com/b/oldnewthing/archive/2003/07/31/54601.aspx)
