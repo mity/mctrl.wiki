@@ -4,7 +4,7 @@ Note the links here are categorized by their topic instead of a chronological or
 
 (The Old New Thing archive has been scanned till the end of January 2016.)
 
-In some (rather rare cases), links to other sources are provided.
+In some (rather rare) cases, links to other sources are provided.
 
 ## Processes & Threads
 
@@ -665,7 +665,7 @@ In some (rather rare cases), links to other sources are provided.
 * [Why does `WaitForMultipleObjects` return `ERROR_INVALID_PARAMETER` when all the parameters look valid to me?](http://blogs.msdn.com/b/oldnewthing/archive/2011/02/25/10133817.aspx)
 * [If more than one object causes a `WaitForMultipleObjects` to return, how do I find out about the other ones?](http://blogs.msdn.com/b/oldnewthing/archive/2015/04/09/10606269.aspx)
 
-## Other
+## Other/Uncategorized
 
 * [The secret life of `GetWindowText`](http://blogs.msdn.com/b/oldnewthing/archive/2003/08/21/54675.aspx)
 * [Painting only when your window is visible on the screen](http://blogs.msdn.com/b/oldnewthing/archive/2003/08/29/54728.aspx)
