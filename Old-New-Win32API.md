@@ -6,7 +6,73 @@ Note the links here are categorized by their topic instead of a chronological or
 
 In some (rather rare) cases, links to other sources are provided.
 
-## Processes & Threads
+## Table of Contents
+
+* [Processes and Threads](#processes-and-threads)
+  * [Thread Affinity of Objects](#thread-affinity-of-objects)
+  * [Fibers](#fibers)
+* [DLLs](#dlls)
+  * [`dllmain()`](#dllmain)
+* [Resources](#resources)
+  * [Bitmap and Icon Resources](#bitmap-and-icon-resources)
+  * [Dialog Templates](#dialog-templates)
+  * [Menu Templates and Accelerator Resources](#menu-templates-and-accelerator-resources)
+  * [String Resources](#string-resources)
+  * [Version Templates](#version-templates)
+  * [Data and Custom Resources](#data-and-custom-resources)
+* [Application (as a whole)](#application-as-a-whole)
+  * [Command Line](#command-line)
+  * [Taskbar](#taskbar)
+* [HWND (General Point of View)](#hwnd-general-point-of-view)
+  * [Window Classes](#window-classes)
+* [Top-Level Windows](#top-level-windows)
+  * [Window Frame and Caption](#window-frame-and-caption)
+  * [DWM](#dwm)
+  * [Dialogs](#dialogs)
+  * [Nested and Embedded Dialogs](#nested-and-embedded-dialogs)
+  * [Common Dialogs](#common-dialogs)
+  * [Control Navigation](#control-navigation)
+  * [Dialog Manager](#dialog-manager)
+  * [Modality](#modality)
+  * [Property Sheets](#property-sheets)
+* [Controls](#controls)
+  * [Animation Controls](#animation-controls)
+  * [Buttons](#buttons)
+  * [Edit Controls](#edit-controls)
+  * [List Views](#list-views)
+  * [Rich Text Controls](#rich-text-controls)
+  * [Scrollbars](#scrollbars)
+  * [Static Controls](#static-controls)
+  * [Toolbars](#toolbars)
+  * [Tooltips](#tooltips)
+* [Message Handling](#message-handling)
+  * [Message Flow](#message-flow)
+  * [Specific Messages](#specific-messages)
+  * [Hooking](#hooking)
+* [GDI](#gdi)
+  * [Brushes](#brushes)
+  * [DIB](#dib)
+  * [`LockWindowUpdate()`](#lockwindowupdate)
+  * [Painting Standard Elements](#painting-standard-elements)
+  * [`UXTHEME.DLL`](#uxthemedll)
+  * [Multiple Monitors](#multiple-monitors)
+* [Accessibility](#accessibility)
+* [COM](#com)
+  * [Marshaling](#marshaling)
+  * [Clipboard](#clipboard)
+  * [Drag and Drop](#drag-and-drop)
+  * [`IMoniker`](#imoniker)
+  * [`IContextMenu`](#icontextmenu)
+  * [`IMultiLanguage`](#imultilanguage)
+  * [Enumeration](#enumeration)
+  * [Shell](#shell)
+* [Input and Output](#input-and-output)
+  * [Files and Directories](#files-and-directories)
+* [Security Permissions, Attributes and Identifiers](#security=permissions-attributes-and-identifiers)
+  * [`WaitForMultipleObjects()` and Relatives](#waitformultipleobjects-and-relatives)
+* [Uncategorized](#uncategorized)
+
+## Processes and Threads
 
 * [`CreateProcess` does not wait for the process to start](http://blogs.msdn.com/b/oldnewthing/archive/2005/01/19/356048.aspx)
 * [Why does the `CreateProcess` function modify its input command line?](http://blogs.msdn.com/b/oldnewthing/archive/2009/06/01/9673254.aspx)
@@ -70,7 +136,7 @@ In some (rather rare) cases, links to other sources are provided.
 * [How can I tell that somebody used the `MAKEINTRESOURCE` macro to smuggle an integer inside a pointer?](http://blogs.msdn.com/b/oldnewthing/archive/2013/09/25/10451812.aspx)
 * [Horrifically nasty gotcha: `FindResource` and `FindResourceEx`](http://blogs.msdn.com/b/oldnewthing/archive/2015/01/01/10583784.aspx)
 
-### Bitmap & Icon Resources
+### Bitmap and Icon Resources
 * [The format of bitmap resources](http://blogs.msdn.com/b/oldnewthing/archive/2009/12/11/9935462.aspx)
 * [The format of icon resources](http://blogs.msdn.com/b/oldnewthing/archive/2012/07/20/10331787.aspx)
 * [The evolution of the ICO file format, part 1: Monochrome beginnings](http://blogs.msdn.com/b/oldnewthing/archive/2010/10/18/10077133.aspx)
@@ -84,7 +150,7 @@ In some (rather rare) cases, links to other sources are provided.
 * [The evolution of dialog templates - Summary](http://blogs.msdn.com/b/oldnewthing/archive/2004/06/24/164737.aspx)
 * [The resource compiler will helpfully add window styles for you, but if you're building a dialog template yourself, you don't get that help](http://blogs.msdn.com/b/oldnewthing/archive/2012/11/22/10370767.aspx)
 
-### Menu Templates & Accelerator Resources
+### Menu Templates and Accelerator Resources
 * [The evolution of menu templates: Introduction](http://blogs.msdn.com/b/oldnewthing/archive/2008/07/08/8705314.aspx)
 * [The evolution of menu templates: 32-bit classic menus](http://blogs.msdn.com/b/oldnewthing/archive/2008/07/11/8719254.aspx)
 * [The evolution of menu templates: 32-bit extended menus](http://blogs.msdn.com/b/oldnewthing/archive/2008/07/16/8735896.aspx)
@@ -98,7 +164,7 @@ In some (rather rare) cases, links to other sources are provided.
 * [The evolution of version resources - 32-bit version resources](http://blogs.msdn.com/b/oldnewthing/archive/2006/12/21/1340571.aspx)
 * [The evolution of version resources - corrupted 32-bit version resources](http://blogs.msdn.com/b/oldnewthing/archive/2006/12/22/1348663.aspx)
 
-### Data and Custom
+### Data and Custom Resources
 * [The format of data and custom resources](http://blogs.msdn.com/b/oldnewthing/archive/2013/08/28/10444700.aspx)
 
 ## Application (as a whole)
@@ -166,7 +232,7 @@ In some (rather rare) cases, links to other sources are provided.
 
 ## Top-Level Windows
 
-### Window Frame & Caption
+### Window Frame and Caption
 * [Getting a custom right-click menu for the caption icon](http://blogs.msdn.com/b/oldnewthing/archive/2003/10/27/55461.aspx)
 * [Drawing an active-looking caption even when not active](http://blogs.msdn.com/b/oldnewthing/archive/2003/10/29/55479.aspx)
 * [How do I suppress full window drag/resize for just one window?](http://blogs.msdn.com/b/oldnewthing/archive/2010/01/29/9955078.aspx)
@@ -211,7 +277,7 @@ In some (rather rare) cases, links to other sources are provided.
 * [Why doesn't the TAB key work on controls I've marked as `WS_TABSTOP`?](http://blogs.msdn.com/b/oldnewthing/archive/2010/09/30/10069580.aspx)
 * [You can't use the `WM_USER` message in a dialog box](http://blogs.msdn.com/b/oldnewthing/archive/2012/10/24/10362204.aspx)
 
-### Nested/Embedded Dialogs
+### Nested and Embedded Dialogs
 * [What is the `DS_CONTROL` style for?](http://blogs.msdn.com/b/oldnewthing/archive/2004/07/30/201988.aspx)
 * [It's not a good idea to give multiple controls on a dialog box the same ID](http://blogs.msdn.com/b/oldnewthing/archive/2012/06/19/10321772.aspx)
 * [When embedding a dialog inside another, make sure you don't accidentally create duplicate control IDs](http://blogs.msdn.com/b/oldnewthing/archive/2012/06/20/10321982.aspx)
@@ -270,12 +336,12 @@ In some (rather rare) cases, links to other sources are provided.
 
 * [Just because you're a control doesn't mean that you're necessarily inside a dialog box](http://blogs.msdn.com/b/oldnewthing/archive/2007/08/20/4470527.aspx)
 
-### Buttons
-* [What's the `BS_PUSHLIKE` button style for?](http://blogs.msdn.com/b/oldnewthing/archive/2007/09/21/5021765.aspx) (Don't use, obsolete. Use check box or radio button instead.)
-
 ### Animation Controls
 * [Limitations of the shell animation control](http://blogs.msdn.com/b/oldnewthing/archive/2005/02/16/374397.aspx)
 * [Why does the version 6 animation control not use a background thread?](http://blogs.msdn.com/b/oldnewthing/archive/2006/03/16/552821.aspx)
+
+### Buttons
+* [What's the `BS_PUSHLIKE` button style for?](http://blogs.msdn.com/b/oldnewthing/archive/2007/09/21/5021765.aspx) (Don't use, obsolete. Use check box or radio button instead.)
 
 ### Edit Controls
 * [What's the deal with the `EM_SETHILITE` message?](http://blogs.msdn.com/b/oldnewthing/archive/2007/10/25/5658731.aspx)
@@ -537,7 +603,7 @@ In some (rather rare) cases, links to other sources are provided.
 ### `IMoniker`
 * [Pidls and monikers do roughly the same thing, just backwards](http://blogs.msdn.com/b/oldnewthing/archive/2006/07/12/663365.aspx)
 
-### Context Menu (`IContextMenu`)
+### `IContextMenu`
 * [Why an object cannot be its own enumerator](http://blogs.msdn.com/b/oldnewthing/archive/2004/03/22/93885.aspx)
 * [How to host an `IContextMenu`, part 1 - Initial foray](http://blogs.msdn.com/b/oldnewthing/archive/2004/09/20/231739.aspx)
 * [How to host an `IContextMenu`, part 2 - Displaying the context menu](http://blogs.msdn.com/b/oldnewthing/archive/2004/09/22/232836.aspx)
@@ -556,7 +622,7 @@ In some (rather rare) cases, links to other sources are provided.
 * [Sure, we do that: Context menu edition](http://blogs.msdn.com/b/oldnewthing/archive/2012/05/16/10305605.aspx)
 * [Psychic debugging: Why your `IContextMenu::InvokeCommand` doesn't get called even though you returned success from `IContextMenu::QueryContextMenu`](http://blogs.msdn.com/b/oldnewthing/archive/2013/02/01/10390112.aspx)
 
-### IMultiLanguage
+### `IMultiLanguage`
 * [Converting between `LCID`s and RFC 1766 language codes](http://blogs.msdn.com/b/oldnewthing/archive/2006/01/05/509642.aspx)
 
 ### Enumeration
@@ -614,7 +680,7 @@ In some (rather rare) cases, links to other sources are provided.
 * [Enumerating all the programs that can launch a particular protocol](https://blogs.msdn.microsoft.com/oldnewthing/20151207-00/?p=92341)
 * [How do I register a command on the desktop background context menu? (And how do I remove one I don’t like?)](https://blogs.msdn.microsoft.com/oldnewthing/20151208-00/?p=92342)
 
-## Input/Output
+## Input and Output
 * [Developing the method for taking advantage of the fact that the `OVERLAPPED` associated with asynchronous I/O is passed by address](http://blogs.msdn.com/b/oldnewthing/archive/2010/12/20/10107027.aspx)
 * [What's the difference between an asynchronous `PIPE_WAIT` pipe and a `PIPE_NOWAIT` pipe?](http://blogs.msdn.com/b/oldnewthing/archive/2011/01/14/10115610.aspx)
 * [Ready... cancel... wait for it! (part 1)](http://blogs.msdn.com/b/oldnewthing/archive/2011/02/02/10123392.aspx)
@@ -643,7 +709,7 @@ In some (rather rare) cases, links to other sources are provided.
 * [The `MoveSecurityAttributes` policy affects only how Explorer recalculates ACLs when a file is moved; everybody else is on their own](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/14/10647632.aspx)
 * [How can I append to a file and know where it got written, even if the file is being updated by multiple processes?](https://blogs.msdn.microsoft.com/oldnewthing/20151127-00/?p=92211)
 
-## Security (Permissions, Attributes & Identifiers)
+## Security Permissions, Attributes and Identifiers
 
 * [What is the default security descriptor?](http://blogs.msdn.com/b/oldnewthing/archive/2004/03/12/88572.aspx)
 * [How do I convert a SID between binary and string forms?](http://blogs.msdn.com/b/oldnewthing/archive/2004/03/15/89753.aspx)
@@ -665,7 +731,7 @@ In some (rather rare) cases, links to other sources are provided.
 * [Why does `WaitForMultipleObjects` return `ERROR_INVALID_PARAMETER` when all the parameters look valid to me?](http://blogs.msdn.com/b/oldnewthing/archive/2011/02/25/10133817.aspx)
 * [If more than one object causes a `WaitForMultipleObjects` to return, how do I find out about the other ones?](http://blogs.msdn.com/b/oldnewthing/archive/2015/04/09/10606269.aspx)
 
-## Other/Uncategorized
+## Uncategorized
 
 * [The secret life of `GetWindowText`](http://blogs.msdn.com/b/oldnewthing/archive/2003/08/21/54675.aspx)
 * [Painting only when your window is visible on the screen](http://blogs.msdn.com/b/oldnewthing/archive/2003/08/29/54728.aspx)
