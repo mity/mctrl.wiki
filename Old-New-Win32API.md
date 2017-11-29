@@ -1,10 +1,13 @@
-This page provides mainly continually updated list of bookmarks to those posts of Raymond Chen's blog [The Old New Thing](https://blogs.msdn.microsoft.com/oldnewthing/) which are about Win32API. The reason why I manage this page is that it often provides information which is missing on MSDN, or which is described too cryptically on MSDN and that the blog is not easily searchable. Another benefit of his blog is that his posts have very stable and permanent URLs (unlike MSDN which is infamous for being constantly in a motion and breaking old links).
+This page provides (occasionally updated) list of links to subset of posts of Raymond Chen's blog **[The Old New Thing](https://blogs.msdn.microsoft.com/oldnewthing/)**. The subset is limited mainly to Win32API and some COM-related stuff. 
 
-Note the links here are categorized by their topic instead of a chronological order. In some cases, the articles is present multiple times if it really fits into several categories.
+(The Old New Thing archive has been scanned till the **November 29th, 2017**.)
 
-(The Old New Thing archive has been scanned till the November 29th, 2017.)
+The reason why I manage this page is that it often provides information which is missing on MSDN or which is there described too cryptically, and because the blog is not easily searchable. Another huge benefit of the blog is that the posts have very stable URLs. (MSDN is infamous for being constantly in motion and breaking old links.)
 
-In some (rather rare) cases, links to other sources are provided.
+Note the links here are categorized by their topic instead of a chronological order. When appropriate, a post may be in multiple categories.
+
+In some (quite rare) cases, links to other sources are included if they are useful.
+
 
 ## Table of Contents
 
