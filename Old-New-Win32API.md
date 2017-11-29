@@ -9,6 +9,8 @@ In some (rather rare) cases, links to other sources are provided.
 ## Table of Contents
 
 * [Processes and Threads](#processes-and-threads)
+  * [Processes](#processes)
+  * [Threads](#threads)
   * [Thread Affinity of Objects](#thread-affinity-of-objects)
   * [Fibers](#fibers)
 * [DLLs](#dlls)
@@ -70,15 +72,20 @@ In some (rather rare) cases, links to other sources are provided.
   * [Files and Directories](#files-and-directories)
 * [Security Permissions, Attributes and Identifiers](#security=permissions-attributes-and-identifiers)
   * [`WaitForMultipleObjects()` and Relatives](#waitformultipleobjects-and-relatives)
+* [Registry](#registry)
 * [Uncategorized](#uncategorized)
 
 ## Processes and Threads
 
+### Processes
 * [`CreateProcess` does not wait for the process to start](http://blogs.msdn.com/b/oldnewthing/archive/2005/01/19/356048.aspx)
 * [Why does the `CreateProcess` function modify its input command line?](http://blogs.msdn.com/b/oldnewthing/archive/2009/06/01/9673254.aspx)
 * [Disabling the program crash dialog](http://blogs.msdn.com/b/oldnewthing/archive/2004/07/27/198410.aspx)
 * [How do I pass a lot of data to a process when it starts up?](http://blogs.msdn.com/b/oldnewthing/archive/2003/12/11/56043.aspx)
 * [What was the purpose of the `hPrevInstance` parameter to `WinMain`?](http://blogs.msdn.com/b/oldnewthing/archive/2004/06/15/156022.aspx)
+* [Is `RunAsInvoker a secret, even higher UAC setting?](https://blogs.msdn.microsoft.com/oldnewthing/20161117-00/?p=94735)
+
+### Threads
 * [Invalid thread and process IDs](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/23/78395.aspx)
 * [Why you should never suspend a thread](http://blogs.msdn.com/b/oldnewthing/archive/2003/12/09/55988.aspx)
 * [The dangers of sleeping on a UI thread](http://blogs.msdn.com/b/oldnewthing/archive/2006/02/10/529525.aspx)
@@ -86,6 +93,11 @@ In some (rather rare) cases, links to other sources are provided.
 * [Enumerating threads in a process](http://blogs.msdn.com/b/oldnewthing/archive/2006/02/23/537856.aspx)
 * [Win32 user interface work is inherently single-threaded](http://blogs.msdn.com/b/oldnewthing/archive/2007/10/18/5501378.aspx)
 * [Windows keyed events, critical sections, and new Vista synchronization features](http://joeduffyblog.com/2006/11/28/windows-keyed-events-critical-sections-and-new-vista-synchronization-features/)
+* [How do I prevent a child process from displaying the Windows Error Reporting dialog?](https://blogs.msdn.microsoft.com/oldnewthing/20160204-00/?p=92972)
+* [`WaitOnAddress` lets you create a synchronization object out of any data variable, even a byte](https://blogs.msdn.microsoft.com/oldnewthing/20160823-00/?p=94145)
+* [Implementing a synchronization barrier in terms of `WaitOnAddress`](https://blogs.msdn.microsoft.com/oldnewthing/20160824-00/?p=94155)
+* [Implementing a critical section in terms of `WaitOnAddress`](https://blogs.msdn.microsoft.com/oldnewthing/20160825-00/?p=94165)
+* [What exactly does the `msWindowLength` parameter to `SetThreadpoolTimer` mean?](https://blogs.msdn.microsoft.com/oldnewthing/20160914-00/?p=94315)
 
 ### Thread Affinity of Objects
 * [Thread affinity of user interface objects, part 1: Window handles](http://blogs.msdn.com/b/oldnewthing/archive/2005/10/10/479124.aspx)
@@ -119,6 +131,7 @@ In some (rather rare) cases, links to other sources are provided.
 * [What is DLL import binding?](http://blogs.msdn.com/b/oldnewthing/archive/2010/03/18/9980802.aspx)
 * [What is the point of `FreeLibraryAndExitThread`?](http://blogs.msdn.com/b/oldnewthing/archive/2013/11/05/10463645.aspx)
 * [A library loaded via `LOAD_LIBRARY_AS_DATAFILE` (or similar flags) doesn't get to play in any reindeer module games](http://blogs.msdn.com/b/oldnewthing/archive/2014/11/20/10574429.aspx)
+* [Could there be any problems with calling `GetModuleFileNameEx` on your own process?](https://blogs.msdn.microsoft.com/oldnewthing/20160310-00/?p=93141)
 
 ### `DllMain()`
 * [Some reasons not to do anything scary in your `DllMain`](http://blogs.msdn.com/b/oldnewthing/archive/2004/01/27/63401.aspx)
@@ -215,6 +228,7 @@ In some (rather rare) cases, links to other sources are provided.
 * [Why isn't my transparent static control transparent?](http://blogs.msdn.com/b/oldnewthing/archive/2011/10/28/10230811.aspx) (`WS_EX_TRANSPARENT`)
 * [Like the cake, `WS_EX_TRANSPARENT` is a lie, or at least not the entire truth](http://blogs.msdn.com/b/oldnewthing/archive/2012/12/17/10378525.aspx)
 * [`GetParent`, just as confusing as EnumClaw, but it's an actual function!](http://blogs.msdn.com/b/oldnewthing/archive/2011/12/07/10244820.aspx) (`GetAncestor()`, `GetWindow()`)
+* [Why does calling `SetForegroundWindow` immediately followed by `GetForegroundWindow` not return the same window back?](https://blogs.msdn.microsoft.com/oldnewthing/20161118-00/?p=94745)
 
 ### Window Classes
 * [What is the `HINSTANCE` passed to `CreateWindow` and `RegisterClass` used for?](http://blogs.msdn.com/b/oldnewthing/archive/2005/04/18/409205.aspx)
@@ -253,6 +267,7 @@ In some (rather rare) cases, links to other sources are provided.
 ### Dialogs
 * [Why can't I create my dialog box? Rookie mistake #1](http://blogs.msdn.com/b/oldnewthing/archive/2007/02/06/1612199.aspx)
 * [Why can't I create my dialog box? Rookie mistake #2](http://blogs.msdn.com/b/oldnewthing/archive/2007/02/07/1619752.aspx)
+* [If I have a modeless dialog box with custom accelerators, which should I call first: `IsDialogMessage` or `TranslateAccelerator`](https://blogs.msdn.microsoft.com/oldnewthing/20160818-00/?p=94115)
 * [Returning values from a dialog procedure](http://blogs.msdn.com/b/oldnewthing/archive/2003/11/07/55619.aspx)
 * [A different type of dialog procedure](http://blogs.msdn.com/b/oldnewthing/archive/2003/11/12/55659.aspx)
 * [Another different type of dialog procedure](http://blogs.msdn.com/b/oldnewthing/archive/2003/11/13/55662.aspx)
@@ -381,6 +396,7 @@ In some (rather rare) cases, links to other sources are provided.
 * [Scrollbars redux: Part 12](http://blogs.msdn.com/b/oldnewthing/archive/2003/10/16/55344.aspx)
 * [There are two types of scrollbars](http://blogs.msdn.com/b/oldnewthing/archive/2004/05/10/129068.aspx)
 * [Why was `WHEEL_DELTA` chosen to be 120 instead of a much more convenient value like 100 or even 10?](http://blogs.msdn.com/b/oldnewthing/archive/2013/01/23/10387366.aspx)
+* [Why does setting the horizontal scroll bar range for the first time also set the vertical range, and vice versa?](https://blogs.msdn.microsoft.com/oldnewthing/20160727-00/?p=93965)
 
 ### Static Controls
 * [When will the static control automatically delete the image loaded into it, and when is it the responsibility of the application?](http://blogs.msdn.com/b/oldnewthing/archive/2014/02/19/10501282.aspx)
@@ -541,6 +557,7 @@ In some (rather rare) cases, links to other sources are provided.
 * [The layout of a COM object](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/05/68017.aspx)
 * [The macros for declaring and implementing COM interfaces](http://blogs.msdn.com/b/oldnewthing/archive/2004/10/05/238050.aspx)
 * [What's the difference between `UuidFromString`, `IIDFromString`, `CLSIDFromString`, `GUIDFromString`...](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/15/10647906.aspx)
+* [Why are there four functions for parsing strings into GUIDs, and why are they in three different DLLs?](https://blogs.msdn.microsoft.com/oldnewthing/20160331-00/?p=93231)
 * [An introduction to COM connection points](http://blogs.msdn.com/b/oldnewthing/archive/2013/06/11/10424940.aspx)
 * [Dispatch interfaces as connection point interfaces](http://blogs.msdn.com/b/oldnewthing/archive/2013/06/12/10425215.aspx)
 * [What happens to my COM server-side object when clients die unexpectedly?](http://blogs.msdn.com/b/oldnewthing/archive/2014/04/09/10515424.aspx)
@@ -571,6 +588,8 @@ In some (rather rare) cases, links to other sources are provided.
 * [How do I obtain the computer manufacturer's name via C++?](http://blogs.msdn.com/b/oldnewthing/archive/2014/01/06/10487119.aspx)
 * [The stream pointer position in `IDataObject::GetData` and `IDataObject::GetDataHere` is significant](http://blogs.msdn.com/b/oldnewthing/archive/2014/09/18/10558763.aspx)
 * [Why is there a `BSTR` cache anyway?](http://blogs.msdn.com/b/oldnewthing/archive/2015/01/07/10584656.aspx)
+* [Raymond’s complete guide to HSTRING semantics](https://blogs.msdn.microsoft.com/oldnewthing/20160615-00/?p=93675)
+* [Nasty gotcha: `VarCmp` vs `VariantCompare`](https://blogs.msdn.microsoft.com/oldnewthing/20160218-00/?p=93051)
 
 ### Marshaling
 * [What is COM marshaling and how do I use it?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/20/10648886.aspx)
@@ -679,6 +698,10 @@ In some (rather rare) cases, links to other sources are provided.
 * [Enumerating all the programs that can open a particular file extension](https://blogs.msdn.microsoft.com/oldnewthing/20151130-00/?p=92191)
 * [Enumerating all the programs that can launch a particular protocol](https://blogs.msdn.microsoft.com/oldnewthing/20151207-00/?p=92341)
 * [How do I register a command on the desktop background context menu? (And how do I remove one I don’t like?)](https://blogs.msdn.microsoft.com/oldnewthing/20151208-00/?p=92342)
+* [How can I get the canonical name for a known folder?](https://blogs.msdn.microsoft.com/oldnewthing/20160208-00/?p=93001)
+* [Peeking inside an `IShellItem` to see what it’s made of](https://blogs.msdn.microsoft.com/oldnewthing/20160620-00/?p=93705)
+* [Why does `SHGetKnownFolderPath` fail when impersonating?](https://blogs.msdn.microsoft.com/oldnewthing/20160601-00/?p=93555)
+* [How do I programmatically add a folder to my Documents library?](https://blogs.msdn.microsoft.com/oldnewthing/20161107-00/?p=94655)
 
 ## Input and Output
 * [Developing the method for taking advantage of the fact that the `OVERLAPPED` associated with asynchronous I/O is passed by address](http://blogs.msdn.com/b/oldnewthing/archive/2010/12/20/10107027.aspx)
@@ -697,6 +720,8 @@ In some (rather rare) cases, links to other sources are provided.
 * [We're currently using `FILE_FLAG_NO_BUFFERING` and `FILE_FLAG_WRITE_THROUGH`, but we would like our `WriteFile` to go even faster](http://blogs.msdn.com/b/oldnewthing/archive/2014/03/06/10505524.aspx)
 * [Why does my synchronous overlapped `ReadFile` return `FALSE` when the end of the file is reached?](http://blogs.msdn.com/b/oldnewthing/archive/2015/01/21/10587660.aspx)
 * [`CancelIoEx` can cancel I/O on console input, which is kind of nice](http://blogs.msdn.com/b/oldnewthing/archive/2015/03/23/10601947.aspx)
+* [If I issue a second overlapped I/O operation without waiting for the first one to complete, are they still guaranteed to complete in order?](https://blogs.msdn.microsoft.com/oldnewthing/20160205-00/?p=92981)
+* [Why does `SetFileValidData` fail even though I enabled the `SE_MANAGE_VOLUME_NAME` privilege?](https://blogs.msdn.microsoft.com/oldnewthing/20160603-00/?p=93565)
 
 ### Files and Directories
 * [The Definitive Guide on Win32 to NT Path Conversion](http://googleprojectzero.blogspot.cz/2016/02/the-definitive-guide-on-win32-to-nt.html)
@@ -708,6 +733,10 @@ In some (rather rare) cases, links to other sources are provided.
 * [You can use a file as a synchronization object, too](http://blogs.msdn.com/b/oldnewthing/archive/2014/09/05/10555220.aspx)
 * [The `MoveSecurityAttributes` policy affects only how Explorer recalculates ACLs when a file is moved; everybody else is on their own](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/14/10647632.aspx)
 * [How can I append to a file and know where it got written, even if the file is being updated by multiple processes?](https://blogs.msdn.microsoft.com/oldnewthing/20151127-00/?p=92211)
+* [The `FILE_FLAG_DELETE_ON_CLOSE` flag applies to the handle, also known as the file object, which is not the same as the file](https://blogs.msdn.microsoft.com/oldnewthing/20160108-00/?p=92821)
+* [How long do I have to keep the SECURITY_ATTRIBUTES and SECURITY_DESCRIPTOR structures valid after using them to create a file?](https://blogs.msdn.microsoft.com/oldnewthing/20160520-00/?p=93497)
+* [How do I create a directory where people can create subdirectories but cannot mess with those created by other users?](https://blogs.msdn.microsoft.com/oldnewthing/20160524-00/?p=93515)
+* [How can I tell whether a file is on a removable drive, a fixed drive, or a remote drive?](https://blogs.msdn.microsoft.com/oldnewthing/20160602-00/?p=93556)
 
 ## Security Permissions, Attributes and Identifiers
 
@@ -721,6 +750,7 @@ In some (rather rare) cases, links to other sources are provided.
 * [Detecting whether a SID is well-known SID](http://blogs.msdn.com/b/oldnewthing/archive/2014/12/12/10580256.aspx)
 * [What's the point of giving my unnamed object proper security attributes since unnamed objects aren't accessible outside the process anyway (or are they?)](http://blogs.msdn.com/b/oldnewthing/archive/2015/06/04/10619379.aspx)
 * [Is a SID with zero subauthorities a valid SID? It depends whom you ask](http://blogs.msdn.com/b/oldnewthing/archive/2015/07/02/10624288.aspx)
+  * [What’s the difference between duplicating the handle to a token and duplicating a token?](https://blogs.msdn.microsoft.com/oldnewthing/20160511-00/?p=93446)
 
 ## `WaitForMultipleObjects()` and Relatives
 
@@ -730,6 +760,12 @@ In some (rather rare) cases, links to other sources are provided.
 * [Waiting for all handles with `MsgWaitForMultipleObjects` is a bug waiting to happen](http://blogs.msdn.com/b/oldnewthing/archive/2006/01/27/518307.aspx)
 * [Why does `WaitForMultipleObjects` return `ERROR_INVALID_PARAMETER` when all the parameters look valid to me?](http://blogs.msdn.com/b/oldnewthing/archive/2011/02/25/10133817.aspx)
 * [If more than one object causes a `WaitForMultipleObjects` to return, how do I find out about the other ones?](http://blogs.msdn.com/b/oldnewthing/archive/2015/04/09/10606269.aspx)
+
+## Registry
+
+* [Beware of non-null-terminated registry strings](http://blogs.msdn.com/b/oldnewthing/archive/2004/08/24/219444.aspx)
+* [The performance cost of reading a registry key](http://blogs.msdn.com/b/oldnewthing/archive/2006/02/22/536920.aspx)
+* [So how bad is it that I’m calling `RegOpenKey` instead of `RegOpenKeyEx`?](https://blogs.msdn.microsoft.com/oldnewthing/20160120-00/?p=92892)
 
 ## Uncategorized
 
@@ -743,14 +779,12 @@ In some (rather rare) cases, links to other sources are provided.
 * [Why are `RECT`s endpoint-exclusive?](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/18/75652.aspx)
 * [Why are `HANDLE` return values so inconsistent?](http://blogs.msdn.com/b/oldnewthing/archive/2004/03/02/82639.aspx)
 * [How to retrieve text under the cursor (mouse pointer)](http://blogs.msdn.com/b/oldnewthing/archive/2004/04/23/118893.aspx)
-* [Beware of non-null-terminated registry strings](http://blogs.msdn.com/b/oldnewthing/archive/2004/08/24/219444.aspx)
 * [How to detect programmatically whether you are running on 64-bit Windows](http://blogs.msdn.com/b/oldnewthing/archive/2005/02/01/364563.aspx)
 * [A timed context menu](http://blogs.msdn.com/b/oldnewthing/archive/2005/03/07/387044.aspx)
 * [What is the `HINSTANCE` passed to `SetWindowsHookEx` used for?](http://blogs.msdn.com/b/oldnewthing/archive/2005/04/25/411741.aspx)
 * [The importance of passing the `WT_EXECUTELONGFUNCTION` flag to `QueueUserWorkItem`](http://blogs.msdn.com/b/oldnewthing/archive/2005/07/22/441785.aspx)
 * [Understanding the consequences of `WAIT_ABANDONED`](http://blogs.msdn.com/b/oldnewthing/archive/2005/09/12/463977.aspx)
 * [If your callback fails, it's your responsibility to set the error code](http://blogs.msdn.com/b/oldnewthing/archive/2006/01/23/516202.aspx)
-* [The performance cost of reading a registry key](http://blogs.msdn.com/b/oldnewthing/archive/2006/02/22/536920.aspx)
 * [The first word on the command line is the program name only by convention](http://blogs.msdn.com/b/oldnewthing/archive/2006/05/15/597984.aspx)
 * [The double-click time tells the window manager how good your reflexes are](http://blogs.msdn.com/b/oldnewthing/archive/2008/04/23/8417521.aspx)
 * [How do I determine the processor's cache line size?](http://blogs.msdn.com/b/oldnewthing/archive/2009/12/08/9933836.aspx)
