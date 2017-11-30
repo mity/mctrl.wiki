@@ -1,6 +1,6 @@
 This page provides (occasionally updated) list of links to subset of posts of Raymond Chen's blog **[The Old New Thing](https://blogs.msdn.microsoft.com/oldnewthing/)**. The subset is limited mainly to Win32API and some COM-related stuff. 
 
-(The Old New Thing archive has been scanned till the **November 29th, 2017**.)
+(The Old New Thing archive has been scanned till the **November 30th, 2017**.)
 
 The reason why I manage this page is that it often provides information which is missing on MSDN or which is there described too cryptically, and because the blog is not easily searchable. Another huge benefit of the blog is that the posts have very stable URLs. (MSDN is infamous for being constantly in motion and breaking old links.)
 
@@ -460,6 +460,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [The `TVS_CHECKBOXES` style is quirky, which is a polite way of saying that it is crazy](https://blogs.msdn.microsoft.com/oldnewthing/20171127-00/?p=97465)
 * [Beware of the leaked image list when using the `TVS_CHECKBOXES` style](https://blogs.msdn.microsoft.com/oldnewthing/20171128-00/?p=97475)
 * [Creating tree view check boxes manually: A simple state image list](https://blogs.msdn.microsoft.com/oldnewthing/20171129-00/?p=97485)
+* [Creating tree view check boxes manually: Responding to clicks](https://blogs.msdn.microsoft.com/oldnewthing/20171130-00/?p=97495)
 
 ## Message Handling
 
