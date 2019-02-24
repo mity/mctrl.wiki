@@ -14,6 +14,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Processes and Threads](#processes-and-threads)
   * [Processes](#processes)
   * [Threads](#threads)
+  * [Thread Pools](#thread-pools)
   * [Thread Affinity of Objects](#thread-affinity-of-objects)
   * [Fibers](#fibers)
 * [Synchronization](#synchronization)
@@ -106,7 +107,17 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Enumerating threads in a process](http://blogs.msdn.com/b/oldnewthing/archive/2006/02/23/537856.aspx)
 * [Win32 user interface work is inherently single-threaded](http://blogs.msdn.com/b/oldnewthing/archive/2007/10/18/5501378.aspx)
 * [How bad is it to delay closing a thread handle for a long time after the thread has exited?](https://blogs.msdn.microsoft.com/oldnewthing/20161215-00/?p=94945)
+* [If I call `GetExitCodeThread` for a thread that I know for sure has exited, why does it still say `STILL_ACTIVE`?](https://blogs.msdn.microsoft.com/oldnewthing/20180302-00/?p=98145)
+* [Is there a problem with `Create­Remote­Thread` on 64-bit systems?](https://blogs.msdn.microsoft.com/oldnewthing/20180615-00/?p=99025)
+* [Is the `Terminate­Thread` function synchronous?](https://blogs.msdn.microsoft.com/oldnewthing/20180727-00/?p=99355)
+* [Removing the `Terminate­Thread` from code that waits for a job object to empty](https://blogs.msdn.microsoft.com/oldnewthing/20180831-00/?p=99625)
+
+### Thread Pools
 * [What exactly does the `msWindowLength` parameter to `SetThreadpoolTimer` mean?](https://blogs.msdn.microsoft.com/oldnewthing/20160914-00/?p=94315)
+* [What’s the difference between `CreateTimerQueueTimer` and `SetThreadpoolTimer`?](https://blogs.msdn.microsoft.com/oldnewthing/20180308-00/?p=98185)
+* [How to avoid accessing freed memory when canceling a thread pool callback](https://blogs.msdn.microsoft.com/oldnewthing/20180502-00/?p=98655)
+* [Avoiding deadlocks when cancelling a thread pool callback, part 1: External callback data](https://blogs.msdn.microsoft.com/oldnewthing/20180503-00/?p=98665)
+* [Avoiding deadlocks when cancelling a thread pool callback, part 2: Referring back to the containing object](https://blogs.msdn.microsoft.com/oldnewthing/20180504-00/?p=98675)
 
 ### Thread Affinity of Objects
 * [Thread affinity of user interface objects, part 1: Window handles](http://blogs.msdn.com/b/oldnewthing/archive/2005/10/10/479124.aspx)
@@ -144,6 +155,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Lock free many-producer/single-consumer patterns: A work queue of identical non-coalescable events](https://blogs.msdn.microsoft.com/oldnewthing/20161123-00/?p=94766)
 * [Lock free many-producer/single-consumer patterns: A work queue of distinct events, order not important](https://blogs.msdn.microsoft.com/oldnewthing/20161124-00/?p=94775)
 * [Lock free many-producer/single-consumer patterns: A work queue of distinct events, FIFO](https://blogs.msdn.microsoft.com/oldnewthing/20161125-00/?p=94795)
+* [Lock free many-producer/single-consumer patterns: A work queue of distinct events, order not important, follow-up question](https://blogs.msdn.microsoft.com/oldnewthing/20180627-00/?p=99105)
 
 ## DLLs
 
@@ -193,6 +205,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [The evolution of the ICO file format, part 4: PNG images](http://blogs.msdn.com/b/oldnewthing/archive/2010/10/22/10079192.aspx)
 
 ### Dialog Templates
+* [On the difficulty of getting pixel-perfect layout in Win32 dialog templates](https://blogs.msdn.microsoft.com/oldnewthing/20180510-00/?p=98725)
 * [The evolution of dialog templates - 32-bit Classic Templates](http://blogs.msdn.com/b/oldnewthing/archive/2004/06/21/161375.aspx)
 * [The evolution of dialog templates - 32-bit Extended Templates](http://blogs.msdn.com/b/oldnewthing/archive/2004/06/23/163596.aspx)
 * [The evolution of dialog templates - Summary](http://blogs.msdn.com/b/oldnewthing/archive/2004/06/24/164737.aspx)
@@ -250,7 +263,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [What's so special about the desktop window?](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/24/79212.aspx)
 * [What is the window nesting limit?](http://blogs.msdn.com/b/oldnewthing/archive/2003/12/18/44379.aspx)
 * [Which window style bits belong to whom?](http://blogs.msdn.com/b/oldnewthing/archive/2003/12/03/55927.aspx)
-* [What are these strange values returned from GWLP_WNDPROC?](http://blogs.msdn.com/b/oldnewthing/archive/2003/12/01/55900.aspx)
+* [What are these strange values returned from `GWLP_WNDPROC`?](http://blogs.msdn.com/b/oldnewthing/archive/2003/12/01/55900.aspx)
 * [Determining whether your window is covered](http://blogs.msdn.com/b/oldnewthing/archive/2003/09/02/54758.aspx)
 * [Obtaining a window's size and position while it is minimized](http://blogs.msdn.com/b/oldnewthing/archive/2004/07/07/175285.aspx)
 * [The bonus window bytes at `GWLP_USERDATA`](http://blogs.msdn.com/b/oldnewthing/archive/2005/03/03/384285.aspx)
@@ -267,9 +280,12 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [`GetParent`, just as confusing as EnumClaw, but it's an actual function!](http://blogs.msdn.com/b/oldnewthing/archive/2011/12/07/10244820.aspx) (`GetAncestor()`, `GetWindow()`)
 * [Having an owner window from another process is tricky, but it's sometimes the right thing to do](http://blogs.msdn.com/b/oldnewthing/archive/2011/03/31/10147981.aspx)
 * [Why does calling `SetForegroundWindow` immediately followed by `GetForegroundWindow` not return the same window back?](https://blogs.msdn.microsoft.com/oldnewthing/20161118-00/?p=94745)
-* [What is the documentation for SetParent trying to tell me about synchronizing the UI state?](https://blogs.msdn.microsoft.com/oldnewthing/20171122-00/?p=97445)
+* [What is the documentation for `SetParent` trying to tell me about synchronizing the UI state?](https://blogs.msdn.microsoft.com/oldnewthing/20171122-00/?p=97445)
 * [Demonstrating what happens when a parent and child window have different UI states](https://blogs.msdn.microsoft.com/oldnewthing/20171123-00/?p=97455)
 * [Getting a parent and child window to have the same UI states](https://blogs.msdn.microsoft.com/oldnewthing/20171124-00/?p=97456)
+* [How can I get the actual window procedure address and not a thunk?](https://blogs.msdn.microsoft.com/oldnewthing/20180720-00/?p=99295)
+* [What does it mean for a window to be Unicode?](https://blogs.msdn.microsoft.com/oldnewthing/20180906-00/?p=99665)
+* [How can I use `WS_CLIP­CHILDREN` and still be able to draw a control with a transparent background?](https://blogs.msdn.microsoft.com/oldnewthing/20180926-00/?p=99825)
 
 ### Window Classes
 * [What is the `HINSTANCE` passed to `CreateWindow` and `RegisterClass` used for?](http://blogs.msdn.com/b/oldnewthing/archive/2005/04/18/409205.aspx)
@@ -413,6 +429,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Why is there an `LVN_ODSTATECHANGED` notification when there's already a perfectly good `LVN_ITEMCHANGED` notification?](http://blogs.msdn.com/b/oldnewthing/archive/2010/10/28/10081818.aspx)
 * [Creating a listview with checkboxes on some items but not others](http://blogs.msdn.com/b/oldnewthing/archive/2014/01/13/10489153.aspx)
 * [How can I programmatically resize a listview column to fit its contents?](http://blogs.msdn.com/b/oldnewthing/archive/2015/03/09/10598602.aspx)
+* [How do I create a disabled checkbox for a listview item?](https://blogs.msdn.microsoft.com/oldnewthing/20180524-00/?p=98825)
 
 ### Rich Text Controls
 * [The history of the RichEdit control from Murray Sargent](http://blogs.msdn.com/b/oldnewthing/archive/2007/01/11/1450797.aspx)
@@ -523,7 +540,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Use `WM_WINDOWPOSCHANGING` to intercept window state changes](http://blogs.msdn.com/b/oldnewthing/archive/2008/01/16/7123299.aspx)
 * [Windows doesn't close windows when a user logs off; that's your call](http://blogs.msdn.com/b/oldnewthing/archive/2008/04/21/8413175.aspx) (`WM_ENDSESSION`)
 * [Once you return from the `WM_ENDSESSION` message, your process can be terminated at any time](http://blogs.msdn.com/b/oldnewthing/archive/2013/06/27/10429232.aspx)
-* [Who is responsible for destroying the font passed in the WM_SETFONT message?](http://blogs.msdn.com/b/oldnewthing/archive/2008/09/12/8945692.aspx)
+* [Who is responsible for destroying the font passed in the `WM_SETFONT` message?](http://blogs.msdn.com/b/oldnewthing/archive/2008/09/12/8945692.aspx)
 * [How slow do you have to slow-double-click for it to be a rename?](http://blogs.msdn.com/b/oldnewthing/archive/2008/11/10/9056610.aspx)
 * [Why doesn't the `MoveWindow` function generate the `WM_GETMINMAXINFO` message?](http://blogs.msdn.com/b/oldnewthing/archive/2009/03/09/9466834.aspx)
 * [`WM_NCHITTEST` is for hit-testing, and hit-testing can happen for reasons other than the mouse being over your window](http://blogs.msdn.com/b/oldnewthing/archive/2011/02/18/10131176.aspx)
@@ -542,6 +559,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 ### Hooking
 * [What is the `HINSTANCE` passed to `SetWindowsHookEx` used for?](http://blogs.msdn.com/b/oldnewthing/archive/2005/04/25/411741.aspx)
 * [How can I get notified when the cursor changes?](https://blogs.msdn.microsoft.com/oldnewthing/20151116-00/?p=92091)
+* [What does the thread parameter to `Set­Windows­Hook­Ex` actually mean?](https://blogs.msdn.microsoft.com/oldnewthing/20180926-00/?p=99825)
 
 ## GDI
 
@@ -561,6 +579,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Functions that return GDI regions rarely actually return regions](http://blogs.msdn.com/b/oldnewthing/archive/2014/03/27/10511270.aspx)
 * [Color-aware ClearType requires access to fixed background pixels, which is a problem if you don't know what the background pixels are, or if they aren't fixed](http://blogs.msdn.com/b/oldnewthing/archive/2015/01/29/10589474.aspx)
 * [What is the correct way of using `SaveDC` and `RestoreDC`?](https://blogs.msdn.microsoft.com/oldnewthing/20170920-00/?p=97055)
+* [How are `BitBlt` raster opcodes calculated?](https://blogs.msdn.microsoft.com/oldnewthing/20180528-00/?p=98845)
 
 ### Brushes
 * [The hollow brush](http://blogs.msdn.com/b/oldnewthing/archive/2004/01/26/62991.aspx)
@@ -609,6 +628,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [How do I set an accessible name on an unlabeled control?](http://blogs.msdn.com/b/oldnewthing/archive/2011/10/13/10224265.aspx)
 * [How can I get notified when some other window is destroyed?](http://blogs.msdn.com/b/oldnewthing/archive/2011/10/26/10230020.aspx)
 * [Using accessibility to monitor windows as they come and go](http://blogs.msdn.com/b/oldnewthing/archive/2013/03/25/10404940.aspx)
+* [How can I write a program that monitors another window for a title change?](https://blogs.msdn.microsoft.com/oldnewthing/20180601-00/?p=98895)
 
 ## COM
 
@@ -652,6 +672,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Why can’t `VarDateFromStr` parse back a Hungarian date that was generated by `VarBstrFromDate`?](https://blogs.msdn.microsoft.com/oldnewthing/20161219-00/?p=94965)
 * [What’s the difference between `VARIANT` and `VARIANTARG`?](https://blogs.msdn.microsoft.com/oldnewthing/20171221-00/?p=97625)
 * [The sad implementation history of COM component categories and why it means you have to click twice to see your newly-installed taskbar toolbar](https://blogs.msdn.microsoft.com/oldnewthing/20171121-00/?p=97435)
+* [How do I request that my out-of-process COM server run unelevated?](https://blogs.msdn.microsoft.com/oldnewthing/20180905-00/?p=99655)
 
 ### Marshaling
 * [What is COM marshaling and how do I use it?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/20/10648886.aspx)
@@ -795,6 +816,8 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Why does `SetFileValidData` fail even though I enabled the `SE_MANAGE_VOLUME_NAME` privilege?](https://blogs.msdn.microsoft.com/oldnewthing/20160603-00/?p=93565)
 * [Is `GENERIC_ALL` equivalent to `GENERIC_READ | GENERIC_WRITE | GENERIC_EXECUTE`?](https://blogs.msdn.microsoft.com/oldnewthing/20170310-00/?p=95705)
 * [`CancelIoEx` can cancel synchronous I/O, which is kind of nice](https://blogs.msdn.microsoft.com/oldnewthing/20170928-00/?p=97105)
+* [Why does `IsPathRelative` return `FALSE` for paths that are drive-relative?](https://blogs.msdn.microsoft.com/oldnewthing/20180222-00/?p=98075)
+* [Why are my file write operations synchronous, even though I opened the file as `FILE_FLAG_OVERLAPPED`?](https://blogs.msdn.microsoft.com/oldnewthing/20180725-00/?p=99335)
 
 ### Files and Directories
 * [The Definitive Guide on Win32 to NT Path Conversion](http://googleprojectzero.blogspot.cz/2016/02/the-definitive-guide-on-win32-to-nt.html)
@@ -806,9 +829,11 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [You can use a file as a synchronization object, too](http://blogs.msdn.com/b/oldnewthing/archive/2014/09/05/10555220.aspx)
 * [How can I append to a file and know where it got written, even if the file is being updated by multiple processes?](https://blogs.msdn.microsoft.com/oldnewthing/20151127-00/?p=92211)
 * [The `FILE_FLAG_DELETE_ON_CLOSE` flag applies to the handle, also known as the file object, which is not the same as the file](https://blogs.msdn.microsoft.com/oldnewthing/20160108-00/?p=92821)
-* [How long do I have to keep the SECURITY_ATTRIBUTES and SECURITY_DESCRIPTOR structures valid after using them to create a file?](https://blogs.msdn.microsoft.com/oldnewthing/20160520-00/?p=93497)
+* [How long do I have to keep the `SECURITY_ATTRIBUTES` and `SECURITY_DESCRIPTOR` structures valid after using them to create a file?](https://blogs.msdn.microsoft.com/oldnewthing/20160520-00/?p=93497)
 * [How do I create a directory where people can create subdirectories but cannot mess with those created by other users?](https://blogs.msdn.microsoft.com/oldnewthing/20160524-00/?p=93515)
 * [How can I tell whether a file is on a removable drive, a fixed drive, or a remote drive?](https://blogs.msdn.microsoft.com/oldnewthing/20160602-00/?p=93556)
+* [Why does a non-recursive `Read­Directory­ChangesW` still report files created inside subdirectories?](https://blogs.msdn.microsoft.com/oldnewthing/20180712-00/?p=99225)
+* [The early history of Windows file attributes, and why there is a gap between System and Directory](https://blogs.msdn.microsoft.com/oldnewthing/20180830-00/?p=99615)
 
 ### ACL
 * [The `MoveSecurityAttributes` policy affects only how Explorer recalculates ACLs when a file is moved; everybody else is on their own](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/14/10647632.aspx)
@@ -880,3 +905,4 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Calling `ShutdownBlockReasonCreate` from my service doesn't stop the user from shutting down](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/02/10645221.aspx)
 * [How accurate are the various Windows time-querying functions?](https://blogs.msdn.microsoft.com/oldnewthing/20170921-00/?p=97057)
 * [Why do I have to pass a valid page protection value to `VirtualAlloc` even if it ignores it?](https://blogs.msdn.microsoft.com/oldnewthing/20171227-00/?p=97656)
+* [How can I detect whether the user is logging off?](https://blogs.msdn.microsoft.com/oldnewthing/20180705-00/?p=99175)
