@@ -56,6 +56,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
   * [Static Controls](#static-controls)
   * [Toolbars](#toolbars)
   * [Tooltips](#tooltips)
+  * [Trackbars](#trackbars)
   * [Tree List Views](#tree-list-views)
 * [Message Handling](#message-handling)
   * [Message Flow](#message-flow)
