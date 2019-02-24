@@ -461,6 +461,9 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Beware of the leaked image list when using the `TVS_CHECKBOXES` style](https://blogs.msdn.microsoft.com/oldnewthing/20171128-00/?p=97475)
 * [Creating tree view check boxes manually: A simple state image list](https://blogs.msdn.microsoft.com/oldnewthing/20171129-00/?p=97485)
 * [Creating tree view check boxes manually: Responding to clicks](https://blogs.msdn.microsoft.com/oldnewthing/20171130-00/?p=97495)
+* [Creating tree view check boxes manually: Themed check boxes](https://blogs.msdn.microsoft.com/oldnewthing/20171201-00/?p=97505)
+* [Tree view check boxes: A sordid history](https://blogs.msdn.microsoft.com/oldnewthing/20171204-00/?p=97515)
+* [Tree view check boxes: The extended check box states](https://blogs.msdn.microsoft.com/oldnewthing/20171205-00/?p=97525)
 
 ## Message Handling
 
@@ -506,6 +509,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Managing the UI state of accelerators and focus rectangles](http://blogs.msdn.com/b/oldnewthing/archive/2005/05/03/414317.aspx) (`WM_CHANGEUISTATE`, `WM_QUERYUISTATE` and `WM_UPDATEUISTATE`)
 * [Untangling the confusingly-named `WM_UPDATEUISTATE` and `WM_CHANGEUISTATE` messages](http://blogs.msdn.com/b/oldnewthing/archive/2013/05/16/10419105.aspx)
 * [Who sends the initial `WM_UPDATEUISTATE` message?](http://blogs.msdn.com/b/oldnewthing/archive/2013/05/17/10419502.aspx)
+* [How can I prevent the keyboard focus rectangle from appearing on a control I created?](https://blogs.msdn.microsoft.com/oldnewthing/20171206-00/?p=97526)
 * [What is the difference between `WM_DESTROY` and `WM_NCDESTROY`?](http://blogs.msdn.com/b/oldnewthing/archive/2005/07/26/443384.aspx)
 * [The dangers of playing focus games when handling a `WM_KILLFOCUS` message](http://blogs.msdn.com/b/oldnewthing/archive/2005/08/08/448969.aspx)
 * [The dangers of messing with activation when handling a `WM_ACTIVATE` message](http://blogs.msdn.com/b/oldnewthing/archive/2005/08/09/449437.aspx)
@@ -532,6 +536,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [If my `WM_TIMER` handler takes longer than the timer period, will my queue fill up with `WM_TIMER` messages?](http://blogs.msdn.com/b/oldnewthing/archive/2014/12/04/10577881.aspx)
 * [Killing a window timer prevents the `WM_TIMER` message from being generated for that timer, but it doesn't retroactively remove ones that were already generated](http://blogs.msdn.com/b/oldnewthing/archive/2014/12/05/10578385.aspx)
 * [How likely is it that a window will receive a `WM_NULL` message out of the blue?](https://blogs.msdn.microsoft.com/oldnewthing/20170602-00/?p=96266)
+* [How do I respond to the WM_MENUCHAR message?](https://blogs.msdn.microsoft.com/oldnewthing/20171208-00/?p=97545)
 
 ### Hooking
 * [What is the `HINSTANCE` passed to `SetWindowsHookEx` used for?](http://blogs.msdn.com/b/oldnewthing/archive/2005/04/25/411741.aspx)
