@@ -1,6 +1,6 @@
 This page provides (occasionally updated) list of links to subset of posts of Raymond Chen's blog **[The Old New Thing](https://blogs.msdn.microsoft.com/oldnewthing/)**. The subset is limited mainly to Win32API and some COM-related stuff. 
 
-(The Old New Thing archive has been scanned till the **December 31st, 2017**.)
+(The Old New Thing archive has been scanned till the **December 31st, 2018**.)
 
 The reason why I manage this page is that it often provides information which is missing on MSDN or which is there described too cryptically, and because the blog is not easily searchable. Another huge benefit of the blog is that the posts have very stable URLs. (MSDN is infamous for being constantly in motion and breaking old links.)
 
@@ -98,6 +98,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [What was the purpose of the `hPrevInstance` parameter to `WinMain`?](http://blogs.msdn.com/b/oldnewthing/archive/2004/06/15/156022.aspx)
 * [Is `RunAsInvoker a secret, even higher UAC setting?](https://blogs.msdn.microsoft.com/oldnewthing/20161117-00/?p=94735)
 * [How do I prevent a child process from displaying the Windows Error Reporting dialog?](https://blogs.msdn.microsoft.com/oldnewthing/20160204-00/?p=92972)
+* [How is it that `WriteProcessMemory` succeeds in writing to read-only memory?](https://blogs.msdn.microsoft.com/oldnewthing/20181206-00/?p=100415)
 
 ### Threads
 * [Invalid thread and process IDs](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/23/78395.aspx)
@@ -354,6 +355,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Why are accelerators for hidden controls still active?](http://blogs.msdn.com/b/oldnewthing/archive/2008/06/02/8568490.aspx)
 * [Why doesn't the TAB key work on controls I've marked as `WS_TABSTOP`?](http://blogs.msdn.com/b/oldnewthing/archive/2010/09/30/10069580.aspx)
 * [You can't use the `WM_USER` message in a dialog box](http://blogs.msdn.com/b/oldnewthing/archive/2012/10/24/10362204.aspx)
+* [How can I make a dialog box right-to-left at runtime?](https://blogs.msdn.microsoft.com/oldnewthing/20181122-00/?p=100295)
 
 ### Nested and Embedded Dialogs
 * [What is the `DS_CONTROL` style for?](http://blogs.msdn.com/b/oldnewthing/archive/2004/07/30/201988.aspx)
@@ -479,6 +481,12 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Generating tooltip text dynamically](http://blogs.msdn.com/b/oldnewthing/archive/2006/06/29/650752.aspx)
 * [Why can't I display a tooltip for a disabled window?](http://blogs.msdn.com/b/oldnewthing/archive/2007/04/05/2028099.aspx)
 
+### Trackbars
+[Adding a `Ctrl`+arrow accelerator for moving the trackbar by just one unit, part 1: Initial plunge](https://blogs.msdn.microsoft.com/oldnewthing/20181023-00/?p=100035)
+[Adding a `Ctrl`+arrow accelerator for moving the trackbar by just one unit, part 2: Second try](https://blogs.msdn.microsoft.com/oldnewthing/20181024-00/?p=100045)
+[How do I prevent users from using the mouse to drag the trackbar thumb to positions that aren’t multiples of five? Part 1: Reframe the problem](https://blogs.msdn.microsoft.com/oldnewthing/20181025-00/?p=100055)
+[How do I prevent users from using the mouse to drag the trackbar thumb to positions that aren’t multiples of five? Part 2: Nudging the thumb position](https://blogs.msdn.microsoft.com/oldnewthing/20181026-00/?p=100065)
+
 ### Tree-List Views
 * [The `TVS_CHECKBOXES` style is quirky, which is a polite way of saying that it is crazy](https://blogs.msdn.microsoft.com/oldnewthing/20171127-00/?p=97465)
 * [Beware of the leaked image list when using the `TVS_CHECKBOXES` style](https://blogs.msdn.microsoft.com/oldnewthing/20171128-00/?p=97475)
@@ -514,6 +522,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Even though mouse-move, paint, and timer messages are generated on demand, it's still possible for one to end up in your queue](http://blogs.msdn.com/b/oldnewthing/archive/2013/05/23/10420741.aspx)
 * [Posted messages are processed ahead of input messages, even if they were posted later](http://blogs.msdn.com/b/oldnewthing/archive/2013/05/31/10422524.aspx)
 * [What kind of messages can a message-only window receive?](https://blogs.msdn.microsoft.com/oldnewthing/20171218-00/?p=97595)
+* [If the prototypes of `DispatchMessageA` and `DispatchMessageW` are identical, why have both?](https://blogs.msdn.microsoft.com/oldnewthing/20181101-00/?p=100105)
 
 ### Specific Messages
 * [Those who do not understand the dialog manager are doomed to reimplement it, badly](http://blogs.msdn.com/b/oldnewthing/archive/2007/06/27/3555596.aspx)
@@ -586,6 +595,8 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Color-aware ClearType requires access to fixed background pixels, which is a problem if you don't know what the background pixels are, or if they aren't fixed](http://blogs.msdn.com/b/oldnewthing/archive/2015/01/29/10589474.aspx)
 * [What is the correct way of using `SaveDC` and `RestoreDC`?](https://blogs.msdn.microsoft.com/oldnewthing/20170920-00/?p=97055)
 * [How are `BitBlt` raster opcodes calculated?](https://blogs.msdn.microsoft.com/oldnewthing/20180528-00/?p=98845)
+* [Notes on `DrawText` and tab stops](https://blogs.msdn.microsoft.com/oldnewthing/20181010-00/?p=99935)
+* [Why doesn’t `GetTextExtentPoint` return the correct extent for strings containing tabs?](https://blogs.msdn.microsoft.com/oldnewthing/20181012-00/?p=99955)
 
 ### Brushes
 * [The hollow brush](http://blogs.msdn.com/b/oldnewthing/archive/2004/01/26/62991.aspx)
@@ -619,6 +630,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [`BeginBufferedPaint`: It's not just for buffered painting any more](http://blogs.msdn.com/b/oldnewthing/archive/2011/05/20/10166505.aspx)
 * [How do `IsThemeActive`, `IsAppThemed`, and `IsCompositionActive` differ?](http://blogs.msdn.com/b/oldnewthing/archive/2011/05/26/10168421.aspx)
 * [How do I get the tabbed dialog effect on my own custom tabbed dialog?](http://blogs.msdn.com/b/oldnewthing/archive/2012/11/05/10365656.aspx)
+* [How do I revert a control back to its default theme?](https://blogs.msdn.microsoft.com/oldnewthing/20181115-00/?p=100225)
 
 ### Multiple Monitors
 * [For better performance, set all your monitors to the same color format](http://blogs.msdn.com/b/oldnewthing/archive/2010/02/08/9959494.aspx)
@@ -824,6 +836,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [`CancelIoEx` can cancel synchronous I/O, which is kind of nice](https://blogs.msdn.microsoft.com/oldnewthing/20170928-00/?p=97105)
 * [Why does `IsPathRelative` return `FALSE` for paths that are drive-relative?](https://blogs.msdn.microsoft.com/oldnewthing/20180222-00/?p=98075)
 * [Why are my file write operations synchronous, even though I opened the file as `FILE_FLAG_OVERLAPPED`?](https://blogs.msdn.microsoft.com/oldnewthing/20180725-00/?p=99335)
+* [File-extending writes are not always synchronous, which is entirely within the contract](https://blogs.msdn.microsoft.com/oldnewthing/20181019-00/?p=100015)
 
 ### Files and Directories
 * [The Definitive Guide on Win32 to NT Path Conversion](http://googleprojectzero.blogspot.cz/2016/02/the-definitive-guide-on-win32-to-nt.html)
@@ -867,6 +880,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Waiting for all handles with `MsgWaitForMultipleObjects` is a bug waiting to happen](http://blogs.msdn.com/b/oldnewthing/archive/2006/01/27/518307.aspx)
 * [Why does `WaitForMultipleObjects` return `ERROR_INVALID_PARAMETER` when all the parameters look valid to me?](http://blogs.msdn.com/b/oldnewthing/archive/2011/02/25/10133817.aspx)
 * [If more than one object causes a `WaitForMultipleObjects` to return, how do I find out about the other ones?](http://blogs.msdn.com/b/oldnewthing/archive/2015/04/09/10606269.aspx)
+* [What’s the point of passing a never-signaled event to `MsgWaitForMultipleObjects`?](https://blogs.msdn.microsoft.com/oldnewthing/20181114-00/?p=100215)
 
 ## Registry
 
@@ -874,6 +888,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [The performance cost of reading a registry key](http://blogs.msdn.com/b/oldnewthing/archive/2006/02/22/536920.aspx)
 * [So how bad is it that I’m calling `RegOpenKey` instead of `RegOpenKeyEx`?](https://blogs.msdn.microsoft.com/oldnewthing/20160120-00/?p=92892)
 * [If I simply want to create a registry key but don’t intend to do anything else with it, what security access mask should I ask for?](https://blogs.msdn.microsoft.com/oldnewthing/20161128-00/?p=94815)
+* [How can I programmatically inspect and manipulate a registry hive file without mounting it?](https://blogs.msdn.microsoft.com/oldnewthing/20181015-00/?p=99975)
 
 ## Locale
 
@@ -912,3 +927,4 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [How accurate are the various Windows time-querying functions?](https://blogs.msdn.microsoft.com/oldnewthing/20170921-00/?p=97057)
 * [Why do I have to pass a valid page protection value to `VirtualAlloc` even if it ignores it?](https://blogs.msdn.microsoft.com/oldnewthing/20171227-00/?p=97656)
 * [How can I detect whether the user is logging off?](https://blogs.msdn.microsoft.com/oldnewthing/20180705-00/?p=99175)
+* [How can I include/exclude specific memory blocks in user-mode crash dumps?](https://blogs.msdn.microsoft.com/oldnewthing/20181011-00/?p=99945)
