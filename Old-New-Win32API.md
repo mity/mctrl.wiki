@@ -1,6 +1,6 @@
 This page provides (occasionally updated) list of links to subset of posts of Raymond Chen's blog **[The Old New Thing](https://blogs.msdn.microsoft.com/oldnewthing/)**. The subset is limited mainly to Win32API and some COM-related stuff. 
 
-(The Old New Thing archive has been scanned till the **November 30th, 2017**.)
+(The Old New Thing archive has been scanned till the **December 31st, 2017**.)
 
 The reason why I manage this page is that it often provides information which is missing on MSDN or which is there described too cryptically, and because the blog is not easily searchable. Another huge benefit of the blog is that the posts have very stable URLs. (MSDN is infamous for being constantly in motion and breaking old links.)
 
@@ -879,3 +879,4 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [How do I obtain the comment for a share?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/05/10645685.aspx)
 * [Calling `ShutdownBlockReasonCreate` from my service doesn't stop the user from shutting down](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/02/10645221.aspx)
 * [How accurate are the various Windows time-querying functions?](https://blogs.msdn.microsoft.com/oldnewthing/20170921-00/?p=97057)
+* [Why do I have to pass a valid page protection value to `VirtualAlloc` even if it ignores it?](https://blogs.msdn.microsoft.com/oldnewthing/20171227-00/?p=97656)
