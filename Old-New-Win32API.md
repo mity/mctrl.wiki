@@ -778,7 +778,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [How do I `ShellExecute` a file, but with a specific program instead of the default program?](https://blogs.msdn.microsoft.com/oldnewthing/20171220-00/?p=97615)
 * [What is the difference between `CSIDL_DESKTOP` and `CSIDL_DESKTOPDIRECTORY`?](http://blogs.msdn.com/b/oldnewthing/archive/2009/07/30/9852685.aspx)
 * [`SHCIDS_CANONICALONLY` is the moral equivalent in the shell namespace of the Unicode ordinal comparison](http://blogs.msdn.com/b/oldnewthing/archive/2009/08/07/9859707.aspx)
-* [Don't forget to double-null-terminate those strings you pass to SHFileOperation](http://blogs.msdn.com/b/oldnewthing/archive/2010/02/18/9965469.aspx)
+* [Don't forget to double-null-terminate those strings you pass to `SHFileOperation`](http://blogs.msdn.com/b/oldnewthing/archive/2010/02/18/9965469.aspx)
 * [Why does `SHFileOperation` have internal error codes for DVD?](http://blogs.msdn.com/b/oldnewthing/archive/2010/03/22/9982671.aspx)
 * [Why do non-folders in my shell namespace extension show up in the folder tree view?](http://blogs.msdn.com/b/oldnewthing/archive/2010/04/02/9989235.aspx)
 * [`SHAutoComplete` giveth, and `SHAutoComplete` taketh away](http://blogs.msdn.com/b/oldnewthing/archive/2010/05/21/10013613.aspx)
