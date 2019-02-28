@@ -616,7 +616,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Manipulating the DIB color table for fun and profit](http://blogs.msdn.com/b/oldnewthing/archive/2006/11/15/1081320.aspx)
 * [Using DIB sections to perform bulk color mapping](http://blogs.msdn.com/b/oldnewthing/archive/2006/11/16/1086835.aspx)
 * [The fun and profit of manipulating the DIB color table can be done without having to modify it](http://blogs.msdn.com/b/oldnewthing/archive/2009/07/14/9832544.aspx)
-* [Separating the metadata from the DIB pixels: Precalculating the BITMAPINFO](http://blogs.msdn.com/b/oldnewthing/archive/2009/07/15/9833677.aspx)
+* [Separating the metadata from the DIB pixels: Precalculating the `BITMAPINFO`](http://blogs.msdn.com/b/oldnewthing/archive/2009/07/15/9833677.aspx)
 * [Separating the metadata from the DIB pixels: Changing the raster operation](http://blogs.msdn.com/b/oldnewthing/archive/2009/07/16/9834856.aspx)
 * [The disembodiment of DIBs from the DIB section](http://blogs.msdn.com/b/oldnewthing/archive/2009/07/17/9836293.aspx)
 * [What is the `hSection` parameter to `CreateDIBSection` for?](http://blogs.msdn.com/b/oldnewthing/archive/2010/01/08/9945482.aspx)
