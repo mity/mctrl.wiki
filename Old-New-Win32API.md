@@ -896,7 +896,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 
 ## Locale
 
-* [Nasty gotcha: SetThreadUILanguage cannot be used to restore the thread UI language](https://blogs.msdn.microsoft.com/oldnewthing/20170908-00/?p=96965)
+* [Nasty gotcha: `SetThreadUILanguage` cannot be used to restore the thread UI language](https://blogs.msdn.microsoft.com/oldnewthing/20170908-00/?p=96965)
 
 ## Uncategorized
 
