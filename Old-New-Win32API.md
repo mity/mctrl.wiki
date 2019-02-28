@@ -576,7 +576,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [If my `WM_TIMER` handler takes longer than the timer period, will my queue fill up with `WM_TIMER` messages?](http://blogs.msdn.com/b/oldnewthing/archive/2014/12/04/10577881.aspx)
 * [Killing a window timer prevents the `WM_TIMER` message from being generated for that timer, but it doesn't retroactively remove ones that were already generated](http://blogs.msdn.com/b/oldnewthing/archive/2014/12/05/10578385.aspx)
 * [How likely is it that a window will receive a `WM_NULL` message out of the blue?](https://blogs.msdn.microsoft.com/oldnewthing/20170602-00/?p=96266)
-* [How do I respond to the WM_MENUCHAR message?](https://blogs.msdn.microsoft.com/oldnewthing/20171208-00/?p=97545)
+* [How do I respond to the `WM_MENUCHAR` message?](https://blogs.msdn.microsoft.com/oldnewthing/20171208-00/?p=97545)
 
 ### Hooking
 * [What is the `HINSTANCE` passed to `SetWindowsHookEx` used for?](http://blogs.msdn.com/b/oldnewthing/archive/2005/04/25/411741.aspx)
