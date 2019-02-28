@@ -342,7 +342,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [The default answer to every dialog box is "Cancel"](http://blogs.msdn.com/b/oldnewthing/archive/2003/09/01/54734.aspx)
 * [Rotating the Z-order](http://blogs.msdn.com/b/oldnewthing/archive/2003/08/26/54708.aspx)
 * [Using the `TAB` key to navigate in non-dialogs](http://blogs.msdn.com/b/oldnewthing/archive/2003/10/21/55384.aspx)
-* [Using the TAB key to navigate in non-dialogs, redux](http://blogs.msdn.com/b/oldnewthing/archive/2013/10/09/10455284.aspx)
+* [Using the `TAB` key to navigate in non-dialogs, redux](http://blogs.msdn.com/b/oldnewthing/archive/2013/10/09/10455284.aspx)
 * [Preventing edit control text from being autoselected in a dialog box](http://blogs.msdn.com/b/oldnewthing/archive/2003/11/14/55678.aspx)
 * [Those who do not understand the dialog manager are doomed to reimplement it, badly](http://blogs.msdn.com/b/oldnewthing/archive/2007/06/27/3555596.aspx)
 * [Other tricks with `WM_GETDLGCODE`](http://blogs.msdn.com/b/oldnewthing/archive/2003/11/26/55872.aspx)
