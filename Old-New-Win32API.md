@@ -817,7 +817,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Peeking inside an `IShellItem` to see what it’s made of](https://blogs.msdn.microsoft.com/oldnewthing/20160620-00/?p=93705)
 * [Why does `SHGetKnownFolderPath` fail when impersonating?](https://blogs.msdn.microsoft.com/oldnewthing/20160601-00/?p=93555)
 * [How do I programmatically add a folder to my Documents library?](https://blogs.msdn.microsoft.com/oldnewthing/20161107-00/?p=94655)
-* [Why doesn’t SHGetFileInfo give me customized folder icons?](https://blogs.msdn.microsoft.com/oldnewthing/20170501-00/?p=96075)
+* [Why doesn’t `SHGetFileInfo` give me customized folder icons?](https://blogs.msdn.microsoft.com/oldnewthing/20170501-00/?p=96075)
 * [How can I detect that a shell item refers to a virtual folder, or to a file system inside a file?](https://blogs.msdn.microsoft.com/oldnewthing/20171101-00/?p=97325)
 
 ## Input and Output
