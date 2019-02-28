@@ -357,7 +357,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Gentle reminder: On a dialog box, do not give OK and Cancel accelerators](http://blogs.msdn.com/b/oldnewthing/archive/2008/05/08/8467905.aspx)
 * [What does `TranslateAccelerator` do?](http://blogs.msdn.com/b/oldnewthing/archive/2008/05/23/8535427.aspx)
 * [Why are accelerators for hidden controls still active?](http://blogs.msdn.com/b/oldnewthing/archive/2008/06/02/8568490.aspx)
-* [Why doesn't the TAB key work on controls I've marked as `WS_TABSTOP`?](http://blogs.msdn.com/b/oldnewthing/archive/2010/09/30/10069580.aspx)
+* [Why doesn't the `TAB` key work on controls I've marked as `WS_TABSTOP`?](http://blogs.msdn.com/b/oldnewthing/archive/2010/09/30/10069580.aspx)
 * [You can't use the `WM_USER` message in a dialog box](http://blogs.msdn.com/b/oldnewthing/archive/2012/10/24/10362204.aspx)
 * [How can I make a dialog box right-to-left at runtime?](https://blogs.msdn.microsoft.com/oldnewthing/20181122-00/?p=100295)
 
