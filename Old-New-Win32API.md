@@ -266,10 +266,13 @@ In some (quite rare) cases, links to other sources are included if they are usef
 
 * [What does it mean for a window to be Unicode?](https://blogs.msdn.microsoft.com/oldnewthing/20180906-00/?p=99665)
 * [How can I get the actual window procedure address and not a thunk?](https://blogs.msdn.microsoft.com/oldnewthing/20180720-00/?p=99295)
-* [What is the difference between `WM_DESTROY` and `WM_NCDESTROY`?](http://blogs.msdn.com/b/oldnewthing/archive/2005/07/26/443384.aspx)
-* [Sending a window a `WM_DESTROY` message is like prank calling somebody pretending to be the police](http://blogs.msdn.com/b/oldnewthing/archive/2011/09/26/10216420.aspx)
 * [What are these strange values returned from `GWLP_WNDPROC`?](http://blogs.msdn.com/b/oldnewthing/archive/2003/12/01/55900.aspx)
 * [The bonus window bytes at `GWLP_USERDATA`](http://blogs.msdn.com/b/oldnewthing/archive/2005/03/03/384285.aspx)
+* [What is the difference between `WM_DESTROY` and `WM_NCDESTROY`?](http://blogs.msdn.com/b/oldnewthing/archive/2005/07/26/443384.aspx)
+* [Sending a window a `WM_DESTROY` message is like prank calling somebody pretending to be the police](http://blogs.msdn.com/b/oldnewthing/archive/2011/09/26/10216420.aspx)
+* [The secret life of `GetWindowText`](http://blogs.msdn.com/b/oldnewthing/archive/2003/08/21/54675.aspx)
+* [Why are the rules for `GetWindowText` so weird?](http://blogs.msdn.com/b/oldnewthing/archive/2003/09/04/54794.aspx)
+* [Painting only when your window is visible on the screen](http://blogs.msdn.com/b/oldnewthing/archive/2003/08/29/54728.aspx)
 * [Determining whether your window is covered](http://blogs.msdn.com/b/oldnewthing/archive/2003/09/02/54758.aspx)
 * [Obtaining a window's size and position while it is minimized](http://blogs.msdn.com/b/oldnewthing/archive/2004/07/07/175285.aspx)
 * [Why does calling `SetForegroundWindow` immediately followed by `GetForegroundWindow` not return the same window back?](https://blogs.msdn.microsoft.com/oldnewthing/20161118-00/?p=94745)
@@ -900,9 +903,6 @@ In some (quite rare) cases, links to other sources are included if they are usef
 
 ## Uncategorized
 
-* [The secret life of `GetWindowText`](http://blogs.msdn.com/b/oldnewthing/archive/2003/08/21/54675.aspx)
-* [Painting only when your window is visible on the screen](http://blogs.msdn.com/b/oldnewthing/archive/2003/08/29/54728.aspx)
-* [Why are the rules for `GetWindowText` so weird?](http://blogs.msdn.com/b/oldnewthing/archive/2003/09/04/54794.aspx)
 * [Stupid memory-mapping tricks](http://blogs.msdn.com/b/oldnewthing/archive/2003/10/07/55194.aspx)
 * [Why are structure sizes checked strictly?](http://blogs.msdn.com/b/oldnewthing/archive/2003/12/12/56061.aspx)
 * [What's the difference between `CreateMenu` and `CreatePopupMenu`?](http://blogs.msdn.com/b/oldnewthing/archive/2003/12/30/46594.aspx)
