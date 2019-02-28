@@ -1,6 +1,6 @@
 This page provides (occasionally updated) list of links to subset of posts of Raymond Chen's blog **[The Old New Thing](https://blogs.msdn.microsoft.com/oldnewthing/)**. The subset is limited mainly to Win32API and some COM-related stuff. 
 
-(The Old New Thing archive has been scanned till the **January 31st, 2019**.)
+(The Old New Thing archive has been scanned till the **February 28th, 2019**.)
 
 The reason why I manage this page is that it often provides information which is missing on MSDN or which is there described too cryptically, and because the blog is not easily searchable. Another huge benefit of the blog is that the posts have very stable URLs. (MSDN is infamous for being constantly in motion and breaking old links.)
 
@@ -429,6 +429,9 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [What's the deal with the `EM_SETHILITE` message?](http://blogs.msdn.com/b/oldnewthing/archive/2007/10/25/5658731.aspx)
 * [Preventing edit control text from being autoselected in a dialog box](http://blogs.msdn.com/b/oldnewthing/archive/2003/11/14/55678.aspx)
 * [How do I suppress the `CapsLock` warning on password edit controls?](http://blogs.msdn.com/b/oldnewthing/archive/2008/10/10/8969403.aspx)
+* [The early history of the `ES_NUMBER` edit control style](https://blogs.msdn.microsoft.com/oldnewthing/20190220-00/?p=100975)
+* [How do I allow negative numbers with the `ES_NUMBER` edit control style?](https://blogs.msdn.microsoft.com/oldnewthing/20190221-00/?p=100985)
+* [How do I permit a minus sign to be entered into my edit control, but only if it’s the first character?](https://blogs.msdn.microsoft.com/oldnewthing/20190222-00/?p=100995)
 
 ### List Views
 * [Positioned vs. non-positioned listview views](http://blogs.msdn.com/b/oldnewthing/archive/2004/07/12/180642.aspx)
