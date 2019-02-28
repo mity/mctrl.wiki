@@ -723,7 +723,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [You can drag multiple virtual objects, you know](http://blogs.msdn.com/b/oldnewthing/archive/2008/03/31/8344798.aspx)
 * [Reading a contract from the other side: Simulating a drop](http://blogs.msdn.com/b/oldnewthing/archive/2008/07/24/8768095.aspx)
 * [Simulating a drop, part two](http://blogs.msdn.com/b/oldnewthing/archive/2008/07/25/8770548.aspx)
-* [What happens if I drag the mouse by exactly the amount specified by SM_CXDRAG?](http://blogs.msdn.com/b/oldnewthing/archive/2010/03/04/9972520.aspx)
+* [What happens if I drag the mouse by exactly the amount specified by `SM_CXDRAG`?](http://blogs.msdn.com/b/oldnewthing/archive/2010/03/04/9972520.aspx)
 * [How do I accept files to be opened via `IDropTarget` instead of on the command line?](http://blogs.msdn.com/b/oldnewthing/archive/2010/05/03/10006065.aspx)
 * [How do I accept files to be opened via `IDropTarget` instead of on the command line? - bonus content](http://blogs.msdn.com/b/oldnewthing/archive/2010/05/28/10016692.aspx)
 
