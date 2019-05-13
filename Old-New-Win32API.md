@@ -792,7 +792,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Modernizing our simple program that retrieves information about the items in the Recycle Bin](http://blogs.msdn.com/b/oldnewthing/archive/2011/08/31/10203215.aspx)
 * [Invoking commands on items in the Recycle Bin](http://blogs.msdn.com/b/oldnewthing/archive/2011/09/01/10204404.aspx)
 * [How do I perform shell file operations while avoiding shell copy hooks?](http://blogs.msdn.com/b/oldnewthing/archive/2012/03/30/10289176.aspx)
-* [Command line tool to manage Windows 7 Libraries, with source code](http://blogs.msdn.com/b/oldnewthing/archive/2012/08/28/10343980.aspx) (`IShellLibrary)
+* [Command line tool to manage Windows 7 Libraries, with source code](http://blogs.msdn.com/b/oldnewthing/archive/2012/08/28/10343980.aspx) (`IShellLibrary`)
 * [`IShellFolder::BindToObject` is a high-traffic method; don't do any heavy lifting](http://blogs.msdn.com/b/oldnewthing/archive/2012/09/14/10349265.aspx)
 * [Obtaining the parsing name (and pidl) for a random shell object](http://blogs.msdn.com/b/oldnewthing/archive/2013/02/04/10390725.aspx)
 * [Creating a simple pidl: For the times you care enough to send the very fake](http://blogs.msdn.com/b/oldnewthing/archive/2013/05/03/10415778.aspx)
