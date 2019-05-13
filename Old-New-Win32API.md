@@ -81,11 +81,11 @@ In some (quite rare) cases, links to other sources are included if they are usef
   * [`INamespaceWalk`](#inamespacewalk)
   * [Enumeration](#enumeration)
   * [Shell](#shell)
+* [Memory](#memory)
 * [Input and Output](#input-and-output)
   * [Files and Directories](#files-and-directories)
   * [ACL](#acl)
 * [Security Permissions, Attributes and Identifiers](#security-permissions-attributes-and-identifiers)
-* [Memory](#memory)
 * [Registry](#registry)
 * [Locale](#locale)
 * [Uncategorized](#uncategorized)
@@ -836,6 +836,13 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [How can I detect that a shell item refers to a virtual folder, or to a file system inside a file?](https://blogs.msdn.microsoft.com/oldnewthing/20171101-00/?p=97325)
 * [Why is there a limit of 15 shell icon overlays?](https://devblogs.microsoft.com/oldnewthing/20190313-00/?p=101094)
 
+## Memory
+
+* [Stupid memory-mapping tricks](http://blogs.msdn.com/b/oldnewthing/archive/2003/10/07/55194.aspx)
+* [Creating a shared memory block that can grow in size](http://blogs.msdn.com/b/oldnewthing/archive/2015/01/30/10589818.aspx)
+* [Why do I have to pass a valid page protection value to `VirtualAlloc` even if it ignores it?](https://blogs.msdn.microsoft.com/oldnewthing/20171227-00/?p=97656)
+* [How can I include/exclude specific memory blocks in user-mode crash dumps?](https://blogs.msdn.microsoft.com/oldnewthing/20181011-00/?p=99945)
+
 ## Input and Output
 * [Developing the method for taking advantage of the fact that the `OVERLAPPED` associated with asynchronous I/O is passed by address](http://blogs.msdn.com/b/oldnewthing/archive/2010/12/20/10107027.aspx)
 * [What's the difference between an asynchronous `PIPE_WAIT` pipe and a `PIPE_NOWAIT` pipe?](http://blogs.msdn.com/b/oldnewthing/archive/2011/01/14/10115610.aspx)
@@ -895,13 +902,6 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [What's the point of giving my unnamed object proper security attributes since unnamed objects aren't accessible outside the process anyway (or are they?)](http://blogs.msdn.com/b/oldnewthing/archive/2015/06/04/10619379.aspx)
 * [Is a SID with zero subauthorities a valid SID? It depends whom you ask](http://blogs.msdn.com/b/oldnewthing/archive/2015/07/02/10624288.aspx)
   * [What’s the difference between duplicating the handle to a token and duplicating a token?](https://blogs.msdn.microsoft.com/oldnewthing/20160511-00/?p=93446)
-
-## Memory
-
-* [Stupid memory-mapping tricks](http://blogs.msdn.com/b/oldnewthing/archive/2003/10/07/55194.aspx)
-* [Creating a shared memory block that can grow in size](http://blogs.msdn.com/b/oldnewthing/archive/2015/01/30/10589818.aspx)
-* [Why do I have to pass a valid page protection value to `VirtualAlloc` even if it ignores it?](https://blogs.msdn.microsoft.com/oldnewthing/20171227-00/?p=97656)
-* [How can I include/exclude specific memory blocks in user-mode crash dumps?](https://blogs.msdn.microsoft.com/oldnewthing/20181011-00/?p=99945)
 
 ## Registry
 
