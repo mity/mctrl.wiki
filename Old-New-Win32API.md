@@ -85,6 +85,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
   * [Files and Directories](#files-and-directories)
   * [ACL](#acl)
 * [Security Permissions, Attributes and Identifiers](#security-permissions-attributes-and-identifiers)
+* [Memory](#memory)
 * [Registry](#registry)
 * [Locale](#locale)
 * [Uncategorized](#uncategorized)
@@ -597,6 +598,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 
 ## GDI
 
+* [Why are `RECT`s endpoint-exclusive?](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/18/75652.aspx)
 * [Can you create an information context for the display?](http://blogs.msdn.com/b/oldnewthing/archive/2009/09/14/9894751.aspx)
 * [What does the `CS_OWNDC` class style do?](http://blogs.msdn.com/b/oldnewthing/archive/2006/06/01/612970.aspx)
 * [What does the `CS_CLASSDC` class style do?](http://blogs.msdn.com/b/oldnewthing/archive/2006/06/02/614235.aspx)
@@ -894,6 +896,13 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Is a SID with zero subauthorities a valid SID? It depends whom you ask](http://blogs.msdn.com/b/oldnewthing/archive/2015/07/02/10624288.aspx)
   * [What’s the difference between duplicating the handle to a token and duplicating a token?](https://blogs.msdn.microsoft.com/oldnewthing/20160511-00/?p=93446)
 
+## Memory
+
+* [Stupid memory-mapping tricks](http://blogs.msdn.com/b/oldnewthing/archive/2003/10/07/55194.aspx)
+* [Creating a shared memory block that can grow in size](http://blogs.msdn.com/b/oldnewthing/archive/2015/01/30/10589818.aspx)
+* [Why do I have to pass a valid page protection value to `VirtualAlloc` even if it ignores it?](https://blogs.msdn.microsoft.com/oldnewthing/20171227-00/?p=97656)
+* [How can I include/exclude specific memory blocks in user-mode crash dumps?](https://blogs.msdn.microsoft.com/oldnewthing/20181011-00/?p=99945)
+
 ## Registry
 
 * [Beware of non-null-terminated registry strings](http://blogs.msdn.com/b/oldnewthing/archive/2004/08/24/219444.aspx)
@@ -913,11 +922,10 @@ In some (quite rare) cases, links to other sources are included if they are usef
 
 ## Uncategorized
 
-* [Stupid memory-mapping tricks](http://blogs.msdn.com/b/oldnewthing/archive/2003/10/07/55194.aspx)
+* [How do I determine the processor's cache line size?](http://blogs.msdn.com/b/oldnewthing/archive/2009/12/08/9933836.aspx) (`GetLogicalProcessorInformation()`)
 * [Why are structure sizes checked strictly?](http://blogs.msdn.com/b/oldnewthing/archive/2003/12/12/56061.aspx)
 * [What's the difference between `CreateMenu` and `CreatePopupMenu`?](http://blogs.msdn.com/b/oldnewthing/archive/2003/12/30/46594.aspx)
 * [`TEXT` vs. `_TEXT` vs. `_T`, and `UNICODE` vs. `_UNICODE`](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/12/71851.aspx)
-* [Why are `RECT`s endpoint-exclusive?](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/18/75652.aspx)
 * [Why are `HANDLE` return values so inconsistent?](http://blogs.msdn.com/b/oldnewthing/archive/2004/03/02/82639.aspx)
 * [How to retrieve text under the cursor (mouse pointer)](http://blogs.msdn.com/b/oldnewthing/archive/2004/04/23/118893.aspx)
 * [How to detect programmatically whether you are running on 64-bit Windows](http://blogs.msdn.com/b/oldnewthing/archive/2005/02/01/364563.aspx)
@@ -925,19 +933,15 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [The importance of passing the `WT_EXECUTELONGFUNCTION` flag to `QueueUserWorkItem`](http://blogs.msdn.com/b/oldnewthing/archive/2005/07/22/441785.aspx)
 * [If your callback fails, it's your responsibility to set the error code](http://blogs.msdn.com/b/oldnewthing/archive/2006/01/23/516202.aspx)
 * [The double-click time tells the window manager how good your reflexes are](http://blogs.msdn.com/b/oldnewthing/archive/2008/04/23/8417521.aspx)
-* [How do I determine the processor's cache line size?](http://blogs.msdn.com/b/oldnewthing/archive/2009/12/08/9933836.aspx) (`GetLogicalProcessorInformation()`)
 * [The cursor isn't associated with a window or a window class; it's associated with a thread group](http://blogs.msdn.com/b/oldnewthing/archive/2011/02/07/10125509.aspx)
 * [Menu item states are not reliable until they are shown because they aren't needed until then](http://blogs.msdn.com/b/oldnewthing/archive/2011/08/05/10192952.aspx)
 * [How can I display a live screenshot of a piece of another application?](http://blogs.msdn.com/b/oldnewthing/archive/2013/05/13/10417964.aspx)
 * [Converting from a UTC-based `SYSTEMTIME` directly to a local-time-based `SYSTEMTIME`](http://blogs.msdn.com/b/oldnewthing/archive/2014/03/07/10505926.aspx)
 * [Programmatically uploading a file to an FTP site](http://blogs.msdn.com/b/oldnewthing/archive/2014/03/10/10506422.aspx)
 * [How can you use both versions 5 and 6 of the common controls within the same module?](http://blogs.msdn.com/b/oldnewthing/archive/2014/05/08/10523522.aspx)
-* [Creating a shared memory block that can grow in size](http://blogs.msdn.com/b/oldnewthing/archive/2015/01/30/10589818.aspx)
 * [How can I tell if Windows Update is waiting for the system to reboot?](http://blogs.msdn.com/b/oldnewthing/archive/2015/09/21/10642727.aspx)
 * [How do I call `SetTimer` with a timer ID that is guaranteed not to conflict with any other timer ID?](http://blogs.msdn.com/b/oldnewthing/archive/2015/09/24/10643494.aspx)
 * [What does it mean when a display change is temporary?](http://blogs.msdn.com/b/oldnewthing/archive/2008/01/04/6973747.aspx)
 * [How do I obtain the comment for a share?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/05/10645685.aspx)
 * [How accurate are the various Windows time-querying functions?](https://blogs.msdn.microsoft.com/oldnewthing/20170921-00/?p=97057)
-* [Why do I have to pass a valid page protection value to `VirtualAlloc` even if it ignores it?](https://blogs.msdn.microsoft.com/oldnewthing/20171227-00/?p=97656)
 * [How can I detect whether the user is logging off?](https://blogs.msdn.microsoft.com/oldnewthing/20180705-00/?p=99175)
-* [How can I include/exclude specific memory blocks in user-mode crash dumps?](https://blogs.msdn.microsoft.com/oldnewthing/20181011-00/?p=99945)
