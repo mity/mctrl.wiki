@@ -19,6 +19,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
   * [Fibers](#fibers)
 * [Synchronization](#synchronization)
   * [`WaitOnAddress()`](#waitonaddress)
+  * [`WaitForMultipleObjects()` and Relatives](#waitformultipleobjects-and-relatives)
   * [Lock-Free Patterns](#lock-free-patterns)
 * [DLLs](#dlls)
   * [`dllmain()`](#dllmain)
@@ -84,7 +85,6 @@ In some (quite rare) cases, links to other sources are included if they are usef
   * [Files and Directories](#files-and-directories)
   * [ACL](#acl)
 * [Security Permissions, Attributes and Identifiers](#security-permissions-attributes-and-identifiers)
-* [`WaitForMultipleObjects()` and Relatives](#waitformultipleobjects-and-relatives)
 * [Registry](#registry)
 * [Locale](#locale)
 * [Uncategorized](#uncategorized)
@@ -153,6 +153,15 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Creating a manual-reset event from `WaitOnAddress`](https://blogs.msdn.microsoft.com/oldnewthing/20170614-00/?p=96395)
 * [Creating an automatic-reset event from `WaitOnAddress`](https://blogs.msdn.microsoft.com/oldnewthing/20170615-00/?p=96396)
 
+### `WaitForMultipleObjects()` and Relatives
+
+* [`MsgWaitForMultipleObjects` and the queue state](http://blogs.msdn.com/b/oldnewthing/archive/2005/02/17/375307.aspx)
+* [You can call `MsgWaitForMultipleObjects` with zero handles](http://blogs.msdn.com/b/oldnewthing/archive/2006/01/25/517395.aspx)
+* [Pumping messages while waiting for a period of time](http://blogs.msdn.com/b/oldnewthing/archive/2006/01/26/517849.aspx)
+* [Waiting for all handles with `MsgWaitForMultipleObjects` is a bug waiting to happen](http://blogs.msdn.com/b/oldnewthing/archive/2006/01/27/518307.aspx)
+* [Why does `WaitForMultipleObjects` return `ERROR_INVALID_PARAMETER` when all the parameters look valid to me?](http://blogs.msdn.com/b/oldnewthing/archive/2011/02/25/10133817.aspx)
+* [If more than one object causes a `WaitForMultipleObjects` to return, how do I find out about the other ones?](http://blogs.msdn.com/b/oldnewthing/archive/2015/04/09/10606269.aspx)
+* [What’s the point of passing a never-signaled event to `MsgWaitForMultipleObjects`?](https://blogs.msdn.microsoft.com/oldnewthing/20181114-00/?p=100215)
 ### Lock-Free Patterns
 * [Lock free many-producer/single-consumer patterns: A work queue with task coalescing](https://blogs.msdn.microsoft.com/oldnewthing/20161121-00/?p=94755)
 * [Lock free many-producer/single-consumer patterns: A work queue where the last one wins](https://blogs.msdn.microsoft.com/oldnewthing/20161122-00/?p=94765)
@@ -878,16 +887,6 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [What's the point of giving my unnamed object proper security attributes since unnamed objects aren't accessible outside the process anyway (or are they?)](http://blogs.msdn.com/b/oldnewthing/archive/2015/06/04/10619379.aspx)
 * [Is a SID with zero subauthorities a valid SID? It depends whom you ask](http://blogs.msdn.com/b/oldnewthing/archive/2015/07/02/10624288.aspx)
   * [What’s the difference between duplicating the handle to a token and duplicating a token?](https://blogs.msdn.microsoft.com/oldnewthing/20160511-00/?p=93446)
-
-## `WaitForMultipleObjects()` and Relatives
-
-* [`MsgWaitForMultipleObjects` and the queue state](http://blogs.msdn.com/b/oldnewthing/archive/2005/02/17/375307.aspx)
-* [You can call `MsgWaitForMultipleObjects` with zero handles](http://blogs.msdn.com/b/oldnewthing/archive/2006/01/25/517395.aspx)
-* [Pumping messages while waiting for a period of time](http://blogs.msdn.com/b/oldnewthing/archive/2006/01/26/517849.aspx)
-* [Waiting for all handles with `MsgWaitForMultipleObjects` is a bug waiting to happen](http://blogs.msdn.com/b/oldnewthing/archive/2006/01/27/518307.aspx)
-* [Why does `WaitForMultipleObjects` return `ERROR_INVALID_PARAMETER` when all the parameters look valid to me?](http://blogs.msdn.com/b/oldnewthing/archive/2011/02/25/10133817.aspx)
-* [If more than one object causes a `WaitForMultipleObjects` to return, how do I find out about the other ones?](http://blogs.msdn.com/b/oldnewthing/archive/2015/04/09/10606269.aspx)
-* [What’s the point of passing a never-signaled event to `MsgWaitForMultipleObjects`?](https://blogs.msdn.microsoft.com/oldnewthing/20181114-00/?p=100215)
 
 ## Registry
 
