@@ -915,7 +915,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [The importance of passing the `WT_EXECUTELONGFUNCTION` flag to `QueueUserWorkItem`](http://blogs.msdn.com/b/oldnewthing/archive/2005/07/22/441785.aspx)
 * [If your callback fails, it's your responsibility to set the error code](http://blogs.msdn.com/b/oldnewthing/archive/2006/01/23/516202.aspx)
 * [The double-click time tells the window manager how good your reflexes are](http://blogs.msdn.com/b/oldnewthing/archive/2008/04/23/8417521.aspx)
-* [How do I determine the processor's cache line size?](http://blogs.msdn.com/b/oldnewthing/archive/2009/12/08/9933836.aspx)
+* [How do I determine the processor's cache line size?](http://blogs.msdn.com/b/oldnewthing/archive/2009/12/08/9933836.aspx) (`GetLogicalProcessorInformation()`)
 * [The cursor isn't associated with a window or a window class; it's associated with a thread group](http://blogs.msdn.com/b/oldnewthing/archive/2011/02/07/10125509.aspx)
 * [Menu item states are not reliable until they are shown because they aren't needed until then](http://blogs.msdn.com/b/oldnewthing/archive/2011/08/05/10192952.aspx)
 * [How can I display a live screenshot of a piece of another application?](http://blogs.msdn.com/b/oldnewthing/archive/2013/05/13/10417964.aspx)
