@@ -87,6 +87,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
   * [ACL](#acl)
 * [Security Permissions, Attributes and Identifiers](#security-permissions-attributes-and-identifiers)
 * [Registry](#registry)
+* [NT Services](#nt-services)
 * [Locale](#locale)
 * [Uncategorized](#uncategorized)
 
