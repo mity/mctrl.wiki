@@ -97,7 +97,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Disabling the program crash dialog](http://blogs.msdn.com/b/oldnewthing/archive/2004/07/27/198410.aspx)
 * [How do I pass a lot of data to a process when it starts up?](http://blogs.msdn.com/b/oldnewthing/archive/2003/12/11/56043.aspx)
 * [What was the purpose of the `hPrevInstance` parameter to `WinMain`?](http://blogs.msdn.com/b/oldnewthing/archive/2004/06/15/156022.aspx)
-* [Is `RunAsInvoker a secret, even higher UAC setting?](https://blogs.msdn.microsoft.com/oldnewthing/20161117-00/?p=94735)
+* [Is `RunAsInvoker` a secret, even higher UAC setting?](https://blogs.msdn.microsoft.com/oldnewthing/20161117-00/?p=94735)
 * [How do I prevent a child process from displaying the Windows Error Reporting dialog?](https://blogs.msdn.microsoft.com/oldnewthing/20160204-00/?p=92972)
 * [How is it that `WriteProcessMemory` succeeds in writing to read-only memory?](https://blogs.msdn.microsoft.com/oldnewthing/20181206-00/?p=100415)
 
