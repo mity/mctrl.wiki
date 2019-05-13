@@ -1,6 +1,6 @@
 This page provides (occasionally updated) list of links to subset of posts of Raymond Chen's blog **[The Old New Thing](https://blogs.msdn.microsoft.com/oldnewthing/)**. The subset is limited mainly to Win32API and some COM-related stuff. 
 
-(The Old New Thing archive has been scanned till the **February 28th, 2019**.)
+(The Old New Thing archive has been scanned till the **May 10, 2019**.)
 
 The reason why I manage this page is that it often provides information which is missing on MSDN or which is there described too cryptically, and because the blog is not easily searchable. Another huge benefit of the blog is that the posts have very stable URLs. (MSDN is infamous for being constantly in motion and breaking old links.)
 
@@ -100,6 +100,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Is `RunAsInvoker` a secret, even higher UAC setting?](https://blogs.msdn.microsoft.com/oldnewthing/20161117-00/?p=94735)
 * [How do I prevent a child process from displaying the Windows Error Reporting dialog?](https://blogs.msdn.microsoft.com/oldnewthing/20160204-00/?p=92972)
 * [How is it that `WriteProcessMemory` succeeds in writing to read-only memory?](https://blogs.msdn.microsoft.com/oldnewthing/20181206-00/?p=100415)
+* [How can I launch an unelevated process from my elevated process, redux](https://devblogs.microsoft.com/oldnewthing/20190425-00/?p=102443)
 
 ### Threads
 * [Invalid thread and process IDs](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/23/78395.aspx)
@@ -709,6 +710,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [What’s the difference between `VARIANT` and `VARIANTARG`?](https://blogs.msdn.microsoft.com/oldnewthing/20171221-00/?p=97625)
 * [The sad implementation history of COM component categories and why it means you have to click twice to see your newly-installed taskbar toolbar](https://blogs.msdn.microsoft.com/oldnewthing/20171121-00/?p=97435)
 * [How do I request that my out-of-process COM server run unelevated?](https://blogs.msdn.microsoft.com/oldnewthing/20180905-00/?p=99655)
+* [How can a desktop app use a Windows Runtime object that infers UI context from its thread? The IInitializeWithWindow pattern](https://devblogs.microsoft.com/oldnewthing/20190412-00/?p=102413) (`IInitialize­With­Window`)
 
 ### Marshaling
 * [What is COM marshaling and how do I use it?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/20/10648886.aspx)
