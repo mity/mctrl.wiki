@@ -389,6 +389,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Why does the common file save dialog create a temporary file and then delete it?](http://blogs.msdn.com/b/oldnewthing/archive/2014/04/29/10521064.aspx)
 * [Customing the standard color-picker dialog](http://blogs.msdn.com/b/oldnewthing/archive/2014/07/07/10539941.aspx)
 * [How do I set the initial directory of the File Open dialog to a virtual directory?](https://blogs.msdn.microsoft.com/oldnewthing/20170619-00/?p=96425)
+* [When I select multiple files in the File Open dialog, why does the last item come first?](https://devblogs.microsoft.com/oldnewthing/20190409-00/?p=102406)
 
 ### Control Navigation
 * [Managing the UI state of accelerators and focus rectangles](http://blogs.msdn.com/b/oldnewthing/archive/2005/05/03/414317.aspx)
@@ -580,12 +581,13 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [What is the implementation of `WM_PRINTCLIENT`?](http://blogs.msdn.com/b/oldnewthing/archive/2009/03/30/9517659.aspx)
 * [There's a default implementation for `WM_SETREDRAW`, but you might be able to do better](http://blogs.msdn.com/b/oldnewthing/archive/2011/01/24/10119211.aspx)
 * [Using `WM_SETREDRAW` to speed up adding a lot of elements to a control](http://blogs.msdn.com/b/oldnewthing/archive/2014/04/07/10514610.aspx)
-* [Why does my window get a WM_ACTIVATE message when it isn't active?](http://blogs.msdn.com/b/oldnewthing/archive/2013/10/16/10456992.aspx)
+* [Why does my window get a `WM_ACTIVATE` message when it isn't active?](http://blogs.msdn.com/b/oldnewthing/archive/2013/10/16/10456992.aspx)
 * [When I send a `WM_GETFONT` message to a window, why don't I get a font?](http://blogs.msdn.com/b/oldnewthing/archive/2014/07/24/10544760.aspx)
 * [If my `WM_TIMER` handler takes longer than the timer period, will my queue fill up with `WM_TIMER` messages?](http://blogs.msdn.com/b/oldnewthing/archive/2014/12/04/10577881.aspx)
 * [Killing a window timer prevents the `WM_TIMER` message from being generated for that timer, but it doesn't retroactively remove ones that were already generated](http://blogs.msdn.com/b/oldnewthing/archive/2014/12/05/10578385.aspx)
 * [How likely is it that a window will receive a `WM_NULL` message out of the blue?](https://blogs.msdn.microsoft.com/oldnewthing/20170602-00/?p=96266)
 * [How do I respond to the `WM_MENUCHAR` message?](https://blogs.msdn.microsoft.com/oldnewthing/20171208-00/?p=97545)
+* [How can I determine the reason why my window is closing?](https://devblogs.microsoft.com/oldnewthing/20190411-00/?p=102411) (`WM_CLOSE`)
 
 ### Hooking
 * [What is the `HINSTANCE` passed to `SetWindowsHookEx` used for?](http://blogs.msdn.com/b/oldnewthing/archive/2005/04/25/411741.aspx)
@@ -828,6 +830,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [How do I programmatically add a folder to my Documents library?](https://blogs.msdn.microsoft.com/oldnewthing/20161107-00/?p=94655)
 * [Why doesn’t `SHGetFileInfo` give me customized folder icons?](https://blogs.msdn.microsoft.com/oldnewthing/20170501-00/?p=96075)
 * [How can I detect that a shell item refers to a virtual folder, or to a file system inside a file?](https://blogs.msdn.microsoft.com/oldnewthing/20171101-00/?p=97325)
+* [Why is there a limit of 15 shell icon overlays?](https://devblogs.microsoft.com/oldnewthing/20190313-00/?p=101094)
 
 ## Input and Output
 * [Developing the method for taking advantage of the fact that the `OVERLAPPED` associated with asynchronous I/O is passed by address](http://blogs.msdn.com/b/oldnewthing/archive/2010/12/20/10107027.aspx)
@@ -869,6 +872,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [How can I tell whether a file is on a removable drive, a fixed drive, or a remote drive?](https://blogs.msdn.microsoft.com/oldnewthing/20160602-00/?p=93556)
 * [Why does a non-recursive `Read­Directory­ChangesW` still report files created inside subdirectories?](https://blogs.msdn.microsoft.com/oldnewthing/20180712-00/?p=99225)
 * [The early history of Windows file attributes, and why there is a gap between System and Directory](https://blogs.msdn.microsoft.com/oldnewthing/20180830-00/?p=99615)
+* [Even if you open a file with GUID, you can still get its name, or at least one of its names](https://devblogs.microsoft.com/oldnewthing/20190410-00/?p=102408) (`GetFinalPathNameByHandle()`)
 
 ### ACL
 * [The `MoveSecurityAttributes` policy affects only how Explorer recalculates ACLs when a file is moved; everybody else is on their own](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/14/10647632.aspx)
@@ -900,6 +904,11 @@ In some (quite rare) cases, links to other sources are included if they are usef
 
 * [Nasty gotcha: `SetThreadUILanguage` cannot be used to restore the thread UI language](https://blogs.msdn.microsoft.com/oldnewthing/20170908-00/?p=96965)
 
+## NT Services
+
+* [Calling `ShutdownBlockReasonCreate` from my service doesn't stop the user from shutting down](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/02/10645221.aspx)
+* [What does it mean when my attempt to stop a Windows NT service fails with `ERROR_BROKEN_PIPE`?](https://devblogs.microsoft.com/oldnewthing/20190405-00/?p=102389)
+
 ## Uncategorized
 
 * [Stupid memory-mapping tricks](http://blogs.msdn.com/b/oldnewthing/archive/2003/10/07/55194.aspx)
@@ -926,7 +935,6 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [How do I call `SetTimer` with a timer ID that is guaranteed not to conflict with any other timer ID?](http://blogs.msdn.com/b/oldnewthing/archive/2015/09/24/10643494.aspx)
 * [What does it mean when a display change is temporary?](http://blogs.msdn.com/b/oldnewthing/archive/2008/01/04/6973747.aspx)
 * [How do I obtain the comment for a share?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/05/10645685.aspx)
-* [Calling `ShutdownBlockReasonCreate` from my service doesn't stop the user from shutting down](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/02/10645221.aspx)
 * [How accurate are the various Windows time-querying functions?](https://blogs.msdn.microsoft.com/oldnewthing/20170921-00/?p=97057)
 * [Why do I have to pass a valid page protection value to `VirtualAlloc` even if it ignores it?](https://blogs.msdn.microsoft.com/oldnewthing/20171227-00/?p=97656)
 * [How can I detect whether the user is logging off?](https://blogs.msdn.microsoft.com/oldnewthing/20180705-00/?p=99175)
