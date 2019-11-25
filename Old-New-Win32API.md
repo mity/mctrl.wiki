@@ -80,8 +80,12 @@ In some (quite rare) cases, links to other sources are included if they are usef
   * [Multiple Monitors](#multiple-monitors)
 * [Accessibility](#accessibility)
 * [COM](#com)
-  * [Apartments](#apartments)
-  * [Marshaling](#marshaling)
+  * [COM Apartments](#com-apartments)
+  * [COM Marshaling](#com-marshaling)
+  * [COM Initialization](#com-initialization)
+  * [COM Error Handlinh](#com-error-handling)
+  * [GUIDs](#guids)
+  * [`IUnknown`](#iunknown)
   * [Clipboard](#clipboard)
   * [Drag and Drop](#drag-and-drop)
   * [`IMoniker`](#imoniker)
@@ -90,6 +94,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
   * [`INamespaceWalk`](#inamespacewalk)
   * [Enumeration](#enumeration)
   * [Shell](#shell)
+  * [Uncategorized COM Stuff](#uncategorized-com-stuff)
 * [Memory](#memory)
 * [Input and Output](#input-and-output)
   * [Files and Directories](#files-and-directories)
@@ -713,58 +718,44 @@ In some (quite rare) cases, links to other sources are included if they are usef
 
 ## COM
 
-* [The layout of a COM object](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/05/68017.aspx)
-* [The macros for declaring and implementing COM interfaces](http://blogs.msdn.com/b/oldnewthing/archive/2004/10/05/238050.aspx)
-* [What's the difference between `UuidFromString`, `IIDFromString`, `CLSIDFromString`, `GUIDFromString`...](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/15/10647906.aspx)
-* [Why are there four functions for parsing strings into GUIDs, and why are they in three different DLLs?](https://blogs.msdn.microsoft.com/oldnewthing/20160331-00/?p=93231)
-* [An introduction to COM connection points](http://blogs.msdn.com/b/oldnewthing/archive/2013/06/11/10424940.aspx)
-* [Dispatch interfaces as connection point interfaces](http://blogs.msdn.com/b/oldnewthing/archive/2013/06/12/10425215.aspx)
-* [What happens to my COM server-side object when clients die unexpectedly?](http://blogs.msdn.com/b/oldnewthing/archive/2014/04/09/10515424.aspx)
-* [Under what conditions will the `IUnknown::AddRef` method return 0?](http://blogs.msdn.com/b/oldnewthing/archive/2015/03/12/10599631.aspx)
-* [Why does COM require output pointers to be initialized even on failure?](http://blogs.msdn.com/b/oldnewthing/archive/2009/12/31/9942465.aspx)
-* [What does the `COINIT_SPEED_OVER_MEMORY` flag to `CoInitializeEx` do?](http://blogs.msdn.com/b/oldnewthing/archive/2012/11/08/10366704.aspx)
-* [Adjustor thunks](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/06/68695.aspx)
-* [The ways people mess up `IUnknown::QueryInterface`](http://blogs.msdn.com/b/oldnewthing/archive/2004/03/26/96777.aspx)
-* [The ways people mess up `IUnknown::QueryInterface`, episode 2](http://blogs.msdn.com/b/oldnewthing/archive/2009/09/25/9899238.aspx)
-* [The ways people mess up `IUnknown::QueryInterface`, episode 3](http://blogs.msdn.com/b/oldnewthing/archive/2009/10/07/9904040.aspx)
-* [The ways people mess up `IUnknown::QueryInterface`, episode 4](http://blogs.msdn.com/b/oldnewthing/archive/2011/08/11/10194658.aspx)
+### COM Apartments
 * [The dreaded "main" threading model](http://blogs.msdn.com/b/oldnewthing/archive/2004/06/02/146671.aspx)
-* [COM object destructors are very sensitive functions](http://blogs.msdn.com/b/oldnewthing/archive/2005/09/27/474384.aspx)
-* [Avoiding double-destruction when an object is released](http://blogs.msdn.com/b/oldnewthing/archive/2005/09/28/474855.aspx)
-* [The COM interface contract rules exist for a reason](http://blogs.msdn.com/b/oldnewthing/archive/2005/11/01/487658.aspx)
-* [How do I convert an `HRESULT` to a Win32 error code?](http://blogs.msdn.com/b/oldnewthing/archive/2006/11/03/942851.aspx)
-* [Do not overload the `E_NOINTERFACE` error](http://blogs.msdn.com/b/oldnewthing/archive/2006/12/08/1239911.aspx)
-* [What is the underlying object behind a COM interface pointer?](http://blogs.msdn.com/b/oldnewthing/archive/2007/04/24/2252261.aspx)
-* [How to turn off the exception handler that COM "helpfully" wraps around your server](http://blogs.msdn.com/b/oldnewthing/archive/2011/01/20/10117963.aspx)
-* [Shortcuts are serializable objects, which means that they can be stored in places other than just a file](http://blogs.msdn.com/b/oldnewthing/archive/2011/02/24/10133280.aspx)
-* [Why does` IFileOperation` skip junctions even though I passed `FOFX_NOSKIPJUNCTIONS`?](http://blogs.msdn.com/b/oldnewthing/archive/2011/08/18/10197030.aspx)
-* [Nasty gotcha: `STGM_READ | STGM_WRITE` does not grant read/write access](http://blogs.msdn.com/b/oldnewthing/archive/2013/07/19/10435335.aspx)
-* [How can I get the list of programs the same way that Programs and Features gets it?](http://blogs.msdn.com/b/oldnewthing/archive/2013/12/30/10485905.aspx)
-* [How do I obtain the computer manufacturer's name via C++?](http://blogs.msdn.com/b/oldnewthing/archive/2014/01/06/10487119.aspx)
-* [The stream pointer position in `IDataObject::GetData` and `IDataObject::GetDataHere` is significant](http://blogs.msdn.com/b/oldnewthing/archive/2014/09/18/10558763.aspx)
-* [Why is there a `BSTR` cache anyway?](http://blogs.msdn.com/b/oldnewthing/archive/2015/01/07/10584656.aspx)
-* [Raymond’s complete guide to `HSTRING` semantics](https://blogs.msdn.microsoft.com/oldnewthing/20160615-00/?p=93675)
-* [What is the correct way of using the string buffer returned by the `WindowsPreallocateStringBuffer` function?](https://blogs.msdn.microsoft.com/oldnewthing/20170913-00/?p=97015)
-* [Nasty gotcha: `VarCmp` vs `VariantCompare`](https://blogs.msdn.microsoft.com/oldnewthing/20160218-00/?p=93051)
-* [Why can’t `VarDateFromStr` parse back a Hungarian date that was generated by `VarBstrFromDate`?](https://blogs.msdn.microsoft.com/oldnewthing/20161219-00/?p=94965)
-* [What’s the difference between `VARIANT` and `VARIANTARG`?](https://blogs.msdn.microsoft.com/oldnewthing/20171221-00/?p=97625)
-* [The sad implementation history of COM component categories and why it means you have to click twice to see your newly-installed taskbar toolbar](https://blogs.msdn.microsoft.com/oldnewthing/20171121-00/?p=97435)
-* [How do I request that my out-of-process COM server run unelevated?](https://blogs.msdn.microsoft.com/oldnewthing/20180905-00/?p=99655)
-* [How can a desktop app use a Windows Runtime object that infers UI context from its thread? The IInitializeWithWindow pattern](https://devblogs.microsoft.com/oldnewthing/20190412-00/?p=102413) (`IInitialize­With­Window`)
-
-### Apartments
 * [A slightly less brief introduction to COM apartments (but it’s still brief)](https://devblogs.microsoft.com/oldnewthing/20191125-00/?p=103135)
 * [What do the output values from `CoGetApartmentType` mean?](https://devblogs.microsoft.com/oldnewthing/20180208-00/?p=97986)
 * [User interface code + multi-threaded apartment = death](http://blogs.msdn.com/b/oldnewthing/archive/2008/04/24/8420242.aspx)
 * [Other problems traced to violating COM single-threaded apartment rules in the shell](http://blogs.msdn.com/b/oldnewthing/archive/2007/10/19/5515428.aspx)
 
-### Marshaling
+### COM Marshaling
 * [What is COM marshaling and how do I use it?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/20/10648886.aspx)
 * [What are the rules for `CoMarshalInterThreadInterfaceInStream` and `CoGetInterfaceAndReleaseStream`?](blogs.msdn.com/b/oldnewthing/archive/2015/10/21/10649190.aspx)
 * [What are the rules for `CoMarshalInterface` and `CoUnmarshalInterface`?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/22/10649480.aspx)
 * [`CoGetInterfaceAndReleaseStream` does not mix with smart pointers](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/23/10649707.aspx)
 * [The COM marshaller uses the COM task allocator to allocate and free memory](http://blogs.msdn.com/b/oldnewthing/archive/2009/09/23/9898230.aspx)
 * [Why do I get a `QueryInterface(IID_IMarshal)` and then nothing?](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/20/77120.aspx)
+
+### COM Initialization
+* [What does the `COINIT_SPEED_OVER_MEMORY` flag to `CoInitializeEx` do?](http://blogs.msdn.com/b/oldnewthing/archive/2012/11/08/10366704.aspx)
+
+### COM Error Handling
+* [What happens to my COM server-side object when clients die unexpectedly?](http://blogs.msdn.com/b/oldnewthing/archive/2014/04/09/10515424.aspx)
+* [Why does COM require output pointers to be initialized even on failure?](http://blogs.msdn.com/b/oldnewthing/archive/2009/12/31/9942465.aspx)
+* [How do I convert an `HRESULT` to a Win32 error code?](http://blogs.msdn.com/b/oldnewthing/archive/2006/11/03/942851.aspx)
+* [Do not overload the `E_NOINTERFACE` error](http://blogs.msdn.com/b/oldnewthing/archive/2006/12/08/1239911.aspx)
+
+### GUIDs
+* [What's the difference between `UuidFromString`, `IIDFromString`, `CLSIDFromString`, `GUIDFromString`...](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/15/10647906.aspx)
+* [Why are there four functions for parsing strings into GUIDs, and why are they in three different DLLs?](https://blogs.msdn.microsoft.com/oldnewthing/20160331-00/?p=93231)
+
+### `IUnknown`
+* [The layout of a COM object](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/05/68017.aspx)
+* [Under what conditions will the `IUnknown::AddRef` method return 0?](http://blogs.msdn.com/b/oldnewthing/archive/2015/03/12/10599631.aspx)
+* [The ways people mess up `IUnknown::QueryInterface`](http://blogs.msdn.com/b/oldnewthing/archive/2004/03/26/96777.aspx)
+* [The ways people mess up `IUnknown::QueryInterface`, episode 2](http://blogs.msdn.com/b/oldnewthing/archive/2009/09/25/9899238.aspx)
+* [The ways people mess up `IUnknown::QueryInterface`, episode 3](http://blogs.msdn.com/b/oldnewthing/archive/2009/10/07/9904040.aspx)
+* [The ways people mess up `IUnknown::QueryInterface`, episode 4](http://blogs.msdn.com/b/oldnewthing/archive/2011/08/11/10194658.aspx)
+* [COM object destructors are very sensitive functions](http://blogs.msdn.com/b/oldnewthing/archive/2005/09/27/474384.aspx)
+* [Avoiding double-destruction when an object is released](http://blogs.msdn.com/b/oldnewthing/archive/2005/09/28/474855.aspx)
+* [The COM interface contract rules exist for a reason](http://blogs.msdn.com/b/oldnewthing/archive/2005/11/01/487658.aspx)
 
 ### Clipboard
 * [What happens when applications try to copy text by sending `Ctrl+C`](http://blogs.msdn.com/b/oldnewthing/archive/2011/06/23/10178000.aspx)
@@ -881,6 +872,29 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Why doesn’t `SHGetFileInfo` give me customized folder icons?](https://blogs.msdn.microsoft.com/oldnewthing/20170501-00/?p=96075)
 * [How can I detect that a shell item refers to a virtual folder, or to a file system inside a file?](https://blogs.msdn.microsoft.com/oldnewthing/20171101-00/?p=97325)
 * [Why is there a limit of 15 shell icon overlays?](https://devblogs.microsoft.com/oldnewthing/20190313-00/?p=101094)
+
+### Uncategorized COM Stuff
+* [The macros for declaring and implementing COM interfaces](http://blogs.msdn.com/b/oldnewthing/archive/2004/10/05/238050.aspx)
+* [An introduction to COM connection points](http://blogs.msdn.com/b/oldnewthing/archive/2013/06/11/10424940.aspx)
+* [Dispatch interfaces as connection point interfaces](http://blogs.msdn.com/b/oldnewthing/archive/2013/06/12/10425215.aspx)
+* [Adjustor thunks](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/06/68695.aspx)
+* [What is the underlying object behind a COM interface pointer?](http://blogs.msdn.com/b/oldnewthing/archive/2007/04/24/2252261.aspx)
+* [How to turn off the exception handler that COM "helpfully" wraps around your server](http://blogs.msdn.com/b/oldnewthing/archive/2011/01/20/10117963.aspx)
+* [Shortcuts are serializable objects, which means that they can be stored in places other than just a file](http://blogs.msdn.com/b/oldnewthing/archive/2011/02/24/10133280.aspx)
+* [Why does` IFileOperation` skip junctions even though I passed `FOFX_NOSKIPJUNCTIONS`?](http://blogs.msdn.com/b/oldnewthing/archive/2011/08/18/10197030.aspx)
+* [Nasty gotcha: `STGM_READ | STGM_WRITE` does not grant read/write access](http://blogs.msdn.com/b/oldnewthing/archive/2013/07/19/10435335.aspx)
+* [How can I get the list of programs the same way that Programs and Features gets it?](http://blogs.msdn.com/b/oldnewthing/archive/2013/12/30/10485905.aspx)
+* [How do I obtain the computer manufacturer's name via C++?](http://blogs.msdn.com/b/oldnewthing/archive/2014/01/06/10487119.aspx) (`IWbemClassObject`)
+* [The stream pointer position in `IDataObject::GetData` and `IDataObject::GetDataHere` is significant](http://blogs.msdn.com/b/oldnewthing/archive/2014/09/18/10558763.aspx)
+* [Why is there a `BSTR` cache anyway?](http://blogs.msdn.com/b/oldnewthing/archive/2015/01/07/10584656.aspx)
+* [Raymond’s complete guide to `HSTRING` semantics](https://blogs.msdn.microsoft.com/oldnewthing/20160615-00/?p=93675)
+* [What is the correct way of using the string buffer returned by the `WindowsPreallocateStringBuffer` function?](https://blogs.msdn.microsoft.com/oldnewthing/20170913-00/?p=97015)
+* [Nasty gotcha: `VarCmp` vs `VariantCompare`](https://blogs.msdn.microsoft.com/oldnewthing/20160218-00/?p=93051)
+* [Why can’t `VarDateFromStr` parse back a Hungarian date that was generated by `VarBstrFromDate`?](https://blogs.msdn.microsoft.com/oldnewthing/20161219-00/?p=94965)
+* [What’s the difference between `VARIANT` and `VARIANTARG`?](https://blogs.msdn.microsoft.com/oldnewthing/20171221-00/?p=97625)
+* [The sad implementation history of COM component categories and why it means you have to click twice to see your newly-installed taskbar toolbar](https://blogs.msdn.microsoft.com/oldnewthing/20171121-00/?p=97435)
+* [How do I request that my out-of-process COM server run unelevated?](https://blogs.msdn.microsoft.com/oldnewthing/20180905-00/?p=99655)
+* [How can a desktop app use a Windows Runtime object that infers UI context from its thread? The `IInitializeWithWindow` pattern](https://devblogs.microsoft.com/oldnewthing/20190412-00/?p=102413) (`IInitialize­With­Window`)
 
 ## Memory
 
