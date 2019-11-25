@@ -1,6 +1,6 @@
 This page provides (occasionally updated) list of links to subset of posts of Raymond Chen's blog **[The Old New Thing](https://devblogs.microsoft.com/oldnewthing/)**. The subset is limited mainly to Win32API and some COM-related stuff. 
 
-(The Old New Thing archive has been scanned till the **May 31, 2019**.)
+(The Old New Thing archive has been scanned till the **Nov 25, 2019**.)
 
 The reason why I manage this page is that it often provides information which is missing on MSDN or which is there described too cryptically, and because the blog is not easily searchable. Another huge benefit of the blog is that the posts have very stable URLs. (MSDN is infamous for being constantly in motion and breaking old links.)
 
@@ -22,7 +22,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
   * [`WaitForMultipleObjects()` and Relatives](#waitformultipleobjects-and-relatives)
   * [Lock-Free Patterns](#lock-free-patterns)
 * [DLLs](#dlls)
-  * [`dllmain()`](#dllmain)
+  * [`DllMain()`](#dllmain)
 * [Resources](#resources)
   * [Bitmap and Icon Resources](#bitmap-and-icon-resources)
   * [Dialog Templates](#dialog-templates)
@@ -59,10 +59,18 @@ In some (quite rare) cases, links to other sources are included if they are usef
   * [Tooltips](#tooltips)
   * [Trackbars](#trackbars)
   * [Tree List Views](#tree-list-views)
-* [Message Handling](#message-handling)
-  * [Message Flow](#message-flow)
-  * [Specific Messages](#specific-messages)
+* [Processing of Messages](#processing-of-messages)
   * [Hooking](#hooking)
+* [Specific Messages](#specific-messages)
+  * [Notifications](#notifications)
+  * [Window Construction and Destruction](#window-construction-and-destruction)
+  * [Window Geometry Messages](#window-geometry-messages)
+  * [Window Painting Messages](#window-painting-messages)
+  * [Window Focus Messages](#window-focus-messages)
+  * [Keyboard Messages](#keyboard-messages)
+  * [Mouse Messages](#mouse-messages)
+  * [Dialog Messages](#dialog-mesages)
+  * [Other Messages](#other-messages)
 * [GDI](#gdi)
   * [Brushes](#brushes)
   * [DIB](#dib)
@@ -72,6 +80,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
   * [Multiple Monitors](#multiple-monitors)
 * [Accessibility](#accessibility)
 * [COM](#com)
+  * [Apartments](#apartments)
   * [Marshaling](#marshaling)
   * [Clipboard](#clipboard)
   * [Drag and Drop](#drag-and-drop)
@@ -102,6 +111,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Is `RunAsInvoker` a secret, even higher UAC setting?](https://blogs.msdn.microsoft.com/oldnewthing/20161117-00/?p=94735)
 * [How do I prevent a child process from displaying the Windows Error Reporting dialog?](https://blogs.msdn.microsoft.com/oldnewthing/20160204-00/?p=92972)
 * [How is it that `WriteProcessMemory` succeeds in writing to read-only memory?](https://blogs.msdn.microsoft.com/oldnewthing/20181206-00/?p=100415)
+* [Is it a good idea to let `WriteProcessMemory` manage the page protection for me?](https://devblogs.microsoft.com/oldnewthing/20190729-00/?p=102737)
 * [How can I launch an unelevated process from my elevated process, redux](https://devblogs.microsoft.com/oldnewthing/20190425-00/?p=102443)
 
 ### Threads
@@ -137,6 +147,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 ### Fibers
 * [What happens to the fibers which ran on a thread when the thread exits?](http://blogs.msdn.com/b/oldnewthing/archive/2010/02/25/9969014.aspx)
 * [It's fine to use fibers, but everybody has to be on board with the plan](http://blogs.msdn.com/b/oldnewthing/archive/2010/02/26/9969664.aspx)
+* [Fibers aren’t useful for much any more; there’s just one corner of it that remains useful for a reason unrelated to fibers](https://devblogs.microsoft.com/oldnewthing/20191011-00/?p=102989)
 
 ## Synchronization
 
@@ -195,6 +206,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [A library loaded via `LOAD_LIBRARY_AS_DATAFILE` (or similar flags) doesn't get to play in any reindeer module games](http://blogs.msdn.com/b/oldnewthing/archive/2014/11/20/10574429.aspx)
 * [Could there be any problems with calling `GetModuleFileNameEx` on your own process?](https://blogs.msdn.microsoft.com/oldnewthing/20160310-00/?p=93141)
 * [How can I specify that my DLL should resolve a DLL dependency from the same directory that the DLL is in?](https://blogs.msdn.microsoft.com/oldnewthing/20171011-00/?p=97195)
+* [After I made my DLL delay-load another DLL, my DLL has started crashing in its process detach code](https://devblogs.microsoft.com/oldnewthing/20190718-00/?p=102719)
 
 ### `DllMain()`
 * [Some reasons not to do anything scary in your `DllMain`](http://blogs.msdn.com/b/oldnewthing/archive/2004/01/27/63401.aspx)
@@ -206,6 +218,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 
 ## Resources
 
+* [The Resource Compiler defaults to CP_ACP, even in the face of subtle hints that the file is UTF-8](https://devblogs.microsoft.com/oldnewthing/20190607-00/?p=102569)
 * [The relationship between module resources and resource-derived objects in 32-bit Windows](http://blogs.msdn.com/b/oldnewthing/archive/2013/10/03/10453905.aspx)
 * [What's the difference between `FreeResource` and, say, `DestroyAcceleratorTable`](http://blogs.msdn.com/b/oldnewthing/archive/2011/03/07/10137456.aspx)
 * [PE resources must be 4-byte aligned, but that doesn't stop people from trying other alignments](http://blogs.msdn.com/b/oldnewthing/archive/2011/06/09/10172702.aspx)
@@ -219,6 +232,9 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [The evolution of the ICO file format, part 2: Now in color!](http://blogs.msdn.com/b/oldnewthing/archive/2010/10/19/10077610.aspx)
 * [The evolution of the ICO file format, part 3: Alpha-blended images](http://blogs.msdn.com/b/oldnewthing/archive/2010/10/21/10078690.aspx)
 * [The evolution of the ICO file format, part 4: PNG images](http://blogs.msdn.com/b/oldnewthing/archive/2010/10/22/10079192.aspx)
+
+### Message String Resources
+* [Why does `Format­Message` say that `%0` terminates the message without a trailing newline? Is it secretly adding newlines?](https://devblogs.microsoft.com/oldnewthing/20191025-00/?p=103025)
 
 ### Dialog Templates
 * [On the difficulty of getting pixel-perfect layout in Win32 dialog templates](https://blogs.msdn.microsoft.com/oldnewthing/20180510-00/?p=98725)
@@ -393,6 +409,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Customing the standard color-picker dialog](http://blogs.msdn.com/b/oldnewthing/archive/2014/07/07/10539941.aspx)
 * [How do I set the initial directory of the File Open dialog to a virtual directory?](https://blogs.msdn.microsoft.com/oldnewthing/20170619-00/?p=96425)
 * [When I select multiple files in the File Open dialog, why does the last item come first?](https://devblogs.microsoft.com/oldnewthing/20190409-00/?p=102406)
+* [I set the `OFN_NONETWORKBUTTON` option in the `OPENFILENAME` structure, but it has no effect on the network item in the navigation pane](https://devblogs.microsoft.com/oldnewthing/20190705-00/?p=102660)
 
 ### Control Navigation
 * [Managing the UI state of accelerators and focus rectangles](http://blogs.msdn.com/b/oldnewthing/archive/2005/05/03/414317.aspx)
@@ -488,6 +505,9 @@ In some (quite rare) cases, links to other sources are included if they are usef
 ### Static Controls
 * [When will the static control automatically delete the image loaded into it, and when is it the responsibility of the application?](http://blogs.msdn.com/b/oldnewthing/archive/2014/02/19/10501282.aspx)
 
+### Tab Controls
+* [How should I create controls on my dialog box that has a tab control?](https://devblogs.microsoft.com/oldnewthing/20191015-00/?p=102996)
+
 ### Toolbars
 * [Why are there both `TBSTYLE_EX_VERTICAL` and `CCS_VERT`?](http://blogs.msdn.com/b/oldnewthing/archive/2007/03/28/1969030.aspx)
 * [How do I create a toolbar that sits in the taskbar?](http://blogs.msdn.com/b/oldnewthing/archive/2009/11/09/9919503.aspx)
@@ -516,14 +536,12 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Tree view check boxes: A sordid history](https://blogs.msdn.microsoft.com/oldnewthing/20171204-00/?p=97515)
 * [Tree view check boxes: The extended check box states](https://blogs.msdn.microsoft.com/oldnewthing/20171205-00/?p=97525)
 
-## Message Handling
+## Processing of Messages
 
-### Message Flow
 * [Which message numbers belong to whom?](http://blogs.msdn.com/b/oldnewthing/archive/2003/12/02/55914.aspx)
 * [The various ways of sending a message](http://blogs.msdn.com/b/oldnewthing/archive/2004/11/19/266664.aspx)
 * [Broadcasting user-defined messages](http://blogs.msdn.com/b/oldnewthing/archive/2004/05/05/126427.aspx)
 * [When can a thread receive window messages?](http://blogs.msdn.com/b/oldnewthing/archive/2004/06/08/150929.aspx)
-* [Speeding up adding items to a combobox or listbox](http://blogs.msdn.com/b/oldnewthing/archive/2004/06/10/152612.aspx)
 * [What's the difference between `GetKeyState` and `GetAsyncKeyState`?](http://blogs.msdn.com/b/oldnewthing/archive/2004/11/30/272262.aspx)
 * [Thread messages are eaten by modal loops](http://blogs.msdn.com/b/oldnewthing/archive/2005/04/26/412116.aspx)
 * [Rescuing thread messages from modal loops via message filters](http://blogs.msdn.com/b/oldnewthing/archive/2005/04/28/412574.aspx)
@@ -543,59 +561,81 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Posted messages are processed ahead of input messages, even if they were posted later](http://blogs.msdn.com/b/oldnewthing/archive/2013/05/31/10422524.aspx)
 * [What kind of messages can a message-only window receive?](https://blogs.msdn.microsoft.com/oldnewthing/20171218-00/?p=97595)
 * [If the prototypes of `DispatchMessageA` and `DispatchMessageW` are identical, why have both?](https://blogs.msdn.microsoft.com/oldnewthing/20181101-00/?p=100105)
-
-### Specific Messages
 * [Those who do not understand the dialog manager are doomed to reimplement it, badly](http://blogs.msdn.com/b/oldnewthing/archive/2007/06/27/3555596.aspx)
-* [Other tricks with `WM_GETDLGCODE`](http://blogs.msdn.com/b/oldnewthing/archive/2003/11/26/55872.aspx)
-* [How do I prevent multi-line edit controls from eating the Enter key?](http://blogs.msdn.com/b/oldnewthing/archive/2006/10/12/819674.aspx) (`WM_GETDLGCODE`)
-* [Why do `DLGC_WANTALLKEYS` and `DLGC_WANTMESSAGE` have the same value?](http://blogs.msdn.com/b/oldnewthing/archive/2007/06/26/3532603.aspx)
-* [Why is there no `WM_MOUSEENTER` message?](http://blogs.msdn.com/b/oldnewthing/archive/2003/10/13/55279.aspx)
-* [Why do I get spurious `WM_MOUSEMOVE` messages?](http://blogs.msdn.com/b/oldnewthing/archive/2003/10/01/55108.aspx)
-* [Sure, I can get spurious `WM_MOUSEMOVE` messages, but why do they keep streaming in?](http://blogs.msdn.com/b/oldnewthing/archive/2009/06/17/9763416.aspx)
-* [How do I get mouse messages faster than `WM_MOUSEMOVE`?](http://blogs.msdn.com/b/oldnewthing/archive/2012/03/14/10282406.aspx)
-* [Why do I have to return this goofy value for `WM_DEVICECHANGE`?](http://blogs.msdn.com/b/oldnewthing/archive/2003/12/05/55936.aspx)
-* [`WM_KILLFOCUS` is the wrong time to do field validation](http://blogs.msdn.com/b/oldnewthing/archive/2004/04/19/115912.aspx)
-* [Pitfalls in handling the `WM_CONTEXTMENU` message](http://blogs.msdn.com/b/oldnewthing/archive/2004/09/21/232369.aspx)
-* [Logical consequences of the way Windows converts single-clicks into double-clicks](http://blogs.msdn.com/b/oldnewthing/archive/2004/10/15/242761.aspx)
-* [Implementing higher-order clicks](http://blogs.msdn.com/b/oldnewthing/archive/2004/10/18/243925.aspx)
-* [A timed context menu](http://blogs.msdn.com/b/oldnewthing/archive/2005/03/07/387044.aspx) (`WM_CANCELMODE`)
-* [Managing the UI state of accelerators and focus rectangles](http://blogs.msdn.com/b/oldnewthing/archive/2005/05/03/414317.aspx) (`WM_CHANGEUISTATE`, `WM_QUERYUISTATE` and `WM_UPDATEUISTATE`)
-* [Untangling the confusingly-named `WM_UPDATEUISTATE` and `WM_CHANGEUISTATE` messages](http://blogs.msdn.com/b/oldnewthing/archive/2013/05/16/10419105.aspx)
-* [Who sends the initial `WM_UPDATEUISTATE` message?](http://blogs.msdn.com/b/oldnewthing/archive/2013/05/17/10419502.aspx)
-* [How can I prevent the keyboard focus rectangle from appearing on a control I created?](https://blogs.msdn.microsoft.com/oldnewthing/20171206-00/?p=97526)
-* [What is the difference between `WM_DESTROY` and `WM_NCDESTROY`?](http://blogs.msdn.com/b/oldnewthing/archive/2005/07/26/443384.aspx)
-* [The dangers of playing focus games when handling a `WM_KILLFOCUS` message](http://blogs.msdn.com/b/oldnewthing/archive/2005/08/08/448969.aspx)
-* [The dangers of messing with activation when handling a `WM_ACTIVATE` message](http://blogs.msdn.com/b/oldnewthing/archive/2005/08/09/449437.aspx)
-* [Why is there a special `PostQuitMessage` function?](http://blogs.msdn.com/b/oldnewthing/archive/2005/11/04/489028.aspx) (`WM_QUIT`)
-* [How does `PostQuitMessage` know which thread to post the quit message to?](http://blogs.msdn.com/b/oldnewthing/archive/2009/01/12/9306611.aspx)
-* [Restating the obvious about the `WM_COMMAND` message](http://blogs.msdn.com/b/oldnewthing/archive/2006/03/02/542115.aspx)
-* [Restating the obvious about the `WM_NOTIFY` message](http://blogs.msdn.com/b/oldnewthing/archive/2009/08/21/9877791.aspx)
-* [What's the difference between the `wParam` of the `WM_NOTIFY` message and the `idFrom` in the `NMHDR` structure.](http://blogs.msdn.com/b/oldnewthing/archive/2013/12/04/10473637.aspx)
-* [Use `WM_WINDOWPOSCHANGED` to react to window state changes](http://blogs.msdn.com/b/oldnewthing/archive/2008/01/15/7113860.aspx)
-* [Use `WM_WINDOWPOSCHANGING` to intercept window state changes](http://blogs.msdn.com/b/oldnewthing/archive/2008/01/16/7123299.aspx)
-* [Windows doesn't close windows when a user logs off; that's your call](http://blogs.msdn.com/b/oldnewthing/archive/2008/04/21/8413175.aspx) (`WM_ENDSESSION`)
-* [Once you return from the `WM_ENDSESSION` message, your process can be terminated at any time](http://blogs.msdn.com/b/oldnewthing/archive/2013/06/27/10429232.aspx)
-* [Who is responsible for destroying the font passed in the `WM_SETFONT` message?](http://blogs.msdn.com/b/oldnewthing/archive/2008/09/12/8945692.aspx)
-* [How slow do you have to slow-double-click for it to be a rename?](http://blogs.msdn.com/b/oldnewthing/archive/2008/11/10/9056610.aspx)
-* [Why doesn't the `MoveWindow` function generate the `WM_GETMINMAXINFO` message?](http://blogs.msdn.com/b/oldnewthing/archive/2009/03/09/9466834.aspx)
-* [`WM_NCHITTEST` is for hit-testing, and hit-testing can happen for reasons other than the mouse being over your window](http://blogs.msdn.com/b/oldnewthing/archive/2011/02/18/10131176.aspx)
-* [Paint messages will come in as fast as you let them](http://blogs.msdn.com/b/oldnewthing/archive/2011/12/19/10249000.aspx) (`WM_PAINT`)
-* [What happens if I don't paint when I get a `WM_PAINT` message?](http://blogs.msdn.com/b/oldnewthing/archive/2014/12/03/10577531.aspx)
-* [What is the implementation of `WM_PRINTCLIENT`?](http://blogs.msdn.com/b/oldnewthing/archive/2009/03/30/9517659.aspx)
-* [There's a default implementation for `WM_SETREDRAW`, but you might be able to do better](http://blogs.msdn.com/b/oldnewthing/archive/2011/01/24/10119211.aspx)
-* [Using `WM_SETREDRAW` to speed up adding a lot of elements to a control](http://blogs.msdn.com/b/oldnewthing/archive/2014/04/07/10514610.aspx)
-* [Why does my window get a `WM_ACTIVATE` message when it isn't active?](http://blogs.msdn.com/b/oldnewthing/archive/2013/10/16/10456992.aspx)
-* [When I send a `WM_GETFONT` message to a window, why don't I get a font?](http://blogs.msdn.com/b/oldnewthing/archive/2014/07/24/10544760.aspx)
-* [If my `WM_TIMER` handler takes longer than the timer period, will my queue fill up with `WM_TIMER` messages?](http://blogs.msdn.com/b/oldnewthing/archive/2014/12/04/10577881.aspx)
-* [Killing a window timer prevents the `WM_TIMER` message from being generated for that timer, but it doesn't retroactively remove ones that were already generated](http://blogs.msdn.com/b/oldnewthing/archive/2014/12/05/10578385.aspx)
-* [How likely is it that a window will receive a `WM_NULL` message out of the blue?](https://blogs.msdn.microsoft.com/oldnewthing/20170602-00/?p=96266)
-* [How do I respond to the `WM_MENUCHAR` message?](https://blogs.msdn.microsoft.com/oldnewthing/20171208-00/?p=97545)
-* [How can I determine the reason why my window is closing?](https://devblogs.microsoft.com/oldnewthing/20190411-00/?p=102411) (`WM_CLOSE`)
 
 ### Hooking
 * [What is the `HINSTANCE` passed to `SetWindowsHookEx` used for?](http://blogs.msdn.com/b/oldnewthing/archive/2005/04/25/411741.aspx)
 * [How can I get notified when the cursor changes?](https://blogs.msdn.microsoft.com/oldnewthing/20151116-00/?p=92091)
 * [What does the thread parameter to `Set­Windows­Hook­Ex` actually mean?](https://blogs.msdn.microsoft.com/oldnewthing/20180926-00/?p=99825)
+* [Why does `SetFocus` fail without telling me why?](https://devblogs.microsoft.com/oldnewthing/20190614-00/?p=102593)
+
+## Specific Messages
+
+### Notifications
+* [What's the difference between the `wParam` of the `WM_NOTIFY` message and the `idFrom` in the `NMHDR` structure.](http://blogs.msdn.com/b/oldnewthing/archive/2013/12/04/10473637.aspx)
+* [Restating the obvious about the `WM_COMMAND` message](http://blogs.msdn.com/b/oldnewthing/archive/2006/03/02/542115.aspx)
+* [Restating the obvious about the `WM_NOTIFY` message](http://blogs.msdn.com/b/oldnewthing/archive/2009/08/21/9877791.aspx)
+
+### Window Construction and Destruction
+* [What is the difference between `WM_DESTROY` and `WM_NCDESTROY`?](http://blogs.msdn.com/b/oldnewthing/archive/2005/07/26/443384.aspx)
+* [How can I determine the reason why my window is closing?](https://devblogs.microsoft.com/oldnewthing/20190411-00/?p=102411) (`WM_CLOSE`)
+
+### Window Geometry Messages
+* [Use `WM_WINDOWPOSCHANGED` to react to window state changes](http://blogs.msdn.com/b/oldnewthing/archive/2008/01/15/7113860.aspx)
+* [Use `WM_WINDOWPOSCHANGING` to intercept window state changes](http://blogs.msdn.com/b/oldnewthing/archive/2008/01/16/7123299.aspx)
+
+### Window Painting Messages
+* [Paint messages will come in as fast as you let them](http://blogs.msdn.com/b/oldnewthing/archive/2011/12/19/10249000.aspx) (`WM_PAINT`)
+* [What happens if I don't paint when I get a `WM_PAINT` message?](http://blogs.msdn.com/b/oldnewthing/archive/2014/12/03/10577531.aspx)
+* [What is the implementation of `WM_PRINTCLIENT`?](http://blogs.msdn.com/b/oldnewthing/archive/2009/03/30/9517659.aspx)
+* [There's a default implementation for `WM_SETREDRAW`, but you might be able to do better](http://blogs.msdn.com/b/oldnewthing/archive/2011/01/24/10119211.aspx)
+* [Speeding up adding items to a combobox or listbox](http://blogs.msdn.com/b/oldnewthing/archive/2004/06/10/152612.aspx) (`WM_SETREDRAW`)
+* [Using `WM_SETREDRAW` to speed up adding a lot of elements to a control](http://blogs.msdn.com/b/oldnewthing/archive/2014/04/07/10514610.aspx)
+
+### Window Focus Messages
+* [`WM_KILLFOCUS` is the wrong time to do field validation](http://blogs.msdn.com/b/oldnewthing/archive/2004/04/19/115912.aspx)
+* [The dangers of playing focus games when handling a `WM_KILLFOCUS` message](http://blogs.msdn.com/b/oldnewthing/archive/2005/08/08/448969.aspx)
+* [Why doesn't the `MoveWindow` function generate the `WM_GETMINMAXINFO` message?](http://blogs.msdn.com/b/oldnewthing/archive/2009/03/09/9466834.aspx)
+
+### Keyboard Messages
+* [How do I respond to the `WM_MENUCHAR` message?](https://blogs.msdn.microsoft.com/oldnewthing/20171208-00/?p=97545)
+
+### Mouse Messages
+* [Why is there no `WM_MOUSEENTER` message?](http://blogs.msdn.com/b/oldnewthing/archive/2003/10/13/55279.aspx)
+* [Why do I get spurious `WM_MOUSEMOVE` messages?](http://blogs.msdn.com/b/oldnewthing/archive/2003/10/01/55108.aspx)
+* [Sure, I can get spurious `WM_MOUSEMOVE` messages, but why do they keep streaming in?](http://blogs.msdn.com/b/oldnewthing/archive/2009/06/17/9763416.aspx)
+* [How do I get mouse messages faster than `WM_MOUSEMOVE`?](http://blogs.msdn.com/b/oldnewthing/archive/2012/03/14/10282406.aspx)
+* [Logical consequences of the way Windows converts single-clicks into double-clicks](http://blogs.msdn.com/b/oldnewthing/archive/2004/10/15/242761.aspx)
+* [Implementing higher-order clicks](http://blogs.msdn.com/b/oldnewthing/archive/2004/10/18/243925.aspx)
+* [How slow do you have to slow-double-click for it to be a rename?](http://blogs.msdn.com/b/oldnewthing/archive/2008/11/10/9056610.aspx)
+
+### Dialog Messages
+* [Those who do not understand the dialog manager are doomed to reimplement it, badly](http://blogs.msdn.com/b/oldnewthing/archive/2007/06/27/3555596.aspx)
+* [Managing the UI state of accelerators and focus rectangles](http://blogs.msdn.com/b/oldnewthing/archive/2005/05/03/414317.aspx) (`WM_CHANGEUISTATE`, `WM_QUERYUISTATE` and `WM_UPDATEUISTATE`)
+* [Untangling the confusingly-named `WM_UPDATEUISTATE` and `WM_CHANGEUISTATE` messages](http://blogs.msdn.com/b/oldnewthing/archive/2013/05/16/10419105.aspx)
+* [Who sends the initial `WM_UPDATEUISTATE` message?](http://blogs.msdn.com/b/oldnewthing/archive/2013/05/17/10419502.aspx)
+* [How can I prevent the keyboard focus rectangle from appearing on a control I created?](https://blogs.msdn.microsoft.com/oldnewthing/20171206-00/?p=97526)
+* [Other tricks with `WM_GETDLGCODE`](http://blogs.msdn.com/b/oldnewthing/archive/2003/11/26/55872.aspx)
+* [How do I prevent multi-line edit controls from eating the Enter key?](http://blogs.msdn.com/b/oldnewthing/archive/2006/10/12/819674.aspx)
+* [Why do `DLGC_WANTALLKEYS` and `DLGC_WANTMESSAGE` have the same value?](http://blogs.msdn.com/b/oldnewthing/archive/2007/06/26/3532603.aspx)
+
+### Other Messages
+* [The dangers of messing with activation when handling a `WM_ACTIVATE` message](http://blogs.msdn.com/b/oldnewthing/archive/2005/08/09/449437.aspx)
+* [Why does my window get a `WM_ACTIVATE` message when it isn't active?](http://blogs.msdn.com/b/oldnewthing/archive/2013/10/16/10456992.aspx)
+* [A timed context menu](http://blogs.msdn.com/b/oldnewthing/archive/2005/03/07/387044.aspx) (`WM_CANCELMODE`)
+* [Pitfalls in handling the `WM_CONTEXTMENU` message](http://blogs.msdn.com/b/oldnewthing/archive/2004/09/21/232369.aspx) (`WM_CONTEXTMENU`)
+* [Why do I have to return this goofy value for `WM_DEVICECHANGE`?](http://blogs.msdn.com/b/oldnewthing/archive/2003/12/05/55936.aspx) (`WM_DEVICECHANGE`)
+* [Windows doesn't close windows when a user logs off; that's your call](http://blogs.msdn.com/b/oldnewthing/archive/2008/04/21/8413175.aspx) (`WM_ENDSESSION`)
+* [Once you return from the `WM_ENDSESSION` message, your process can be terminated at any time](http://blogs.msdn.com/b/oldnewthing/archive/2013/06/27/10429232.aspx) (`WM_ENDSESSION`)
+* [`WM_NCHITTEST` is for hit-testing, and hit-testing can happen for reasons other than the mouse being over your window](http://blogs.msdn.com/b/oldnewthing/archive/2011/02/18/10131176.aspx)
+* [How likely is it that a window will receive a `WM_NULL` message out of the blue?](https://blogs.msdn.microsoft.com/oldnewthing/20170602-00/?p=96266) (`WM_NULL`)
+* [Why is there a special `PostQuitMessage` function?](http://blogs.msdn.com/b/oldnewthing/archive/2005/11/04/489028.aspx) (`WM_QUIT`)
+* [How does `PostQuitMessage` know which thread to post the quit message to?](http://blogs.msdn.com/b/oldnewthing/archive/2009/01/12/9306611.aspx) (`WM_QUIT`)
+* [Who is responsible for destroying the font passed in the `WM_SETFONT` message?](http://blogs.msdn.com/b/oldnewthing/archive/2008/09/12/8945692.aspx) (`WM_SETFONT`)
+* [When I send a `WM_GETFONT` message to a window, why don't I get a font?](http://blogs.msdn.com/b/oldnewthing/archive/2014/07/24/10544760.aspx) (`WM_GETFONT`)
+* [If my `WM_TIMER` handler takes longer than the timer period, will my queue fill up with `WM_TIMER` messages?](http://blogs.msdn.com/b/oldnewthing/archive/2014/12/04/10577881.aspx)
+* [Killing a window timer prevents the `WM_TIMER` message from being generated for that timer, but it doesn't retroactively remove ones that were already generated](http://blogs.msdn.com/b/oldnewthing/archive/2014/12/05/10578385.aspx)
+
 
 ## GDI
 
@@ -619,6 +659,7 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [How are `BitBlt` raster opcodes calculated?](https://blogs.msdn.microsoft.com/oldnewthing/20180528-00/?p=98845)
 * [Notes on `DrawText` and tab stops](https://blogs.msdn.microsoft.com/oldnewthing/20181010-00/?p=99935)
 * [Why doesn’t `GetTextExtentPoint` return the correct extent for strings containing tabs?](https://blogs.msdn.microsoft.com/oldnewthing/20181012-00/?p=99955)
+* [How can I extract the color from a solid color GDI brush?](https://devblogs.microsoft.com/oldnewthing/20190802-00/?p=102747)
 
 ### Brushes
 * [The hollow brush](http://blogs.msdn.com/b/oldnewthing/archive/2004/01/26/62991.aspx)
@@ -679,7 +720,6 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [An introduction to COM connection points](http://blogs.msdn.com/b/oldnewthing/archive/2013/06/11/10424940.aspx)
 * [Dispatch interfaces as connection point interfaces](http://blogs.msdn.com/b/oldnewthing/archive/2013/06/12/10425215.aspx)
 * [What happens to my COM server-side object when clients die unexpectedly?](http://blogs.msdn.com/b/oldnewthing/archive/2014/04/09/10515424.aspx)
-* [User interface code + multi-threaded apartment = death](http://blogs.msdn.com/b/oldnewthing/archive/2008/04/24/8420242.aspx)
 * [Under what conditions will the `IUnknown::AddRef` method return 0?](http://blogs.msdn.com/b/oldnewthing/archive/2015/03/12/10599631.aspx)
 * [Why does COM require output pointers to be initialized even on failure?](http://blogs.msdn.com/b/oldnewthing/archive/2009/12/31/9942465.aspx)
 * [What does the `COINIT_SPEED_OVER_MEMORY` flag to `CoInitializeEx` do?](http://blogs.msdn.com/b/oldnewthing/archive/2012/11/08/10366704.aspx)
@@ -688,7 +728,6 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [The ways people mess up `IUnknown::QueryInterface`, episode 2](http://blogs.msdn.com/b/oldnewthing/archive/2009/09/25/9899238.aspx)
 * [The ways people mess up `IUnknown::QueryInterface`, episode 3](http://blogs.msdn.com/b/oldnewthing/archive/2009/10/07/9904040.aspx)
 * [The ways people mess up `IUnknown::QueryInterface`, episode 4](http://blogs.msdn.com/b/oldnewthing/archive/2011/08/11/10194658.aspx)
-* [Why do I get a `QueryInterface(IID_IMarshal)` and then nothing?](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/20/77120.aspx)
 * [The dreaded "main" threading model](http://blogs.msdn.com/b/oldnewthing/archive/2004/06/02/146671.aspx)
 * [COM object destructors are very sensitive functions](http://blogs.msdn.com/b/oldnewthing/archive/2005/09/27/474384.aspx)
 * [Avoiding double-destruction when an object is released](http://blogs.msdn.com/b/oldnewthing/archive/2005/09/28/474855.aspx)
@@ -696,8 +735,6 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [How do I convert an `HRESULT` to a Win32 error code?](http://blogs.msdn.com/b/oldnewthing/archive/2006/11/03/942851.aspx)
 * [Do not overload the `E_NOINTERFACE` error](http://blogs.msdn.com/b/oldnewthing/archive/2006/12/08/1239911.aspx)
 * [What is the underlying object behind a COM interface pointer?](http://blogs.msdn.com/b/oldnewthing/archive/2007/04/24/2252261.aspx)
-* [Other problems traced to violating COM single-threaded apartment rules in the shell](http://blogs.msdn.com/b/oldnewthing/archive/2007/10/19/5515428.aspx)
-* [The COM marshaller uses the COM task allocator to allocate and free memory](http://blogs.msdn.com/b/oldnewthing/archive/2009/09/23/9898230.aspx)
 * [How to turn off the exception handler that COM "helpfully" wraps around your server](http://blogs.msdn.com/b/oldnewthing/archive/2011/01/20/10117963.aspx)
 * [Shortcuts are serializable objects, which means that they can be stored in places other than just a file](http://blogs.msdn.com/b/oldnewthing/archive/2011/02/24/10133280.aspx)
 * [Why does` IFileOperation` skip junctions even though I passed `FOFX_NOSKIPJUNCTIONS`?](http://blogs.msdn.com/b/oldnewthing/archive/2011/08/18/10197030.aspx)
@@ -715,11 +752,19 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [How do I request that my out-of-process COM server run unelevated?](https://blogs.msdn.microsoft.com/oldnewthing/20180905-00/?p=99655)
 * [How can a desktop app use a Windows Runtime object that infers UI context from its thread? The IInitializeWithWindow pattern](https://devblogs.microsoft.com/oldnewthing/20190412-00/?p=102413) (`IInitialize­With­Window`)
 
+### Apartments
+* [A slightly less brief introduction to COM apartments (but it’s still brief)](https://devblogs.microsoft.com/oldnewthing/20191125-00/?p=103135)
+* [What do the output values from `CoGetApartmentType` mean?](https://devblogs.microsoft.com/oldnewthing/20180208-00/?p=97986)
+* [User interface code + multi-threaded apartment = death](http://blogs.msdn.com/b/oldnewthing/archive/2008/04/24/8420242.aspx)
+* [Other problems traced to violating COM single-threaded apartment rules in the shell](http://blogs.msdn.com/b/oldnewthing/archive/2007/10/19/5515428.aspx)
+
 ### Marshaling
 * [What is COM marshaling and how do I use it?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/20/10648886.aspx)
 * [What are the rules for `CoMarshalInterThreadInterfaceInStream` and `CoGetInterfaceAndReleaseStream`?](blogs.msdn.com/b/oldnewthing/archive/2015/10/21/10649190.aspx)
 * [What are the rules for `CoMarshalInterface` and `CoUnmarshalInterface`?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/22/10649480.aspx)
 * [`CoGetInterfaceAndReleaseStream` does not mix with smart pointers](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/23/10649707.aspx)
+* [The COM marshaller uses the COM task allocator to allocate and free memory](http://blogs.msdn.com/b/oldnewthing/archive/2009/09/23/9898230.aspx)
+* [Why do I get a `QueryInterface(IID_IMarshal)` and then nothing?](http://blogs.msdn.com/b/oldnewthing/archive/2004/02/20/77120.aspx)
 
 ### Clipboard
 * [What happens when applications try to copy text by sending `Ctrl+C`](http://blogs.msdn.com/b/oldnewthing/archive/2011/06/23/10178000.aspx)
@@ -902,7 +947,8 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [Detecting whether a SID is well-known SID](http://blogs.msdn.com/b/oldnewthing/archive/2014/12/12/10580256.aspx)
 * [What's the point of giving my unnamed object proper security attributes since unnamed objects aren't accessible outside the process anyway (or are they?)](http://blogs.msdn.com/b/oldnewthing/archive/2015/06/04/10619379.aspx)
 * [Is a SID with zero subauthorities a valid SID? It depends whom you ask](http://blogs.msdn.com/b/oldnewthing/archive/2015/07/02/10624288.aspx)
-  * [What’s the difference between duplicating the handle to a token and duplicating a token?](https://blogs.msdn.microsoft.com/oldnewthing/20160511-00/?p=93446)
+* [What’s the difference between duplicating the handle to a token and duplicating a token?](https://blogs.msdn.microsoft.com/oldnewthing/20160511-00/?p=93446)
+* [I called `AdjustTokenPrivileges`, but I was still told that a necessary privilege was not held](https://devblogs.microsoft.com/oldnewthing/20190531-00/?p=102532)
 
 ## Registry
 
@@ -942,7 +988,11 @@ In some (quite rare) cases, links to other sources are included if they are usef
 * [How can you use both versions 5 and 6 of the common controls within the same module?](http://blogs.msdn.com/b/oldnewthing/archive/2014/05/08/10523522.aspx)
 * [How can I tell if Windows Update is waiting for the system to reboot?](http://blogs.msdn.com/b/oldnewthing/archive/2015/09/21/10642727.aspx)
 * [How do I call `SetTimer` with a timer ID that is guaranteed not to conflict with any other timer ID?](http://blogs.msdn.com/b/oldnewthing/archive/2015/09/24/10643494.aspx)
+* [A window can’t have two timers with the same ID, so how do I assign an ID that nobody else is using?](https://devblogs.microsoft.com/oldnewthing/20191009-00/?p=102974)
 * [What does it mean when a display change is temporary?](http://blogs.msdn.com/b/oldnewthing/archive/2008/01/04/6973747.aspx)
 * [How do I obtain the comment for a share?](http://blogs.msdn.com/b/oldnewthing/archive/2015/10/05/10645685.aspx)
 * [How accurate are the various Windows time-querying functions?](https://blogs.msdn.microsoft.com/oldnewthing/20170921-00/?p=97057)
 * [How can I detect whether the user is logging off?](https://blogs.msdn.microsoft.com/oldnewthing/20180705-00/?p=99175)
+* [The sad history of Unicode `printf`-style format specifiers in Visual C++](https://devblogs.microsoft.com/oldnewthing/20190830-00/?p=102823)
+* [Why are timer IDs and dialog control IDs 64-bit values on 64-bit Windows? Did you really expect people to create more than 4 billion timers or dialog controls?](https://devblogs.microsoft.com/oldnewthing/20191010-00/?p=102978)
+* [If you suppress GDI+ background thread, then you are expected to pump messages yourself](https://devblogs.microsoft.com/oldnewthing/20191029-00/?p=103033)
