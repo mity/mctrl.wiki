@@ -1,6 +1,6 @@
 This page provides (occasionally updated) list of links to subset of posts of Raymond Chen's blog **[The Old New Thing](https://devblogs.microsoft.com/oldnewthing/)**. The subset is limited mainly to Win32API and some COM-related stuff. 
 
-(The Old New Thing archive has been scanned till the **Nov 25, 2019**.)
+(The Old New Thing archive has been scanned till the **Nov 30, 2019**.)
 
 The reason why I manage this page is that it often provides information which is missing on MSDN or which is there described too cryptically, and because the blog is not easily searchable. Another huge benefit of the blog is that the posts have very stable URLs. (MSDN is infamous for being constantly in motion and breaking old links.)
 
@@ -723,6 +723,10 @@ In some (quite rare) cases, links to other sources are included if they are usef
 ### COM Apartments
 * [The dreaded "main" threading model](http://blogs.msdn.com/b/oldnewthing/archive/2004/06/02/146671.aspx)
 * [A slightly less brief introduction to COM apartments (but it’s still brief)](https://devblogs.microsoft.com/oldnewthing/20191125-00/?p=103135)
+* [Yo dawg, I hear you like COM apartments, so I put a COM apartment in your COM apartment so you can COM apartment while you COM apartment](https://devblogs.microsoft.com/oldnewthing/20191126-00/?p=103140)
+* [Setting up private COM contexts to allow yourself to unload cleanly](https://devblogs.microsoft.com/oldnewthing/20191127-00/?p=103153)
+* [How do you get into a context via `IContext­Callback::Context­Callback`?](https://devblogs.microsoft.com/oldnewthing/20191128-00/?p=103157)
+* [Using contexts to return to a COM apartment later](https://devblogs.microsoft.com/oldnewthing/20191129-00/?p=103162)
 * [What do the output values from `CoGetApartmentType` mean?](https://devblogs.microsoft.com/oldnewthing/20180208-00/?p=97986)
 * [User interface code + multi-threaded apartment = death](http://blogs.msdn.com/b/oldnewthing/archive/2008/04/24/8420242.aspx)
 * [Other problems traced to violating COM single-threaded apartment rules in the shell](http://blogs.msdn.com/b/oldnewthing/archive/2007/10/19/5515428.aspx)
